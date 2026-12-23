@@ -2,9 +2,9 @@
 
 A console-style home for your Windows PC. Your PC games, console games, TV apps and music in one full-screen place, with mouse, keyboard or controller.
 
-[![A short tour of Orbit: Home, Game mode, Learn and setting up consoles](docs/preview.gif)](docs/preview.mp4)
+![A short tour of Orbit: Home, Game mode, Learn and setting up consoles](docs/preview.gif)
 
-[Watch the sharper video](docs/preview.mp4) (19 seconds, no sound)
+[Download the sharper video](docs/preview.mp4?raw=true) (MP4, 3 MB, 19 seconds, no sound)
 
 **This is a beta.** It has been used every day on one PC. Yours may show problems we haven't seen, so please [tell us](#something-not-working).
 
