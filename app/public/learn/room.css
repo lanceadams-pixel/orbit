@@ -1,0 +1,52 @@
+/* A lesson inside Orbit (html.orbit): only the lesson, large, in Orbit's own look. No page header, side list or boxes.
+   Sizes follow the screen: --u is one design pixel of a 1340 x 768 screen, the same as Orbit's other screens. */
+@font-face { font-family: Onest; src: url(/fonts/onest.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+html.orbit { --u: min(.1302vh, .07463vw); --bg: #150f1c; --panel: #241a2e; --panel2: #35283f; --text: #fff4ea; --dim: #cdbfc4; --accent: #f0a35e; --good: #5cc0b4; --bad: #f07f8a; --focus: #fff4ea; --line: #fff4ea1f; --ink: #150f1c; scrollbar-width: none; }
+html.orbit::-webkit-scrollbar, html.orbit body::-webkit-scrollbar { display: none; }
+html.orbit body { min-height: 100vh; margin: 0; font: 400 calc(var(--u) * 19)/1.45 Onest, "Segoe UI", sans-serif; color: var(--text); scrollbar-width: none;
+  background: radial-gradient(70% 60% at 100% 0, #4a2a44 0, transparent 70%), radial-gradient(60% 60% at 0 100%, #34265c 0, transparent 70%), #241a2e fixed; }
+html.orbit body > #bg { display: none; }
+html.orbit :is(h1, h2, h3, h4, button, input, select, textarea, .btnlink) { font-family: Onest, "Segoe UI", sans-serif !important; letter-spacing: -.015em; }
+
+/* Top: the lesson's name on the left, calculator, quick menu and the way back on the right */
+html.orbit :is(.tabs, #learnStats, #tracks, .top .brand, .top > .muted, .top #me, .top nav a, #lessonBox > .hint, .lhead > a) { display: none !important; }
+html.orbit .top { position: fixed; inset: calc(var(--u) * 26) calc(var(--u) * 44) auto auto; z-index: 40; padding: 0; background: none; border: 0; backdrop-filter: none; display: block; }
+html.orbit .top nav { display: flex; gap: calc(var(--u) * 10); margin: 0; }
+html.orbit .top nav button { height: calc(var(--u) * 44) !important; min-width: calc(var(--u) * 44); margin: 0 !important; padding: 0 calc(var(--u) * 16) !important; border: 0 !important; border-radius: calc(var(--u) * 14) !important; background: #fff4ea1f !important; font-size: calc(var(--u) * 16) !important; }
+html.orbit .top nav button:hover { background: var(--text) !important; color: var(--ink) !important; }
+html.orbit :is(.wrap, .grid2, .lesson, #view, section.page) { display: block; max-width: none; width: auto; margin: 0; padding: 0; }
+html.orbit section.page:not(.on) { display: none; }
+html.orbit :is(#lessonBox, .lesson) { max-width: calc(var(--u) * 1080); margin: 0 auto; padding: calc(var(--u) * 116) 0 calc(var(--u) * 40); background: none; border: 0; box-shadow: none; }
+html.orbit :is(#lessonBox > h2, .lhead h1) { position: fixed; left: calc(var(--u) * 64); top: calc(var(--u) * 34); margin: 0 !important; font-size: calc(var(--u) * 21); font-weight: 600; color: var(--dim); max-width: 60vw; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; z-index: 30; }
+html.orbit .lhead { margin-bottom: calc(var(--u) * 18); font-size: calc(var(--u) * 18); }
+html.orbit .lesson > .card, html.orbit .step.card { background: none; border: 0; box-shadow: none; padding: 0; max-width: none; }
+
+/* One step of a lesson */
+html.orbit .sp { max-width: none; }
+html.orbit .sp-top { margin: 0 0 calc(var(--u) * 38); } html.orbit .sp-bar { gap: calc(var(--u) * 7); } html.orbit .sp-bar i { height: calc(var(--u) * 8); background: #fff4ea26; } html.orbit .sp-bar i.done { background: var(--accent); } html.orbit .sp-bar i.on { background: var(--text); }
+html.orbit .sp-count { display: none; }
+html.orbit .sp-tag { padding: 0; background: none; color: var(--accent); font-size: calc(var(--u) * 18); font-weight: 600; margin: 0 0 calc(var(--u) * 8); }
+html.orbit :is(.sp-body h3, .step h3) { font-size: calc(var(--u) * 36); line-height: 1.16; font-weight: 700; letter-spacing: -.025em; margin: 0 0 calc(var(--u) * 30); }
+html.orbit .sp-idea { background: none; padding: 0; gap: calc(var(--u) * 26); } html.orbit .sp-idea p { font-size: calc(var(--u) * 30); line-height: 1.36; font-weight: 500; letter-spacing: -.01em; } html.orbit .sp-emoji { font-size: calc(var(--u) * 64); }
+html.orbit .sp-example { border: 0; border-radius: calc(var(--u) * 20); background: #fff4ea14; padding: calc(var(--u) * 20) calc(var(--u) * 26); margin-top: calc(var(--u) * 26); font-size: calc(var(--u) * 21); }
+html.orbit :is(.sp-opts, .opts) { display: grid; grid-template-columns: 1fr 1fr; gap: calc(var(--u) * 16); } html.orbit .sp-opts.three { grid-template-columns: repeat(3, 1fr); }
+html.orbit :is(.sp-opts button, .opts button, .sp-match button) { min-height: calc(var(--u) * 92); padding: calc(var(--u) * 14) calc(var(--u) * 26); border: 0; border-radius: calc(var(--u) * 22); background: var(--panel2); color: var(--text); font-size: calc(var(--u) * 22); font-weight: 600; text-align: left; gap: calc(var(--u) * 16); }
+html.orbit .sp-match button { min-height: calc(var(--u) * 68); font-size: calc(var(--u) * 19); }
+html.orbit .sp-key { width: calc(var(--u) * 32); height: calc(var(--u) * 32); font-size: calc(var(--u) * 16); border-radius: calc(var(--u) * 9); }
+html.orbit :is(.sp-opts, .opts, .sp-match) button:not(:disabled):is(:hover, :focus) { background: var(--text); color: var(--ink); outline: none !important; } html.orbit :is(.sp-opts, .sp-match) button:is(:hover, :focus) .sp-key { background: #0002; color: var(--ink); }
+html.orbit :is(.sp-opts button.right, .sp-match button.right, .opts button.good) { background: var(--good) !important; color: var(--ink) !important; opacity: 1; } html.orbit :is(.sp-opts button.wrong, .opts button.bad) { background: var(--bad) !important; color: var(--ink) !important; opacity: 1; }
+html.orbit .sp-match button.sel { background: var(--accent); color: var(--ink); }
+html.orbit .sp-order li { border: 0; border-radius: calc(var(--u) * 18); padding: calc(var(--u) * 12) calc(var(--u) * 14) calc(var(--u) * 12) calc(var(--u) * 24); font-size: calc(var(--u) * 20); }
+html.orbit .sp-fb { border: 0; border-radius: calc(var(--u) * 20); padding: calc(var(--u) * 18) calc(var(--u) * 26); margin-top: calc(var(--u) * 20); font-size: calc(var(--u) * 19); background: #fff4ea14; } html.orbit .sp-fb.good { background: #5cc0b42e; } html.orbit .sp-fb.bad { background: #f07f8a2e; }
+html.orbit .sp-chart, html.orbit #cc { height: calc(var(--u) * 330); border-radius: calc(var(--u) * 20); overflow: hidden; }
+html.orbit .sp-row, html.orbit .row { gap: calc(var(--u) * 12); margin-top: calc(var(--u) * 26); }
+html.orbit :is(.sp-row, .row, .sp-cont, .sp-body, .step) > button:not(.sp-opts button), html.orbit .btnlink { min-height: calc(var(--u) * 56); padding: 0 calc(var(--u) * 28); border: 0; border-radius: calc(var(--u) * 16); font-size: calc(var(--u) * 20); font-weight: 650; background: #fff4ea1f; display: inline-flex; align-items: center; }
+html.orbit button.primary { background: var(--text) !important; color: var(--ink) !important; border: 0; }
+html.orbit .sp-in, html.orbit .step input { height: calc(var(--u) * 56); width: calc(var(--u) * 260); font-size: calc(var(--u) * 24); border: 0; border-radius: calc(var(--u) * 16); background: #150f1ccc; padding: 0 calc(var(--u) * 20); }
+html.orbit :is(.sp-donebox, .donebox) { text-align: center; padding-top: calc(var(--u) * 60); } html.orbit :is(.sp-donebox, .donebox) .big { font-size: calc(var(--u) * 110); line-height: 1.1; } html.orbit .donebox h2 { font-size: calc(var(--u) * 46); font-weight: 700; margin: calc(var(--u) * 12) 0; } html.orbit .donebox .row { justify-content: center; }
+html.orbit :is(.hearts, .chbar) { font-size: calc(var(--u) * 20); }
+html.orbit .small { font-size: calc(var(--u) * 16); }
+
+/* Badges */
+html.orbit .shelf.all { display: grid; grid-template-columns: repeat(5, 1fr); gap: calc(var(--u) * 12); } html.orbit .shelf.all .badge { width: auto; background: #fff4ea0f; border: 0; border-radius: calc(var(--u) * 20); padding: calc(var(--u) * 18) calc(var(--u) * 12); font-size: calc(var(--u) * 16); } html.orbit .badge i { font-size: calc(var(--u) * 40); }
+html.orbit .fam { display: grid; gap: calc(var(--u) * 6); margin: 0 0 calc(var(--u) * 28); } html.orbit .fam .lb { font-size: calc(var(--u) * 19); }

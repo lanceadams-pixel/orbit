@@ -1,0 +1,111 @@
+/* Learn in Orbit's "Lounge" look (loaded last on every Learn page): Outfit, warm dusk colours, pill buttons,
+   a thick cream focus outline. Learn draws each unit as a metro line that ends in the boss test. */
+@font-face { font-family: Outfit; font-weight: 300; font-display: swap; src: url(/learn/fonts/outfit-300.woff2) format('woff2'); }
+@font-face { font-family: Outfit; font-weight: 400; font-display: swap; src: url(/learn/fonts/outfit-400.woff2) format('woff2'); }
+@font-face { font-family: Outfit; font-weight: 600; font-display: swap; src: url(/learn/fonts/outfit-600.woff2) format('woff2'); }
+
+:root { --bg: #2A2030; --panel: #2E2334; --panel2: #3A2A3F; --line: #FFF4EA1f; --text: #FFF4EA; --dim: #D9CCDD; --warm: #F2C9A8;
+  --accent: #E0864E; --violet: #8E6FD8; --teal: #3E8C8A; --focus: #FFF4EA; --good: #7CC7B8; --bad: #E86A6A; --warn: #E0864E; --locked: #5B4864;
+  --ink: #2A1A26; --sky: #F2C9A8; }
+body.learnpage { --bg: #241B29; }
+html, body { background: var(--bg); color: var(--text); font-family: Outfit, "Segoe UI", sans-serif; }
+h1, h2, .top .brand, .learnpage h1, .learnpage h2, .learnpage .brand { font-family: Outfit, "Segoe UI", sans-serif; font-weight: 300; letter-spacing: 0; }
+h3, .learnpage h3 { font-family: Outfit, "Segoe UI", sans-serif; font-weight: 600; }
+h1 { font-size: clamp(30px, 3.4vw, 54px); }
+a { color: var(--warm); }
+.muted, small { color: var(--dim); }
+
+/* Buttons: pills. Main = cream with dark text, the rest see-through cream with a thin cream border */
+button, .btnlink, .learnpage button, .learnpage .btnlink { border-radius: 999px; font-family: Outfit, "Segoe UI", sans-serif; font-weight: 600;
+  background: #FFF4EA1a; border: 2px solid #FFF4EA73; color: var(--text); }
+button.primary, .learnpage button.primary { background: var(--text); border-color: var(--text); color: var(--ink); }
+button.good { background: var(--good); border-color: var(--good); color: var(--ink); }
+button.bad { background: var(--bad); border-color: var(--bad); color: var(--ink); }
+button:hover { filter: none; background-color: #FFF4EA2e; }
+button.primary:hover { background: #fff; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible,
+.learnpage button:focus-visible, .learnpage a:focus-visible, .learnpage input:focus-visible, .node:focus-visible button,
+.subj:focus, [tabindex]:focus-visible, .on-focus, .nav-focus { outline: 5px solid var(--focus) !important; outline-offset: 3px; }
+input, select, textarea, .learnpage input, .learnpage select, .learnpage textarea { background: #1f1724; border: 2px solid var(--line); border-radius: 14px; color: var(--text); font-family: Outfit, sans-serif; }
+input:focus, select:focus, textarea:focus { border-color: var(--focus); }
+
+/* Panels and tiles: rounded 16px */
+.card, .learnpage .card, .stat { background: #2E2334e6; border: 1px solid var(--line); border-radius: 16px; }
+.pill { background: #FFF4EA1a; color: var(--dim); }
+.top, .learnpage .top { background: #2A2030d9; backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.top nav a { border-radius: 999px; font-weight: 600; }
+.top nav a.on { background: var(--text); color: var(--ink); }
+.top nav a:hover { background: #FFF4EA26; color: var(--text); }
+.tabs { background: var(--panel); }
+.tabs a.on { border-color: var(--accent); }
+.toast, .learnpage .toast { background: var(--text); color: var(--ink); border-radius: 999px; font-weight: 600; }
+.toast.err, .learnpage .toast.err { background: var(--bad); color: var(--ink); }
+.up { color: var(--good); } .down { color: var(--bad); }
+
+/* Chat */
+.side { background: #241B29; }
+.side .day:hover, .side .day.on { background: var(--panel2); }
+.msg .av { background: var(--violet); }
+.msg.me .av { background: var(--accent); color: var(--ink); }
+.compose { background: var(--panel); }
+
+/* Trading practice */
+.chart { background: #1f1724; }
+.choices button, .steps button { background: var(--panel); }
+.steps button.on { background: var(--text); border-color: var(--text); color: var(--ink); }
+.choices button.right, .feedback.good { background: #2c4a45; border-color: var(--good); }
+.choices button.wrong, .feedback.bad { background: #4a2a33; border-color: var(--bad); }
+.flash .back { background: #3a2a3f; }
+.lesson-link:hover, .lesson-link.on, .wl:hover, .wl.on { background: var(--panel2); }
+.sidepick .buy.on { background: var(--good); color: var(--ink); } .sidepick .sell.on { background: var(--bad); color: var(--ink); }
+
+/* ---------- Learn ---------- */
+body.learnpage { background: var(--bg); }
+#bg { background: radial-gradient(70% 40% at 70% 20%, #E0864E26, transparent 70%), radial-gradient(60% 40% at 15% 90%, #8E6FD81f, transparent 70%) !important; }
+#bg svg { opacity: .06; }
+.me .lvl { color: var(--warm); }
+.me .lvl i b, .bar b { background: linear-gradient(90deg, var(--warm), var(--accent)); }
+.biglv { background: linear-gradient(145deg, #FFF4EA, var(--warm)); color: var(--ink); box-shadow: 0 14px 40px #E0864E33; border-radius: 24px; font-family: Outfit, sans-serif; font-weight: 600; }
+.subj, .learnpage .subj { border-radius: 16px; background: color-mix(in srgb, var(--c) 18%, var(--panel)); border: 1px solid #FFF4EA14; }
+.subj:hover, .subj:focus { transform: scale(1.03); box-shadow: 0 0 0 5px var(--focus), 0 16px 40px #0008; }
+.subj .rank b { color: var(--warm); }
+.steps span.done { color: var(--good); }
+.badge { border-radius: 16px; background: #FFF4EA0d; }
+.badge.got { background: linear-gradient(160deg, #E0864E33, #2E2334); box-shadow: inset 0 0 0 1px #F2C9A866; }
+.shelf.all .badge em, .lb.me b, .simout b { color: var(--warm); }
+.steps span { background: #FFF4EA14; } .steps span.on { background: var(--text); color: var(--ink); }
+.learnpage .opts button { background: var(--panel2); border-radius: 16px; border: 2px solid transparent; }
+.learnpage .opts button.good { background: #2c4a45; border-color: var(--good); } .learnpage .opts button.bad { background: #4a2a33; border-color: var(--bad); }
+.learnpage .flip > div { background: var(--panel2); } .learnpage .flip .back { background: #4a3550; }
+.step.boss { box-shadow: 0 0 0 2px var(--accent), 0 20px 60px #E0864E33; }
+.timer { font-family: Outfit, sans-serif; }
+.dna .empty { background: var(--locked); }
+
+/* Each unit is a metro line: stations along one track, ending in the boss test */
+.learnpage .unithead { background: transparent; padding: 0 4px; }
+.unithead > span { width: 54px; height: 54px; border-radius: 16px; display: grid; place-items: center; background: color-mix(in srgb, var(--c) 45%, var(--panel)); font-size: 26px; }
+.unithead h2 { font-size: 30px; }
+.path { flex-direction: row; align-items: flex-start; justify-content: flex-start; gap: 0; padding: 34px 8px 18px; overflow-x: auto; scrollbar-width: thin; }
+.node { transform: none !important; width: 150px; flex: none; }
+.node::before { content: ''; position: absolute; top: 21px; left: -50%; right: 50%; height: 8px; background: var(--accent); z-index: 0; }
+.node:first-child::before { display: none; }
+.node.locked::before, .node.boss.locked::before { background: var(--locked); }
+.node.cur::before, .node.open::before { background: var(--accent); }
+.node button, .learnpage .node button { position: relative; z-index: 1; width: 50px; height: 50px; padding: 0; border-radius: 50%; font: 600 18px Outfit, sans-serif;
+  background: var(--bg); color: var(--text); border: 6px solid var(--accent); box-shadow: none; transition: transform .15s, box-shadow .15s; }
+.node.done button, .learnpage .node.done button { background: var(--accent); border-color: var(--accent); color: var(--ink); box-shadow: none; }
+.node.cur button { background: var(--text); border-color: var(--accent); color: var(--ink); box-shadow: 0 0 0 7px #E0864E40; }
+.node.open button { border-color: var(--accent); }
+.node.locked button, .learnpage .node.locked button { background: var(--bg); border-color: var(--locked); color: #9c8aa3; box-shadow: none; font-size: 14px; }
+.node:hover button { transform: scale(1.08); }
+.node:active button { transform: scale(.96); box-shadow: none; }
+.node:focus-visible button, .node:focus button { box-shadow: 0 0 0 5px var(--focus) !important; }
+.node span { margin-top: 12px; font-size: 15px; line-height: 1.25; padding: 0 6px; }
+.node.locked span { color: #a796ad; }
+.node em { top: -30px; background: var(--text); color: var(--ink); border-radius: 999px; font-weight: 600; letter-spacing: .06em; }
+.node.boss { width: 190px; }
+.node.boss button, .learnpage .node.boss button { width: 64px; height: 64px; margin-top: -7px; border-radius: 18px; font-size: 30px; background: var(--panel2); border: 6px solid var(--accent); box-shadow: 0 0 0 6px #E0864E2e; }
+.node.boss.done button { background: var(--accent); }
+.node.boss.locked button, .learnpage .node.boss.locked button { background: var(--bg); border-color: var(--locked); box-shadow: none; filter: none; }
+.node.boss span { font-weight: 600; color: var(--warm); }
+.node.boss.locked span { color: #a796ad; }

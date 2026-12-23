@@ -1,0 +1,41 @@
+/* Apps are shown as their bare logo everywhere: no tile, no border, no background. Loaded last. */
+.app-face.logo-only { background: none !important; box-shadow: none !important; border-radius: 0 !important; overflow: visible; padding: 0 !important;
+  display: grid; place-items: center; }
+.app-face.logo-only .app-logo { position: absolute; left: 11%; top: 11%; width: 78%; height: 78%; object-fit: contain; border-radius: 0; filter: drop-shadow(0 .6vh 1.2vh #0007); transition: filter .18s; }
+.app-word { font: 600 15cqw/1.05 var(--head); color: var(--text); text-align: center; text-shadow: 0 2px 12px #0008; }
+
+/* The boxes the logos used to sit in */
+.hcard.lcard.lwatch, body.h2.home .hcard.lcard.lwatch, body.home .hcard.app:has(.logo-only), .g-cell:has(.logo-only), .lz-app, .go-cover.app {
+  background: none !important; box-shadow: none !important; overflow: visible !important; border-radius: 0 !important; }
+.lz-app { width: 17vh; height: 15vh; }
+.lz-apps { margin-left: -1.6vh; }              /* logos line up with their heading */
+.go-cover.app { aspect-ratio: 16 / 10; }
+.go-cover.app .app-face.logo-only { inset: 0; width: 100%; height: 100%; }
+/* "All apps" is a bare sign too: nine dots */
+body.h2.home .hcard.lcard.lall { background: none !important; box-shadow: none !important; width: 17vh; overflow: visible !important; padding: 0 !important; align-items: center; justify-content: center; }
+.lall small { display: none; }
+.lall::before { content: ''; width: 6.3vh; height: 6.3vh; margin-bottom: 1vh; background: radial-gradient(circle closest-side, var(--text) 74%, transparent 80%) 0 0 / 2.1vh 2.1vh; opacity: .9; }
+body.h2 .lall b { font-size: 1.9vh; }
+body.h2.home .hslot.focus:has(.lall) { transform: scale(1.14) !important; }
+.hslot.focus .lall::before { filter: drop-shadow(0 0 1.2vh #fffc); opacity: 1; }
+body.h2.home .hcard.lcard.lwatch { width: 17vh; }
+.lwatch .lw-line { display: none; }          /* the live line is shown at the top of Home for the selected app */
+.case.apptile .app-face.logo-only { box-shadow: none !important; }
+.slot:has(.apptile) .shadow { display: none; }
+
+/* Selected: the logo grows and glows around its own shape */
+.hslot.focus .hcard.lwatch, body.h2 .hslot.focus .hcard.lwatch, .hslot.focus .hcard.app:has(.logo-only), .g-cell.sel:has(.logo-only), .lz-app.focus { box-shadow: none !important; }
+.hslot.focus .app-logo, .g-cell.sel .app-logo, .lz-app.focus .app-logo, .slot.sel .app-logo {
+  filter: drop-shadow(0 0 .25vh #fff) drop-shadow(0 0 .25vh #fff) drop-shadow(0 0 2vh #fff9); }
+body.h2.home .hslot.focus:has(.lwatch) { transform: scale(1.14) !important; }
+body.h2.h2-ontabs .hslot.focus .app-logo { filter: drop-shadow(0 .6vh 1.2vh #0007); }
+.lz-app.focus { transform: scale(1.12); }
+
+/* Pages without a big title at the top name the selected app under its logo */
+.app-tag { position: absolute; left: -20%; right: -20%; top: 100%; margin-top: 0; text-align: center; font: 600 1.7vh/1 var(--head); color: var(--text); opacity: 0; white-space: nowrap; }
+.lz-app.focus .app-tag, .g-cell.sel .app-tag { opacity: 1; }
+#home-rows .app-tag, .go-cover .app-tag { display: none; }
+.lz-apps { row-gap: 4vh; }
+.lz-body { padding-top: 1.5vh; padding-bottom: 4vh; gap: 4.6vh; }
+.lz-label { margin-bottom: .6vh; }
+@media (prefers-reduced-motion: reduce) { .app-logo { transition: none; } }

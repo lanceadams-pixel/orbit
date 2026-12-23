@@ -1,0 +1,124 @@
+/* Music. One room: its walls are the colour of the song's cover (set by music.js), the cover stands on the control bar.
+   Sizes are in design pixels of a 1366x768 screen (--u), so it looks the same on any screen. */
+@font-face { font-family: Onest; src: url(fonts/onest.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+#mroom.mx { --u: min(0.0732vw, 0.1302vh); --room: hsl(281 22% 25%); --deep: hsl(281 22% 16%); --lift: hsl(281 20% 35%); --tint: hsl(281 24% 80%); --cream: #fff4ea; --ink: #150f1c; --bar: calc(var(--u) * 96); --top: calc(var(--u) * 84);
+  background: var(--room); color: var(--cream); font: 400 calc(var(--u) * 17)/1.35 Onest, "Segoe UI", sans-serif; transition: background-color .9s; }
+#mroom.mx.mxpad { --bar: calc(var(--u) * 126); }
+#mroom.mx * { box-sizing: border-box; }
+.mx :where(h1, h2, p, b, small, em, u, button) { margin: 0; }
+#mroom.mx :is(h1, h2, p, b, small, span) { font-family: inherit; text-shadow: none; }
+#mroom.mx .mx-top { background: none; } #mroom.mx main { position: static; padding: 0; margin: 0; }
+#mroom.mx button { background: none; border: 0; padding: 0; color: inherit; font: inherit; text-align: left; cursor: pointer; outline: none; }
+#mroom.mx h1 { font-weight: 700; letter-spacing: -.025em; line-height: 1.05; }
+#mroom.mx h2 { font-size: calc(var(--u) * 21); font-weight: 650; letter-spacing: -.01em; }
+#mroom.mx .mi { display: inline-block; flex: none; width: 1.25em; height: 1.25em; background: currentColor; -webkit-mask: var(--i) center / contain no-repeat; mask: var(--i) center / contain no-repeat; }
+#mroom.mx .f { cursor: pointer; outline: none; transition: transform .16s cubic-bezier(.2,.9,.3,1.2), box-shadow .16s, background-color .16s, color .16s; }
+.mx-empty { opacity: .75; padding: calc(var(--u) * 8) 0; } .mx-empty.big { font-size: calc(var(--u) * 26); padding-top: calc(var(--u) * 60); }
+
+/* ---------- Top: where you are, and search ---------- */
+.mx-top { position: absolute; left: 0; right: 0; top: 0; height: var(--top); padding: 0 calc(var(--u) * 44) 0 calc(var(--u) * 36); display: flex; align-items: center; gap: calc(var(--u) * 14); z-index: 3; transition: opacity .6s; }
+#mroom.mx .mx-home { width: calc(var(--u) * 46); height: calc(var(--u) * 46); border-radius: 50%; display: grid; place-items: center; font-size: calc(var(--u) * 19); }
+.mx-tabs { display: flex; gap: calc(var(--u) * 4); margin-right: auto; }
+#mroom.mx .mx-tab { padding: calc(var(--u) * 10) calc(var(--u) * 18); border-radius: 99px; font-size: calc(var(--u) * 19); font-weight: 600; opacity: .72; }
+#mroom.mx .mx-tab.on { opacity: 1; background: var(--deep); }
+#mroom.mx .mx-find { width: calc(var(--u) * 330); height: calc(var(--u) * 48); padding: 0 calc(var(--u) * 20); border-radius: 99px; background: var(--deep); display: flex; align-items: center; gap: calc(var(--u) * 12); font-size: calc(var(--u) * 18); white-space: pre; overflow: hidden; }
+.mx-q { opacity: .75; } .mx-q.typed { opacity: 1; font-weight: 600; } .mx-caret { display: none; width: 2px; height: 1.2em; background: currentColor; margin-left: calc(var(--u) * -10); animation: mxblink 1s steps(1) infinite; } .mx-find.on .mx-caret { display: block; } @keyframes mxblink { 50% { opacity: 0; } }
+#mroom.mx .mx-find.on { box-shadow: 0 0 0 calc(var(--u) * 2) var(--tint); }
+#mroom.mx .mx-home.focus, #mroom.mx .mx-tab.focus, #mroom.mx .mx-find.focus, #mroom.mx .mx-chip.focus, #mroom.mx .mx-src.focus { background: var(--cream); color: var(--ink); opacity: 1; }
+.mx-find.focus .mx-q { opacity: 1; }
+
+/* ---------- Pages ---------- */
+.mx-v { position: absolute; left: 0; right: 0; top: var(--top); bottom: var(--bar); padding: calc(var(--u) * 10) calc(var(--u) * 44) calc(var(--u) * 40); overflow: hidden auto; display: none; scrollbar-width: none; scroll-behavior: smooth; }
+.mx-v::-webkit-scrollbar { display: none; }
+.mx-v.show { display: block; }
+.mx-v .f { scroll-margin: calc(var(--u) * 96) calc(var(--u) * 60) calc(var(--u) * 34); }
+.mx-v > h2 { margin: calc(var(--u) * 34) 0 calc(var(--u) * 14); }
+.mx-head { display: flex; align-items: center; gap: calc(var(--u) * 10); flex-wrap: wrap; margin-bottom: calc(var(--u) * 22); }
+.mx-head h1 { font-size: calc(var(--u) * 40); margin-right: calc(var(--u) * 16); } .mx-head .sp { flex: 1; } .mx-head > span:first-child { opacity: .75; margin-right: calc(var(--u) * 6); }
+#mroom.mx .mx-btn { display: inline-flex; align-items: center; gap: calc(var(--u) * 10); height: calc(var(--u) * 48); padding: 0 calc(var(--u) * 24); border-radius: calc(var(--u) * 14); background: var(--lift); font-size: calc(var(--u) * 18); font-weight: 650; white-space: nowrap; }
+#mroom.mx .mx-btn.main { background: var(--cream); color: var(--ink); }
+#mroom.mx .mx-btn.f.focus { box-shadow: 0 0 0 calc(var(--u) * 3) var(--room), 0 0 0 calc(var(--u) * 7) var(--cream); transform: scale(1.04); }
+#mroom.mx .mx-chip, #mroom.mx .mx-src { display: inline-flex; align-items: center; gap: calc(var(--u) * 9); height: calc(var(--u) * 42); padding: 0 calc(var(--u) * 16); border-radius: 99px; font-weight: 600; font-size: calc(var(--u) * 16); opacity: .82; white-space: nowrap; }
+#mroom.mx .mx-chip.on, #mroom.mx .mx-src.on { background: var(--deep); opacity: 1; }
+#mroom.mx .mx-chip.focus, #mroom.mx .mx-src.focus { background: var(--cream); color: var(--ink); opacity: 1; }
+.mx-src img { width: calc(var(--u) * 24); height: calc(var(--u) * 24); object-fit: contain; }
+
+/* Covers */
+.mx-art { background: var(--deep) center / cover no-repeat; border-radius: calc(var(--u) * 10); position: relative; flex: none; display: grid; place-items: center; font-size: calc(var(--u) * 30); color: var(--tint); }
+.mx-art.round { border-radius: 50%; }
+#mroom.mx .mx-x { display: none; place-items: center; flex: none; width: calc(var(--u) * 38); height: calc(var(--u) * 38); border-radius: 50%; background: var(--ink); color: var(--cream); font-size: calc(var(--u) * 16); }
+#mroom.mx .f.focus .mx-x { display: grid; } #mroom.mx .mx-x:hover { transform: scale(1.12); }
+
+/* For you: one big thing to press, and what you played last */
+.mx-first { display: grid; grid-template-columns: calc(var(--u) * 640) 1fr; gap: calc(var(--u) * 36); align-items: start; }
+.mx-hero { height: calc(var(--u) * 268); border-radius: calc(var(--u) * 26); background: var(--deep); display: flex; overflow: hidden; }
+.mx-hero .mx-art { width: calc(var(--u) * 268); height: 100%; border-radius: 0; font-size: calc(var(--u) * 80); } .mx-hero .mx-art.round { border-radius: 50%; width: calc(var(--u) * 212); height: calc(var(--u) * 212); margin: calc(var(--u) * 28) 0 0 calc(var(--u) * 28); }
+.mx-hero .tx { flex: 1; min-width: 0; padding: calc(var(--u) * 28); display: flex; flex-direction: column; align-items: flex-start; } #mroom.mx .mx-hero .mx-btn { margin-top: auto; }
+.mx-hero h1 { font-size: calc(var(--u) * 38); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; padding-bottom: .08em; } .mx-hero p { margin-top: calc(var(--u) * 10); opacity: .8; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+#mroom.mx .mx-hero.focus { box-shadow: 0 0 0 calc(var(--u) * 4) var(--cream); }
+.mx-quick h2 { margin: calc(var(--u) * 2) 0 calc(var(--u) * 10); } .mx-quick .gd { display: grid; grid-template-columns: 1fr 1fr; gap: calc(var(--u) * 4) calc(var(--u) * 10); }
+
+/* A song on a line */
+.mx-li { display: flex; align-items: center; gap: calc(var(--u) * 14); padding: calc(var(--u) * 8); border-radius: calc(var(--u) * 14); min-width: 0; height: calc(var(--u) * 72); }
+.mx-li .mx-art { width: calc(var(--u) * 56); height: calc(var(--u) * 56); font-size: calc(var(--u) * 20); border-radius: calc(var(--u) * 8); }
+#mroom.mx .tx { min-width: 0; flex: 1; } .mx-li b, .mx-li small, .mx-card b, .mx-card small, .st b, .st small { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.mx-li b { font-weight: 600; font-size: calc(var(--u) * 17); } .mx-li small, .mx-card small, .st small { font-size: calc(var(--u) * 15); opacity: .75; }
+.mx-li em { font-style: normal; font-weight: 700; font-size: calc(var(--u) * 22); width: calc(var(--u) * 36); text-align: center; color: var(--tint); font-variant-numeric: tabular-nums; }
+#mroom.mx .mx-li.focus { background: var(--cream); color: var(--ink); } #mroom.mx .mx-li.focus em { color: inherit; }
+.mx-three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: calc(var(--u) * 6) calc(var(--u) * 18); }
+
+/* A shelf of covers */
+.mx-shelf { position: relative; margin-top: calc(var(--u) * 32); } .mx-shelf h2 { margin-bottom: calc(var(--u) * 12); padding-right: calc(var(--u) * 110); }
+.mx-row { display: flex; gap: calc(var(--u) * 20); overflow: auto hidden; scrollbar-width: none; scroll-behavior: smooth; padding: calc(var(--u) * 7); margin: calc(var(--u) * -7); } .mx-row::-webkit-scrollbar { display: none; }
+#mroom.mx .mx-arr { position: absolute; right: 0; top: calc(var(--u) * -6); width: calc(var(--u) * 38); height: calc(var(--u) * 38); border-radius: 50%; background: var(--deep); display: grid; place-items: center; } #mroom.mx .mx-arr[data-roll="-1"] { right: calc(var(--u) * 46); } #mroom.mx .mx-arr:hover { background: var(--cream); color: var(--ink); } #mroom.mx.mxpad .mx-arr { display: none; }
+.mx-card { width: calc(var(--u) * 164); flex: none; } .mx-card .mx-art { width: 100%; height: calc(var(--u) * 164); margin-bottom: calc(var(--u) * 10); transition: box-shadow .16s; font-size: calc(var(--u) * 48); } .mx-card b { font-weight: 600; font-size: calc(var(--u) * 16); }
+#mroom.mx .mx-card.focus .mx-art { box-shadow: 0 0 0 calc(var(--u) * 4) var(--cream); } .mx-card .mx-x { position: absolute; right: calc(var(--u) * 8); bottom: calc(var(--u) * 8); }
+.mx-grid { display: grid; grid-template-columns: repeat(auto-fill, calc(var(--u) * 164)); gap: calc(var(--u) * 24) calc(var(--u) * 20); }
+
+/* Your music, artist */
+.mx-liked { display: flex; align-items: center; gap: calc(var(--u) * 20); padding: calc(var(--u) * 24) calc(var(--u) * 28); border-radius: calc(var(--u) * 26); background: var(--deep); } #mroom.mx .mx-liked > .mi { width: calc(var(--u) * 64); height: calc(var(--u) * 64); color: #f07f8a; } .mx-liked > div { flex: 1; } .mx-liked h1 { font-size: calc(var(--u) * 34); } .mx-liked p { opacity: .8; margin-top: calc(var(--u) * 6); } #mroom.mx .mx-liked .mx-btn.f.focus { box-shadow: 0 0 0 calc(var(--u) * 3) var(--deep), 0 0 0 calc(var(--u) * 7) var(--cream); }
+.mx-who { display: flex; gap: calc(var(--u) * 36); align-items: center; } .mx-who .mx-art { width: calc(var(--u) * 230); height: calc(var(--u) * 230); font-size: calc(var(--u) * 80); } .mx-who h1 { font-size: calc(var(--u) * 58); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; padding-bottom: .1em; } .mx-who p { max-width: calc(var(--u) * 760); margin: calc(var(--u) * 12) 0 calc(var(--u) * 22); opacity: .85; font-size: calc(var(--u) * 19); } .mx-who .b { display: flex; gap: calc(var(--u) * 12); }
+
+/* On-screen keyboard (controller) */
+.mx-kb { display: grid; grid-template-columns: repeat(10, 1fr); gap: calc(var(--u) * 7); margin-bottom: calc(var(--u) * 20); } .mx-kb.closed { display: none; } .mx-kb span { height: calc(var(--u) * 44); border-radius: calc(var(--u) * 11); background: var(--deep); display: grid; place-items: center; font-weight: 600; } #mroom.mx .mx-kb .focus { background: var(--cream); color: var(--ink); }
+
+/* ---------- Playing ---------- */
+.mx-np { padding: 0; overflow: hidden; }
+.np-cover { position: absolute; left: 0; bottom: 0; height: 100%; aspect-ratio: 1; background: var(--deep) center / cover no-repeat; border-radius: 0 calc(var(--u) * 30) 0 0; box-shadow: calc(var(--u) * 16) 0 calc(var(--u) * 60) #0003; }
+.np-cover.none { background: var(--deep); } .np-cover.none::after { content: ''; position: absolute; inset: 34%; background: var(--lift); -webkit-mask: url(icons/music-notes.svg) center / contain no-repeat; mask: url(icons/music-notes.svg) center / contain no-repeat; }
+.np-side { position: absolute; left: calc(100vh - var(--top) - var(--bar) + var(--u) * 56); right: calc(var(--u) * 44); top: calc(var(--u) * 6); bottom: calc(var(--u) * 22); display: flex; flex-direction: column; align-items: flex-start; }
+#mroom.mx .np-title { font-size: calc(var(--u) * 46); max-width: 100%; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; padding-bottom: .1em; }
+#mroom.mx .np-artist { font-size: calc(var(--u) * 21); font-weight: 550; color: var(--tint); padding: calc(var(--u) * 3) calc(var(--u) * 12); margin-left: calc(var(--u) * -12); border-radius: calc(var(--u) * 10); max-width: 100%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; flex: none; } #mroom.mx .np-artist.focus { background: var(--cream); color: var(--ink); }
+.np-ly, .np-queue { flex: 1; min-height: 0; width: 100%; overflow: hidden; display: none; position: relative; margin: calc(var(--u) * 14) 0; }
+#mroom.mx[data-side="lines"] .np-ly, #mroom.mx[data-side="plain"] .np-ly { display: block; -webkit-mask: linear-gradient(#0000, #000 14%, #000 80%, #0000); mask: linear-gradient(#0000, #000 14%, #000 80%, #0000); }
+#mroom.mx[data-side="queue"] .np-queue { display: block; overflow: hidden auto; scrollbar-width: none; padding: calc(var(--u) * 4); }
+.np-in { position: relative; transition: transform .5s cubic-bezier(.2,.8,.2,1); } #mroom.mx[data-side="plain"] .np-in { transition: transform 1s linear; font-size: calc(var(--u) * 24); line-height: 1.6; font-weight: 550; }
+.np-in p { font-size: calc(var(--u) * 27); line-height: 1.24; font-weight: 650; letter-spacing: -.012em; padding: calc(var(--u) * 9) 0; opacity: .42; cursor: pointer; transition: opacity .3s, font-size .3s; } .np-in p.near { opacity: .62; } .np-in p:hover { opacity: .9; }
+#mroom.mx .np-in p.now { opacity: 1; font-size: calc(var(--u) * 42); line-height: 1.12; font-weight: 750; letter-spacing: -.02em; }
+.np-in p.now span { --f: var(--p, 0%); background: linear-gradient(90deg, var(--cream) var(--f), color-mix(in srgb, var(--cream) 46%, var(--room)) calc(var(--f) + 3%)); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-box-decoration-break: slice; box-decoration-break: slice; }
+.np-msg { font-size: calc(var(--u) * 22); opacity: .8; margin-top: calc(var(--u) * 22); } .np-msg:empty { display: none; } #mroom.mx[data-side="queue"] .np-msg { font-size: calc(var(--u) * 16); margin-top: calc(var(--u) * 12); }
+.np-tools { display: flex; gap: calc(var(--u) * 6); margin-top: auto; flex: none; }
+
+/* ---------- The bar: always there ---------- */
+.mx-bar { position: absolute; left: 0; right: 0; bottom: 0; height: var(--bar); padding: 0; display: block; font-size: inherit; color: var(--cream); background: var(--deep); z-index: 4; transition: background-color .9s, transform .6s; }
+.mx-seek { position: absolute; left: 0; right: 0; top: 0; height: calc(var(--u) * 10); background: var(--lift); z-index: 1; } .mx-seek i { position: absolute; inset: 0 auto 0 0; background: var(--cream); } .mx-seek::after { content: ''; position: absolute; inset: calc(var(--u) * -8) 0; }
+#mroom.mx .mx-seek { transition: height .15s, top .15s; } #mroom.mx .mx-seek.focus, .mx-seek:hover { top: calc(var(--u) * -8); height: calc(var(--u) * 18); }
+#mroom.mx .mx-song { position: absolute; left: calc(var(--u) * 28); top: calc(var(--u) * 20); width: calc(var(--u) * 400); height: calc(var(--u) * 66); padding: 0 calc(var(--u) * 12) 0 calc(var(--u) * 6); border-radius: calc(var(--u) * 14); display: flex; align-items: center; gap: calc(var(--u) * 14); }
+.sa { width: calc(var(--u) * 54); height: calc(var(--u) * 54); border-radius: calc(var(--u) * 9); flex: none; background: var(--lift) center / cover; } .st { min-width: 0; } .st b { font-weight: 600; font-size: calc(var(--u) * 17); }
+#mroom.mx .mx-song.focus { background: var(--cream); color: var(--ink); } #mroom.mx .mx-song.idle { display: none; }
+.mx-keys { position: absolute; left: 50%; top: calc(var(--u) * 21); transform: translateX(-50%); display: flex; align-items: center; gap: calc(var(--u) * 14); }
+#mroom.mx .mx-k { width: calc(var(--u) * 52); height: calc(var(--u) * 52); border-radius: 50%; display: grid; place-items: center; font-size: calc(var(--u) * 20); } #mroom.mx .mx-k.big { width: calc(var(--u) * 64); height: calc(var(--u) * 64); background: var(--cream); color: var(--ink); font-size: calc(var(--u) * 23); }
+#mroom.mx .mx-k.focus { background: var(--cream); color: var(--ink); } #mroom.mx .mx-k.big.focus { box-shadow: 0 0 0 calc(var(--u) * 3) var(--deep), 0 0 0 calc(var(--u) * 7) var(--cream); }
+.mx-time { position: absolute; left: calc(50% + var(--u) * 122); top: calc(var(--u) * 42); font-variant-numeric: tabular-nums; opacity: .8; font-size: calc(var(--u) * 16); }
+.mx-vol { position: absolute; right: calc(var(--u) * 32); top: calc(var(--u) * 29); height: calc(var(--u) * 48); padding: 0 calc(var(--u) * 16); border-radius: 99px; display: flex; align-items: center; gap: calc(var(--u) * 12); } .mx-vol u { position: relative; width: calc(var(--u) * 150); height: calc(var(--u) * 8); border-radius: 9px; background: var(--lift); overflow: hidden; } .mx-vol u i { position: absolute; inset: 0 auto 0 0; background: currentColor; border-radius: 9px; }
+#mroom.mx .mx-vol.focus { background: var(--cream); color: var(--ink); } .mx-vol.focus u { background: #0003; }
+.mx-hints { display: none; } #mroom.mx.mxpad .mx-hints { position: absolute; left: calc(var(--u) * 40); bottom: calc(var(--u) * 9); display: flex; gap: calc(var(--u) * 24); font-size: calc(var(--u) * 14); opacity: .85; } .mx-hints > span { display: inline-flex; align-items: center; gap: calc(var(--u) * 7); }
+
+.mx-note { position: absolute; left: 50%; bottom: calc(var(--bar) + var(--u) * 26); transform: translateX(-50%); z-index: 6; background: var(--cream); color: var(--ink); font-weight: 600; padding: calc(var(--u) * 13) calc(var(--u) * 24); border-radius: calc(var(--u) * 14); max-width: 76%; box-shadow: 0 calc(var(--u) * 10) calc(var(--u) * 40) #0006; }
+
+/* ---------- Quiet: after 30 seconds of Music mode only the cover, the words and a thin line of time are left ---------- */
+#mroom.mx.ambient { --bar: calc(var(--u) * 6); --top: 0px; cursor: none; }
+#mroom.mx.ambient .mx-top, #mroom.mx.ambient .np-tools, #mroom.mx.ambient .mx-note { opacity: 0; pointer-events: none; }
+#mroom.mx.ambient .mx-bar > :not(.mx-seek) { display: none; } #mroom.mx.ambient .np-side { top: calc(var(--u) * 44); } #mroom.mx.ambient .np-cover { border-radius: 0; }
+#mroom.mx.ambient .np-in p { font-size: calc(var(--u) * 30); } #mroom.mx.ambient .np-in p.now { font-size: calc(var(--u) * 50); }
+@media (prefers-reduced-motion: reduce) { #mroom.mx *, #mroom.mx { transition: none !important; animation: none !important; } }

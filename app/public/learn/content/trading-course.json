@@ -1,0 +1,4715 @@
+{
+  "tracks": [
+    {
+      "id": "forex",
+      "title": "Forex",
+      "icon": "💱",
+      "blurb": "Currencies, following the BabyPips School order: from what forex is to risk and your trading plan.",
+      "lessons": [
+        {
+          "id": "fx-1",
+          "title": "What forex is and how a currency pair works",
+          "minutes": 7,
+          "explain": [
+            "Forex is the market where one currency is swapped for another. It's the biggest market in the world and runs 24 hours a day from Monday morning in Asia to Friday evening in New York.",
+            "Currencies always trade in pairs, like EUR/USD = 1.0800. The first currency (EUR) is the base, the second (USD) is the quote. The price says how much of the quote currency one unit of the base costs: one euro costs 1.08 dollars.",
+            "If you buy EUR/USD you are betting the euro gets stronger against the dollar (the number goes up). If you sell it, you're betting the euro gets weaker (the number goes down). You can profit from either direction.",
+            "The 'major' pairs all include the US dollar: EUR/USD, GBP/USD, USD/JPY, USD/CHF, AUD/USD, USD/CAD and NZD/USD. They have the most traders, so they're the cheapest to trade."
+          ],
+          "video": "what is forex trading explained for beginners babypips",
+          "yt": {
+            "id": "fHGGZ2KBEMg",
+            "title": "What Is Forex Trading? (Video 1 of 13)",
+            "channel": "Rayner Teo"
+          },
+          "read": "https://www.babypips.com/learn/forex/what-is-forex",
+          "exercise": "trend",
+          "quiz": [
+            {
+              "q": "In GBP/USD = 1.2700, which currency is the base?",
+              "options": [
+                "GBP",
+                "USD",
+                "Both",
+                "Neither"
+              ],
+              "answer": 0,
+              "why": "The first currency in a pair is the base. 1 GBP costs 1.27 USD."
+            },
+            {
+              "q": "You think the euro will get weaker against the dollar. What do you do with EUR/USD?",
+              "options": [
+                "Buy it",
+                "Sell it",
+                "Nothing, you can only profit when prices rise",
+                "Buy USD/EUR only"
+              ],
+              "answer": 1,
+              "why": "Selling a pair profits when the base (EUR) weakens against the quote (USD)."
+            },
+            {
+              "q": "Which of these is a 'major' pair?",
+              "options": [
+                "EUR/GBP",
+                "USD/JPY",
+                "GBP/JPY",
+                "EUR/TRY"
+              ],
+              "answer": 1,
+              "why": "Majors all include the US dollar. EUR/GBP and GBP/JPY are crosses; EUR/TRY is an exotic."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Base currency",
+              "back": "The first currency in a pair; the price shows what ONE unit of it costs."
+            },
+            {
+              "front": "Quote currency",
+              "back": "The second currency in a pair; the price is measured in it."
+            },
+            {
+              "front": "Buying a pair means…",
+              "back": "Betting the base currency strengthens against the quote currency."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "One euro costs 1.08 dollars. If the euro gets stronger, the number 1.08…",
+              "options": [
+                "Goes up",
+                "Goes down",
+                "Stays the same",
+                "Turns negative"
+              ],
+              "answer": 0,
+              "why": "A stronger euro costs more dollars, so EUR/USD rises."
+            },
+            {
+              "type": "concept",
+              "emoji": "🌍",
+              "text": "Forex is the market where one currency is swapped for another. It is the biggest market in the world and runs 24 hours a day, from Monday morning in Asia to Friday evening in New York."
+            },
+            {
+              "type": "concept",
+              "emoji": "⚖️",
+              "text": "Currencies always trade in pairs. In EUR/USD = 1.0800 the first currency (EUR) is the base and the second (USD) is the quote. The price is what ONE unit of the base costs.",
+              "example": "EUR/USD = 1.0800 → one euro costs 1.08 dollars."
+            },
+            {
+              "type": "choice",
+              "q": "In GBP/USD = 1.2700, which currency is the base?",
+              "options": [
+                "GBP",
+                "USD",
+                "Both",
+                "Neither"
+              ],
+              "answer": 0,
+              "why": "The first currency in a pair is the base. 1 GBP costs 1.27 USD.",
+              "rec": [
+                "quiz",
+                0
+              ],
+              "hint": "The base is always the first currency."
+            },
+            {
+              "type": "calc",
+              "q": "EUR/USD is 1.0800. How many dollars do 500 euros cost?",
+              "answer": 540,
+              "unit": "$",
+              "why": "500 × 1.08 = $540.",
+              "hint": "Multiply the euros by the price."
+            },
+            {
+              "type": "concept",
+              "emoji": "↕️",
+              "text": "Buy EUR/USD if you think the euro will get stronger (the number rises). Sell it if you think the euro will get weaker (the number falls). You can profit in either direction."
+            },
+            {
+              "type": "choice",
+              "q": "You think the euro will get weaker against the dollar. What do you do with EUR/USD?",
+              "options": [
+                "Buy it",
+                "Sell it",
+                "Nothing, you can only profit when prices rise",
+                "Buy USD/EUR only"
+              ],
+              "answer": 1,
+              "why": "Selling a pair profits when the base (EUR) weakens against the quote (USD).",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "⭐",
+              "text": "The 'major' pairs all include the US dollar: EUR/USD, GBP/USD, USD/JPY, USD/CHF, AUD/USD, USD/CAD and NZD/USD. Most traders use them, so they are the cheapest to trade."
+            },
+            {
+              "type": "choice",
+              "q": "Which of these is a 'major' pair?",
+              "options": [
+                "EUR/GBP",
+                "USD/JPY",
+                "GBP/JPY",
+                "EUR/TRY"
+              ],
+              "answer": 1,
+              "why": "Majors all include the US dollar. EUR/GBP and GBP/JPY are crosses; EUR/TRY is an exotic.",
+              "rec": [
+                "quiz",
+                2
+              ],
+              "hint": "Look for the one with USD in it."
+            },
+            {
+              "type": "predict",
+              "sym": "EURUSD=X",
+              "tf": "1h",
+              "q": "This is real EUR/USD on 1-hour candles. Where does it go over the next 20 candles?"
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Base currency",
+                  "The first currency in a pair; the price shows what ONE unit of it costs."
+                ],
+                [
+                  "Quote currency",
+                  "The second currency in a pair; the price is measured in it."
+                ],
+                [
+                  "Buying a pair means…",
+                  "Betting the base currency strengthens against the quote currency."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fx-2",
+          "title": "Pips, pipettes and lots",
+          "minutes": 8,
+          "explain": [
+            "A pip is the standard small step a currency price moves. For most pairs it's the 4th decimal place: EUR/USD going from 1.0800 to 1.0801 is one pip. For yen pairs it's the 2nd decimal: USD/JPY from 150.00 to 150.01 is one pip.",
+            "Many brokers show one extra digit, called a pipette (a tenth of a pip). So 1.08005 has 5 pipettes, half a pip, after 1.0800.",
+            "You trade in lots. A standard lot is 100,000 units of the base currency, a mini lot 10,000 and a micro lot 1,000. For pairs where the US dollar is second (EUR/USD, GBP/USD, AUD/USD), one pip is worth about $10 per standard lot, $1 per mini lot and $0.10 per micro lot.",
+            "Example: you buy 0.5 lots of EUR/USD at 1.0800 and sell at 1.0840. That's 40 pips × $5 per pip (half a lot) = $200 profit."
+          ],
+          "video": "what is a pip in forex and lot size explained",
+          "yt": {
+            "id": "vqYGdEFEy2s",
+            "title": "What is a Pip In Forex Trading? (Video 3 of 13)",
+            "channel": "Rayner Teo"
+          },
+          "read": "https://www.babypips.com/learn/forex/pips-and-pipettes",
+          "exercise": "calc-pips",
+          "quiz": [
+            {
+              "q": "EUR/USD moves from 1.0950 to 1.0975. How many pips?",
+              "options": [
+                "2.5",
+                "25",
+                "250",
+                "0.25"
+              ],
+              "answer": 1,
+              "why": "0.0025 ÷ 0.0001 = 25 pips."
+            },
+            {
+              "q": "USD/JPY moves from 150.20 to 150.80. How many pips?",
+              "options": [
+                "6",
+                "60",
+                "600",
+                "0.6"
+              ],
+              "answer": 1,
+              "why": "Yen pairs: a pip is 0.01, so 0.60 ÷ 0.01 = 60 pips."
+            },
+            {
+              "q": "Roughly what is one pip worth on 1 standard lot of EUR/USD?",
+              "options": [
+                "$0.10",
+                "$1",
+                "$10",
+                "$100"
+              ],
+              "answer": 2,
+              "why": "100,000 units × 0.0001 = $10."
+            }
+          ],
+          "cards": [
+            {
+              "front": "1 pip on EUR/USD",
+              "back": "0.0001 (4th decimal)"
+            },
+            {
+              "front": "1 pip on USD/JPY",
+              "back": "0.01 (2nd decimal)"
+            },
+            {
+              "front": "Standard / mini / micro lot",
+              "back": "100,000 / 10,000 / 1,000 units"
+            },
+            {
+              "front": "Pip value, 1 standard lot, USD-quoted pair",
+              "back": "About $10"
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "EUR/USD goes from 1.0800 to 1.0801. How big was that move?",
+              "options": [
+                "1 pip",
+                "1 dollar",
+                "1 percent",
+                "10 pips"
+              ],
+              "answer": 0,
+              "why": "One step in the 4th decimal place is one pip."
+            },
+            {
+              "type": "concept",
+              "emoji": "🔢",
+              "text": "A pip is the standard small step a currency price moves. For most pairs it is the 4th decimal place.",
+              "example": "1.0800 → 1.0801 is 1 pip. 1.0800 → 1.0850 is 50 pips."
+            },
+            {
+              "type": "choice",
+              "q": "EUR/USD moves from 1.0950 to 1.0975. How many pips?",
+              "options": [
+                "2.5",
+                "25",
+                "250",
+                "0.25"
+              ],
+              "answer": 1,
+              "why": "0.0025 ÷ 0.0001 = 25 pips.",
+              "rec": [
+                "quiz",
+                0
+              ],
+              "hint": "Count the change in the 4th decimal place."
+            },
+            {
+              "type": "concept",
+              "emoji": "🇯🇵",
+              "text": "Yen pairs are different: a pip is the 2nd decimal place.",
+              "example": "USD/JPY 150.00 → 150.01 is 1 pip. 150.00 → 150.50 is 50 pips."
+            },
+            {
+              "type": "choice",
+              "q": "USD/JPY moves from 150.20 to 150.80. How many pips?",
+              "options": [
+                "6",
+                "60",
+                "600",
+                "0.6"
+              ],
+              "answer": 1,
+              "why": "Yen pairs: a pip is 0.01, so 0.60 ÷ 0.01 = 60 pips.",
+              "rec": [
+                "quiz",
+                1
+              ],
+              "hint": "For yen pairs, count the 2nd decimal place."
+            },
+            {
+              "type": "concept",
+              "emoji": "🔬",
+              "text": "Many brokers show one extra digit, a pipette: a tenth of a pip.",
+              "example": "1.08005 is 5 pipettes, half a pip, above 1.0800."
+            },
+            {
+              "type": "choice",
+              "q": "EUR/USD is 1.08005. How far is that above 1.0800?",
+              "options": [
+                "Half a pip",
+                "5 pips",
+                "50 pips",
+                "1 pip"
+              ],
+              "answer": 0,
+              "why": "The 5th decimal is pipettes: 5 pipettes = 0.5 pip."
+            },
+            {
+              "type": "concept",
+              "emoji": "📦",
+              "text": "You trade in lots. A standard lot is 100,000 units, a mini lot 10,000 and a micro lot 1,000. On pairs ending in USD, one pip is worth about $10 per standard lot, $1 per mini lot and $0.10 per micro lot."
+            },
+            {
+              "type": "choice",
+              "q": "Roughly what is one pip worth on 1 standard lot of EUR/USD?",
+              "options": [
+                "$0.10",
+                "$1",
+                "$10",
+                "$100"
+              ],
+              "answer": 2,
+              "why": "100,000 units × 0.0001 = $10.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "calc",
+              "q": "You buy 0.2 lots of EUR/USD at 1.0800 and sell at 1.0850. What is your profit?",
+              "answer": 100,
+              "unit": "$",
+              "why": "50 pips × $2 per pip (0.2 lots) = $100.",
+              "hint": "First count the pips, then multiply by $10 × the lots."
+            },
+            {
+              "type": "chart",
+              "kind": "calc-pips"
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "1 pip on EUR/USD",
+                  "0.0001 (4th decimal)"
+                ],
+                [
+                  "1 pip on USD/JPY",
+                  "0.01 (2nd decimal)"
+                ],
+                [
+                  "Standard / mini / micro lot",
+                  "100,000 / 10,000 / 1,000 units"
+                ],
+                [
+                  "Pip value, 1 standard lot, USD-quoted pair",
+                  "About $10"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fx-3",
+          "title": "Bid, ask, spread and order types",
+          "minutes": 7,
+          "explain": [
+            "Every price has two sides. The bid is what you can sell at, the ask is what you can buy at, and the ask is always a little higher. The gap between them is the spread, and it's the main cost of a trade.",
+            "So a new trade always starts slightly negative: if EUR/USD is 1.0800 / 1.0802 and you buy at 1.0802, the bid must climb 2 pips before you're even.",
+            "A market order fills right now at the current price. A limit order waits for a better price (buy below now, or sell above now). A stop order waits for price to break through a level (buy above now, sell below now), used for breakouts.",
+            "A stop-loss closes your trade automatically at a set loss; a take-profit closes it at a set gain. Every trade should have a stop-loss decided before you enter."
+          ],
+          "video": "forex bid ask spread and order types explained",
+          "yt": {
+            "id": "b5cIQHbW_wI",
+            "title": "Forex Market Order Types (Video 7 of 13)",
+            "channel": "Rayner Teo"
+          },
+          "read": "https://www.babypips.com/learn/forex/types-of-orders",
+          "exercise": "calc-pipvalue",
+          "quiz": [
+            {
+              "q": "EUR/USD shows 1.0810 / 1.0812. What's the spread?",
+              "options": [
+                "0.2 pips",
+                "2 pips",
+                "12 pips",
+                "20 pips"
+              ],
+              "answer": 1,
+              "why": "1.0812 − 1.0810 = 0.0002 = 2 pips."
+            },
+            {
+              "q": "You want to buy only if price drops to 1.0750 (now 1.0800). Which order?",
+              "options": [
+                "Market",
+                "Buy limit",
+                "Buy stop",
+                "Sell stop"
+              ],
+              "answer": 1,
+              "why": "A buy limit waits for a lower, better price."
+            },
+            {
+              "q": "You want to buy only if price breaks UP through 1.0850 (now 1.0800). Which order?",
+              "options": [
+                "Buy limit",
+                "Buy stop",
+                "Sell limit",
+                "Market"
+              ],
+              "answer": 1,
+              "why": "A buy stop triggers when price rises through the level."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Spread",
+              "back": "Ask minus bid: the cost of opening a trade."
+            },
+            {
+              "front": "Limit order",
+              "back": "Waits for a BETTER price than now."
+            },
+            {
+              "front": "Stop order",
+              "back": "Waits for price to BREAK THROUGH a level (breakouts, stop-losses)."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "You buy and then sell straight away, with no price change. You are…",
+              "options": [
+                "Slightly down",
+                "Exactly even",
+                "Slightly up",
+                "It depends on the day"
+              ],
+              "answer": 0,
+              "why": "You buy at the higher price and sell at the lower one: that gap is the spread."
+            },
+            {
+              "type": "concept",
+              "emoji": "↔️",
+              "text": "Every price has two sides. The bid is what you can sell at, the ask is what you can buy at, and the ask is a little higher. The gap is the spread, the main cost of a trade.",
+              "example": "1.0800 / 1.0802 → bid 1.0800, ask 1.0802, spread 2 pips."
+            },
+            {
+              "type": "choice",
+              "q": "EUR/USD shows 1.0810 / 1.0812. What's the spread?",
+              "options": [
+                "0.2 pips",
+                "2 pips",
+                "12 pips",
+                "20 pips"
+              ],
+              "answer": 1,
+              "why": "1.0812 − 1.0810 = 0.0002 = 2 pips.",
+              "rec": [
+                "quiz",
+                0
+              ],
+              "hint": "Spread = ask − bid, counted in pips."
+            },
+            {
+              "type": "calc",
+              "q": "EUR/USD is 1.0800 / 1.0802. You buy 1 standard lot. If you closed it right away, how much would you lose?",
+              "answer": 20,
+              "unit": "$",
+              "why": "The spread is 2 pips × $10 per pip = $20.",
+              "hint": "Spread in pips × $10 for one standard lot."
+            },
+            {
+              "type": "concept",
+              "emoji": "🛒",
+              "text": "A market order fills now. A limit order waits for a better price: buy below now, or sell above now."
+            },
+            {
+              "type": "choice",
+              "q": "You want to buy only if price drops to 1.0750 (now 1.0800). Which order?",
+              "options": [
+                "Market",
+                "Buy limit",
+                "Buy stop",
+                "Sell stop"
+              ],
+              "answer": 1,
+              "why": "A buy limit waits for a lower, better price.",
+              "rec": [
+                "quiz",
+                1
+              ],
+              "hint": "You want a better (lower) price than now."
+            },
+            {
+              "type": "concept",
+              "emoji": "🚀",
+              "text": "A stop order waits for price to break through a level: buy above now, or sell below now. Traders use it for breakouts."
+            },
+            {
+              "type": "choice",
+              "q": "You want to buy only if price breaks UP through 1.0850 (now 1.0800). Which order?",
+              "options": [
+                "Buy limit",
+                "Buy stop",
+                "Sell limit",
+                "Market"
+              ],
+              "answer": 1,
+              "why": "A buy stop triggers when price rises through the level.",
+              "rec": [
+                "quiz",
+                2
+              ],
+              "hint": "You want to buy only once price breaks higher."
+            },
+            {
+              "type": "concept",
+              "emoji": "🛑",
+              "text": "A stop-loss closes a trade automatically at a set loss; a take-profit closes it at a set gain. Decide the stop-loss before you enter, every time."
+            },
+            {
+              "type": "choice",
+              "q": "You buy at 1.0800 with a stop-loss at 1.0780. Price falls to 1.0780. What happens?",
+              "options": [
+                "The trade closes at about a 20-pip loss",
+                "Nothing until you decide",
+                "The broker adds money",
+                "The trade turns into a sell"
+              ],
+              "answer": 0,
+              "why": "The stop-loss closes the trade for you."
+            },
+            {
+              "type": "chart",
+              "kind": "calc-pipvalue"
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Spread",
+                  "Ask minus bid: the cost of opening a trade."
+                ],
+                [
+                  "Limit order",
+                  "Waits for a BETTER price than now."
+                ],
+                [
+                  "Stop order",
+                  "Waits for price to BREAK THROUGH a level (breakouts, stop-losses)."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fx-4",
+          "title": "Leverage and margin",
+          "minutes": 8,
+          "explain": [
+            "Leverage lets you control a big position with a small deposit. With 30:1 leverage, $1,000 of your money (the margin) controls a $30,000 position.",
+            "Leverage multiplies everything. A 1% move on a $30,000 position is $300: that's 30% of your $1,000, in profit OR loss. Leverage doesn't change the market; it changes how hard each move hits your account.",
+            "If losses eat into the margin you put up, the broker warns you (a margin call) and then closes your trades automatically (stop out). That's how accounts get wiped out.",
+            "Professional rule of thumb: use far less leverage than you're allowed, and size trades by how much you're willing to lose (next lessons), not by how much leverage you have."
+          ],
+          "video": "leverage and margin explained forex beginners",
+          "yt": {
+            "id": "E-_1ruIzojc",
+            "title": "What Is Leverage And Forex Lot Size? (Video 4 of 13)",
+            "channel": "Rayner Teo"
+          },
+          "read": "https://www.babypips.com/learn/forex/what-is-margin-trading",
+          "exercise": "calc-leverage",
+          "quiz": [
+            {
+              "q": "With $2,000 and 20:1 leverage, what's the biggest position?",
+              "options": [
+                "$2,000",
+                "$20,000",
+                "$40,000",
+                "$100"
+              ],
+              "answer": 2,
+              "why": "$2,000 × 20 = $40,000."
+            },
+            {
+              "q": "You have $1,000 controlling $30,000 and price moves 2% against you. Your loss?",
+              "options": [
+                "$20",
+                "$200",
+                "$600",
+                "$2,000"
+              ],
+              "answer": 2,
+              "why": "2% of $30,000 = $600, which is 60% of your account."
+            },
+            {
+              "q": "What does leverage change?",
+              "options": [
+                "How the market moves",
+                "How big each move is for your account",
+                "The spread",
+                "Nothing"
+              ],
+              "answer": 1,
+              "why": "It amplifies the effect of price moves on your account, both ways."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Margin",
+              "back": "The deposit the broker holds to keep a leveraged trade open."
+            },
+            {
+              "front": "30:1 leverage on $1,000",
+              "back": "Controls up to $30,000."
+            },
+            {
+              "front": "Margin call / stop out",
+              "back": "Warning, then automatic closing of trades, when losses eat your margin."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "With 30:1 leverage, how much of your own money controls a $30,000 trade?",
+              "options": [
+                "$1,000",
+                "$30,000",
+                "$30",
+                "None"
+              ],
+              "answer": 0,
+              "why": "$30,000 ÷ 30 = $1,000 of margin."
+            },
+            {
+              "type": "concept",
+              "emoji": "🏗️",
+              "text": "Leverage lets a small deposit (the margin) control a big position.",
+              "example": "30:1 leverage → $1,000 of margin controls $30,000."
+            },
+            {
+              "type": "choice",
+              "q": "With $2,000 and 20:1 leverage, what's the biggest position?",
+              "options": [
+                "$2,000",
+                "$20,000",
+                "$40,000",
+                "$100"
+              ],
+              "answer": 2,
+              "why": "$2,000 × 20 = $40,000.",
+              "rec": [
+                "quiz",
+                0
+              ],
+              "hint": "Biggest position = your money × the leverage."
+            },
+            {
+              "type": "concept",
+              "emoji": "💥",
+              "text": "Leverage multiplies everything. It does not change the market; it changes how hard each move hits your account, in profit and in loss."
+            },
+            {
+              "type": "calc",
+              "q": "$1,000 controls a $30,000 position and price moves 1% in your favour. What is your profit?",
+              "answer": 300,
+              "unit": "$",
+              "why": "1% of $30,000 = $300, which is 30% of your $1,000.",
+              "hint": "Work out 1% of the whole position, not of your margin."
+            },
+            {
+              "type": "choice",
+              "q": "You have $1,000 controlling $30,000 and price moves 2% against you. Your loss?",
+              "options": [
+                "$20",
+                "$200",
+                "$600",
+                "$2,000"
+              ],
+              "answer": 2,
+              "why": "2% of $30,000 = $600, which is 60% of your account.",
+              "rec": [
+                "quiz",
+                1
+              ],
+              "hint": "2% of the whole $30,000 position."
+            },
+            {
+              "type": "concept",
+              "emoji": "📞",
+              "text": "If losses eat into your margin the broker warns you (a margin call) and then closes your trades itself (a stop out). That is how accounts get wiped out."
+            },
+            {
+              "type": "order",
+              "prompt": "A leveraged trade goes badly. Put what happens in order.",
+              "items": [
+                "Price moves against you",
+                "Losses eat into your margin",
+                "The broker sends a margin call",
+                "The broker closes your trades (stop out)"
+              ],
+              "why": "Margin call first, then the stop out."
+            },
+            {
+              "type": "concept",
+              "emoji": "🧘",
+              "text": "Pros use far less leverage than they are allowed, and size each trade by how much they are willing to lose, not by how much leverage is on offer."
+            },
+            {
+              "type": "choice",
+              "q": "What does leverage change?",
+              "options": [
+                "How the market moves",
+                "How big each move is for your account",
+                "The spread",
+                "Nothing"
+              ],
+              "answer": 1,
+              "why": "It amplifies the effect of price moves on your account, both ways.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "chart",
+              "kind": "calc-leverage"
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Margin",
+                  "The deposit the broker holds to keep a leveraged trade open."
+                ],
+                [
+                  "30:1 leverage on $1,000",
+                  "Controls up to $30,000."
+                ],
+                [
+                  "Margin call / stop out",
+                  "Warning, then automatic closing of trades, when losses eat your margin."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fx-5",
+          "title": "Reading candlestick charts",
+          "minutes": 8,
+          "explain": [
+            "Each candle shows one period (a minute, an hour, a day). The body runs from the open price to the close price. Green (or hollow) means it closed higher than it opened; red means it closed lower.",
+            "The thin lines above and below are wicks (shadows): the highest and lowest prices reached during that period. A long lower wick means sellers pushed price down but buyers pushed it back up.",
+            "A few classic shapes: a doji (tiny body) shows indecision; a hammer (small body on top, long lower wick) after a fall hints buyers are stepping in; an engulfing candle (a big body that swallows the previous one) shows a strong shift.",
+            "Single candles are weak signals alone. They matter most at important levels, like support and resistance, which is the next lesson."
+          ],
+          "video": "how to read candlestick charts for beginners",
+          "yt": {
+            "id": "AOz1YPOKvEs",
+            "title": "How To Read Candlestick Charts FAST (Beginner's Guide)",
+            "channel": "Wysetrade"
+          },
+          "read": "https://www.babypips.com/learn/forex/what-is-a-japanese-candlestick",
+          "exercise": "trend",
+          "quiz": [
+            {
+              "q": "A green candle opened at 1.0800 and closed at 1.0830. Its body runs…",
+              "options": [
+                "from 1.0830 down to 1.0800",
+                "from 1.0800 up to 1.0830",
+                "from the high to the low",
+                "nowhere, it's a doji"
+              ],
+              "answer": 1,
+              "why": "Body = open to close; green means the close is higher."
+            },
+            {
+              "q": "A long lower wick tells you…",
+              "options": [
+                "Price never went lower",
+                "Sellers pushed down but buyers pushed back up",
+                "The market was closed",
+                "Volume was zero"
+              ],
+              "answer": 1,
+              "why": "The wick shows the low was rejected."
+            },
+            {
+              "q": "A doji usually means…",
+              "options": [
+                "A strong uptrend",
+                "Indecision",
+                "A crash",
+                "A gap"
+              ],
+              "answer": 1,
+              "why": "Open ≈ close: neither side won that period."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Candle body",
+              "back": "Open to close."
+            },
+            {
+              "front": "Wick (shadow)",
+              "back": "The high and low reached during the period."
+            },
+            {
+              "front": "Hammer",
+              "back": "Small body, long lower wick, after a fall: buyers stepping in."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "A candle is green. That tells you the price…",
+              "options": [
+                "Closed higher than it opened",
+                "Will go up next",
+                "Had high volume",
+                "Hit a new record"
+              ],
+              "answer": 0,
+              "why": "Green only describes that period: close above open. It says nothing about the next candle."
+            },
+            {
+              "type": "concept",
+              "emoji": "🕯️",
+              "text": "Each candle is one period (a minute, an hour, a day). The body runs from the open to the close. Green means it closed higher than it opened; red means it closed lower."
+            },
+            {
+              "type": "choice",
+              "q": "A green candle opened at 1.0800 and closed at 1.0830. Its body runs…",
+              "options": [
+                "from 1.0830 down to 1.0800",
+                "from 1.0800 up to 1.0830",
+                "from the high to the low",
+                "nowhere, it's a doji"
+              ],
+              "answer": 1,
+              "why": "Body = open to close; green means the close is higher.",
+              "rec": [
+                "quiz",
+                0
+              ],
+              "hint": "A green body goes from the open up to the close."
+            },
+            {
+              "type": "concept",
+              "emoji": "📍",
+              "text": "The thin lines are wicks: the highest and lowest prices reached in that period. A long lower wick means sellers pushed price down but buyers pushed it back up."
+            },
+            {
+              "type": "choice",
+              "q": "A long lower wick tells you…",
+              "options": [
+                "Price never went lower",
+                "Sellers pushed down but buyers pushed back up",
+                "The market was closed",
+                "Volume was zero"
+              ],
+              "answer": 1,
+              "why": "The wick shows the low was rejected.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🔨",
+              "text": "Classic shapes: a doji (tiny body) shows indecision; a hammer (small body on top, long lower wick) after a fall hints buyers are stepping in; an engulfing candle (a big body swallowing the one before) shows a strong shift."
+            },
+            {
+              "type": "choice",
+              "q": "A doji usually means…",
+              "options": [
+                "A strong uptrend",
+                "Indecision",
+                "A crash",
+                "A gap"
+              ],
+              "answer": 1,
+              "why": "Open ≈ close: neither side won that period.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "Price has been falling. A candle appears with a small body at the top and a long lower wick. That is a…",
+              "options": [
+                "Hammer",
+                "Doji",
+                "Engulfing candle",
+                "Gap"
+              ],
+              "answer": 0,
+              "why": "Small body on top, long lower wick, after a fall: a hammer."
+            },
+            {
+              "type": "concept",
+              "emoji": "📌",
+              "text": "One candle alone is a weak signal. Candles matter most at important levels like support and resistance, the next lesson."
+            },
+            {
+              "type": "predict",
+              "sym": "GBPUSD=X",
+              "tf": "1h",
+              "q": "Read the last few candles of this real GBP/USD chart, then call the next 20."
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Candle body",
+                  "Open to close."
+                ],
+                [
+                  "Wick (shadow)",
+                  "The high and low reached during the period."
+                ],
+                [
+                  "Hammer",
+                  "Small body, long lower wick, after a fall: buyers stepping in."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fx-6",
+          "title": "Support and resistance",
+          "minutes": 9,
+          "explain": [
+            "Support is a price area where falling prices have stopped and turned up before: buyers showed up there. Resistance is an area where rising prices have stopped and turned down: sellers showed up there.",
+            "Think of them as zones, not exact lines. Price often pokes a little through and comes back. The more times a level has held, and the more recent, the more traders are watching it.",
+            "When a level breaks for real, it often swaps roles: old resistance becomes new support, and old support becomes new resistance.",
+            "Traders use these levels to plan: buy near support with a stop-loss just below it, sell near resistance with a stop just above it, or trade a clean break through. In the exercise, click on the chart where you see support."
+          ],
+          "video": "support and resistance trading explained",
+          "yt": {
+            "id": "8-x2S8owxYQ",
+            "title": "How to Master Support & Resistance Levels",
+            "channel": "Brad Goh (The Trading Geek)"
+          },
+          "read": "https://www.babypips.com/learn/forex/support-and-resistance",
+          "exercise": "support",
+          "quiz": [
+            {
+              "q": "Support is where…",
+              "options": [
+                "Price has turned up before",
+                "Price has turned down before",
+                "The spread is lowest",
+                "The market opens"
+              ],
+              "answer": 0,
+              "why": "Buyers stepped in there before."
+            },
+            {
+              "q": "Resistance breaks and price keeps rising. The old resistance often becomes…",
+              "options": [
+                "Nothing",
+                "New support",
+                "A bigger resistance",
+                "A gap"
+              ],
+              "answer": 1,
+              "why": "Role reversal: broken resistance often acts as support on a pullback."
+            },
+            {
+              "q": "Why treat levels as zones?",
+              "options": [
+                "Prices are random",
+                "Price often pokes slightly past before turning",
+                "Charts are inaccurate",
+                "Brokers move the price"
+              ],
+              "answer": 1,
+              "why": "Levels are areas where many orders sit, not single exact prices."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Support",
+              "back": "Area where falling price has turned up before."
+            },
+            {
+              "front": "Resistance",
+              "back": "Area where rising price has turned down before."
+            },
+            {
+              "front": "Role reversal",
+              "back": "Broken resistance becomes support (and vice versa)."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "EUR/USD fell to 1.0750 three times and bounced up each time. What is 1.0750?",
+              "options": [
+                "Support",
+                "Resistance",
+                "The spread",
+                "A pip"
+              ],
+              "answer": 0,
+              "why": "A floor where buyers keep showing up is support."
+            },
+            {
+              "type": "concept",
+              "emoji": "🧱",
+              "text": "Support is a price area where falling prices have turned up before: buyers showed up. Resistance is where rising prices have turned down: sellers showed up."
+            },
+            {
+              "type": "choice",
+              "q": "Support is where…",
+              "options": [
+                "Price has turned up before",
+                "Price has turned down before",
+                "The spread is lowest",
+                "The market opens"
+              ],
+              "answer": 0,
+              "why": "Buyers stepped in there before.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "chart",
+              "kind": "support",
+              "sym": "EURUSD=X",
+              "q": "Click where you see support on this real chart."
+            },
+            {
+              "type": "concept",
+              "emoji": "〰️",
+              "text": "Treat them as zones, not exact lines: price often pokes a little through and comes back. The more times a level held, and the more recently, the more traders watch it."
+            },
+            {
+              "type": "choice",
+              "q": "Why treat levels as zones?",
+              "options": [
+                "Prices are random",
+                "Price often pokes slightly past before turning",
+                "Charts are inaccurate",
+                "Brokers move the price"
+              ],
+              "answer": 1,
+              "why": "Levels are areas where many orders sit, not single exact prices.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🔄",
+              "text": "When a level really breaks it often swaps roles: old resistance becomes new support, old support becomes new resistance."
+            },
+            {
+              "type": "choice",
+              "q": "Resistance breaks and price keeps rising. The old resistance often becomes…",
+              "options": [
+                "Nothing",
+                "New support",
+                "A bigger resistance",
+                "A gap"
+              ],
+              "answer": 1,
+              "why": "Role reversal: broken resistance often acts as support on a pullback.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🗺️",
+              "text": "Traders plan around these levels: buy near support with a stop just below it, sell near resistance with a stop just above it, or trade a clean break."
+            },
+            {
+              "type": "chart",
+              "kind": "resistance",
+              "sym": "GBPUSD=X",
+              "q": "Now find resistance on this chart."
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Support",
+                  "Area where falling price has turned up before."
+                ],
+                [
+                  "Resistance",
+                  "Area where rising price has turned down before."
+                ],
+                [
+                  "Role reversal",
+                  "Broken resistance becomes support (and vice versa)."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fx-7",
+          "title": "Trends and trend lines",
+          "minutes": 8,
+          "explain": [
+            "An uptrend is a series of higher highs and higher lows. A downtrend is lower highs and lower lows. If neither, the market is ranging sideways between support and resistance.",
+            "A trend line connects at least two swing lows in an uptrend (or two swing highs in a downtrend). A third touch that holds makes it more trusted.",
+            "'The trend is your friend': beginners do better buying pullbacks in an uptrend than trying to catch the exact top or bottom.",
+            "Check the bigger picture: a 1-hour downtrend can be just a pullback inside a daily uptrend. Many traders decide direction on a higher timeframe and time entries on a lower one."
+          ],
+          "video": "how to identify trends and draw trend lines trading",
+          "yt": {
+            "id": "BONTuuxhujk",
+            "title": "How To Draw Trendlines Like A Pro",
+            "channel": "Rayner Teo"
+          },
+          "read": "https://www.babypips.com/learn/forex/trend-lines",
+          "exercise": "trend",
+          "quiz": [
+            {
+              "q": "Higher highs and higher lows means…",
+              "options": [
+                "Downtrend",
+                "Uptrend",
+                "Range",
+                "Crash"
+              ],
+              "answer": 1,
+              "why": "That's the definition of an uptrend."
+            },
+            {
+              "q": "In an uptrend, a trend line connects…",
+              "options": [
+                "Swing highs",
+                "Swing lows",
+                "Closing prices only",
+                "Random points"
+              ],
+              "answer": 1,
+              "why": "Uptrend lines run under the swing lows."
+            },
+            {
+              "q": "A beginner-friendly way to trade an uptrend:",
+              "options": [
+                "Sell every high",
+                "Buy pullbacks",
+                "Use max leverage",
+                "Trade against it"
+              ],
+              "answer": 1,
+              "why": "Buying dips in the direction of the trend has the odds on your side more often."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Uptrend",
+              "back": "Higher highs AND higher lows."
+            },
+            {
+              "front": "Range",
+              "back": "Price bouncing between support and resistance with no clear direction."
+            },
+            {
+              "front": "Multi-timeframe idea",
+              "back": "Direction from the higher timeframe, entry timing from the lower one."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "Highs: 1.10, 1.12, 1.14. Lows: 1.08, 1.10, 1.12. The market is…",
+              "options": [
+                "In an uptrend",
+                "In a downtrend",
+                "Going sideways",
+                "Closed"
+              ],
+              "answer": 0,
+              "why": "Higher highs and higher lows make an uptrend."
+            },
+            {
+              "type": "concept",
+              "emoji": "📈",
+              "text": "An uptrend is higher highs and higher lows. A downtrend is lower highs and lower lows. Neither means a range: sideways between support and resistance."
+            },
+            {
+              "type": "choice",
+              "q": "Higher highs and higher lows means…",
+              "options": [
+                "Downtrend",
+                "Uptrend",
+                "Range",
+                "Crash"
+              ],
+              "answer": 1,
+              "why": "That's the definition of an uptrend.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "chart",
+              "kind": "trend",
+              "sym": "USDJPY=X",
+              "q": "Which way is this real chart trending?"
+            },
+            {
+              "type": "concept",
+              "emoji": "📐",
+              "text": "A trend line joins at least two swing lows in an uptrend, or two swing highs in a downtrend. A third touch that holds makes it more trusted."
+            },
+            {
+              "type": "choice",
+              "q": "In an uptrend, a trend line connects…",
+              "options": [
+                "Swing highs",
+                "Swing lows",
+                "Closing prices only",
+                "Random points"
+              ],
+              "answer": 1,
+              "why": "Uptrend lines run under the swing lows.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🤝",
+              "text": "'The trend is your friend.' Beginners do better buying dips in an uptrend than trying to catch the exact top or bottom."
+            },
+            {
+              "type": "choice",
+              "q": "A beginner-friendly way to trade an uptrend:",
+              "options": [
+                "Sell every high",
+                "Buy pullbacks",
+                "Use max leverage",
+                "Trade against it"
+              ],
+              "answer": 1,
+              "why": "Buying dips in the direction of the trend has the odds on your side more often.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🔭",
+              "text": "Check the bigger picture: a 1-hour downtrend can just be a pullback inside a daily uptrend. Decide direction on the bigger timeframe, time the entry on the smaller one."
+            },
+            {
+              "type": "choice",
+              "q": "Daily chart: strong uptrend. 1-hour chart: falling for a day. A trend follower would…",
+              "options": [
+                "Wait for the dip to end, then look to buy",
+                "Sell hard",
+                "Buy at any price right now",
+                "Close the charts"
+              ],
+              "answer": 0,
+              "why": "The daily trend sets the direction; the 1-hour dip is the chance to buy cheaper."
+            },
+            {
+              "type": "predict",
+              "sym": "AUDUSD=X",
+              "tf": "4h",
+              "q": "Spot the trend on real AUD/USD (4-hour candles), then call the next 20 candles."
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Uptrend",
+                  "Higher highs AND higher lows."
+                ],
+                [
+                  "Range",
+                  "Price bouncing between support and resistance with no clear direction."
+                ],
+                [
+                  "Multi-timeframe idea",
+                  "Direction from the higher timeframe, entry timing from the lower one."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fx-8",
+          "title": "Indicators: moving averages and RSI",
+          "minutes": 9,
+          "explain": [
+            "A moving average (MA) is the average price over the last N candles, drawn as a line. It smooths out noise. Price above a rising 50 or 200 MA suggests an uptrend.",
+            "The EMA (exponential MA) reacts faster than the simple SMA because it weights recent prices more. A 'golden cross' is when a faster MA crosses above a slower one; a 'death cross' is the opposite.",
+            "RSI (Relative Strength Index) measures how strong recent moves were, from 0 to 100. Above 70 is called overbought, below 30 oversold. In strong trends RSI can stay overbought for a long time, so it's not an automatic sell signal.",
+            "Indicators are calculated from price, so they lag. Use them to confirm what price is showing, not to replace reading the chart. Test your idea on past charts first, e.g. 'buy when RSI crosses above 30 and price is above the 200 EMA'."
+          ],
+          "video": "moving averages and RSI explained for beginners",
+          "yt": {
+            "id": "IvvUbh-cnX4",
+            "title": "Stock Trading: Moving Averages",
+            "channel": "Charles Schwab"
+          },
+          "read": "https://www.babypips.com/learn/forex/simple-moving-averages",
+          "exercise": "trend",
+          "quiz": [
+            {
+              "q": "Which reacts faster to new prices?",
+              "options": [
+                "SMA",
+                "EMA",
+                "They're the same",
+                "Neither"
+              ],
+              "answer": 1,
+              "why": "The EMA weights recent prices more heavily."
+            },
+            {
+              "q": "RSI above 70 means…",
+              "options": [
+                "Guaranteed reversal",
+                "Overbought: strong recent buying",
+                "Oversold",
+                "Low volume"
+              ],
+              "answer": 1,
+              "why": "Overbought, but in strong trends it can stay there."
+            },
+            {
+              "q": "Why do indicators 'lag'?",
+              "options": [
+                "Slow internet",
+                "They're calculated from past prices",
+                "Brokers delay them",
+                "They don't"
+              ],
+              "answer": 1,
+              "why": "They're built from price that already happened."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Golden cross",
+              "back": "Faster MA crosses ABOVE slower MA (bullish)."
+            },
+            {
+              "front": "RSI overbought / oversold",
+              "back": "Above 70 / below 30."
+            },
+            {
+              "front": "SMA vs EMA",
+              "back": "EMA weights recent prices more, so it reacts faster."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "Which line is smoother: the price itself, or the average of the last 50 prices?",
+              "options": [
+                "The 50-price average",
+                "The price",
+                "They are the same",
+                "Neither"
+              ],
+              "answer": 0,
+              "why": "Averaging smooths out the noise."
+            },
+            {
+              "type": "concept",
+              "emoji": "〽️",
+              "text": "A moving average (MA) is the average price of the last N candles, drawn as a line. Price above a rising 50 or 200 MA suggests an uptrend."
+            },
+            {
+              "type": "calc",
+              "q": "The last 5 closes are 10, 11, 12, 13 and 14. What is the 5-candle simple moving average?",
+              "answer": 12,
+              "why": "(10+11+12+13+14) ÷ 5 = 60 ÷ 5 = 12.",
+              "hint": "Add them up and divide by how many there are."
+            },
+            {
+              "type": "concept",
+              "emoji": "⚡",
+              "text": "An EMA reacts faster than a simple MA because it weights recent prices more. A 'golden cross' is a fast MA crossing above a slow one; a 'death cross' is the opposite."
+            },
+            {
+              "type": "choice",
+              "q": "Which reacts faster to new prices?",
+              "options": [
+                "SMA",
+                "EMA",
+                "They're the same",
+                "Neither"
+              ],
+              "answer": 1,
+              "why": "The EMA weights recent prices more heavily.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🌡️",
+              "text": "RSI measures how strong recent moves were, from 0 to 100. Above 70 is called overbought, below 30 oversold."
+            },
+            {
+              "type": "choice",
+              "q": "RSI above 70 means…",
+              "options": [
+                "Guaranteed reversal",
+                "Overbought: strong recent buying",
+                "Oversold",
+                "Low volume"
+              ],
+              "answer": 1,
+              "why": "Overbought, but in strong trends it can stay there.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "In a strong uptrend, RSI has stayed above 70 for days. That means…",
+              "options": [
+                "Buyers are strong; it is not a sell signal on its own",
+                "Sell immediately",
+                "The chart is broken",
+                "The trend has ended"
+              ],
+              "answer": 0,
+              "why": "In strong trends RSI can stay overbought for a long time."
+            },
+            {
+              "type": "concept",
+              "emoji": "🐢",
+              "text": "Indicators are calculated from past prices, so they lag. Use them to confirm what price shows, not to replace reading the chart."
+            },
+            {
+              "type": "choice",
+              "q": "Why do indicators 'lag'?",
+              "options": [
+                "Slow internet",
+                "They're calculated from past prices",
+                "Brokers delay them",
+                "They don't"
+              ],
+              "answer": 1,
+              "why": "They're built from price that already happened.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "chart",
+              "kind": "trend",
+              "sym": "EURUSD=X"
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Golden cross",
+                  "Faster MA crosses ABOVE slower MA (bullish)."
+                ],
+                [
+                  "RSI overbought / oversold",
+                  "Above 70 / below 30."
+                ],
+                [
+                  "SMA vs EMA",
+                  "EMA weights recent prices more, so it reacts faster."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fx-9",
+          "title": "Risk management and position sizing",
+          "minutes": 10,
+          "explain": [
+            "The number one rule: decide how much you'll lose if you're wrong BEFORE you enter. Most traders risk 1% to 2% of the account per trade. With 1% risk you could be wrong 10 times in a row and still have 90% of your account.",
+            "Position size comes from three numbers: account size, % risk and stop-loss distance. Lots = (account × risk%) ÷ (stop in pips × pip value per lot).",
+            "Example: $10,000 account, 1% risk = $100. Stop-loss 25 pips on EUR/USD ($10 per pip per lot): 100 ÷ (25 × 10) = 0.4 lots.",
+            "Put the stop where the trade idea is proven wrong (e.g. just past support), THEN size the position to fit your risk. Never move a stop further away to 'give it room'."
+          ],
+          "video": "forex position sizing and risk management 1 percent rule",
+          "yt": {
+            "id": "q5UiDAk1740",
+            "title": "Risk Management And Position Sizing (Video 6 of 13)",
+            "channel": "Rayner Teo"
+          },
+          "read": "https://www.babypips.com/learn/forex/what-is-position-sizing",
+          "exercise": "calc-size",
+          "quiz": [
+            {
+              "q": "$5,000 account, risk 2%. How much can you lose on the trade?",
+              "options": [
+                "$10",
+                "$50",
+                "$100",
+                "$1,000"
+              ],
+              "answer": 2,
+              "why": "2% of $5,000 = $100."
+            },
+            {
+              "q": "$10,000, 1% risk, 50-pip stop on EUR/USD. Lots?",
+              "options": [
+                "0.2",
+                "2",
+                "0.02",
+                "1"
+              ],
+              "answer": 0,
+              "why": "$100 ÷ (50 × $10) = 0.2 lots."
+            },
+            {
+              "q": "Where should the stop-loss go?",
+              "options": [
+                "Wherever the size fits",
+                "Where the trade idea is proven wrong",
+                "Always 10 pips",
+                "No stop needed"
+              ],
+              "answer": 1,
+              "why": "Stop placement comes from the chart; size comes from the stop."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Position size formula",
+              "back": "Lots = (account × risk%) ÷ (stop pips × pip value per lot)"
+            },
+            {
+              "front": "Typical risk per trade",
+              "back": "1–2% of the account."
+            },
+            {
+              "front": "Order of planning",
+              "back": "Stop from the chart first, then size to fit the risk."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "You risk 1% per trade and lose 10 trades in a row. Roughly how much of the account is left?",
+              "options": [
+                "About 90%",
+                "About 50%",
+                "About 10%",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "10 losses of 1% each leave about 90%, enough to keep going."
+            },
+            {
+              "type": "concept",
+              "emoji": "🥇",
+              "text": "Rule number one: decide how much you will lose if you are wrong BEFORE you enter. Most traders risk 1–2% of the account per trade."
+            },
+            {
+              "type": "choice",
+              "q": "$5,000 account, risk 2%. How much can you lose on the trade?",
+              "options": [
+                "$10",
+                "$50",
+                "$100",
+                "$1,000"
+              ],
+              "answer": 2,
+              "why": "2% of $5,000 = $100.",
+              "rec": [
+                "quiz",
+                0
+              ],
+              "hint": "2% of $5,000."
+            },
+            {
+              "type": "concept",
+              "emoji": "🧮",
+              "text": "Size comes from three numbers: account, % risk and stop distance.",
+              "example": "Lots = (account × risk%) ÷ (stop in pips × $10)."
+            },
+            {
+              "type": "calc",
+              "q": "$10,000 account, 1% risk, 50-pip stop on EUR/USD. How many lots?",
+              "answer": 0.2,
+              "unit": "lots",
+              "why": "$100 ÷ (50 × $10) = 0.2 lots.",
+              "hint": "Risk in dollars ÷ (stop pips × $10).",
+              "rec": [
+                "quiz",
+                1
+              ],
+              "tol": 0.001
+            },
+            {
+              "type": "calc",
+              "q": "$20,000 account, 1% risk, 40-pip stop on EUR/USD. How many lots?",
+              "answer": 0.5,
+              "unit": "lots",
+              "why": "1% = $200. $200 ÷ (40 × $10) = 0.5 lots.",
+              "hint": "Risk in dollars ÷ (stop pips × $10).",
+              "tol": 0.001
+            },
+            {
+              "type": "concept",
+              "emoji": "🎯",
+              "text": "Put the stop where the trade idea is proven wrong (e.g. just past support), THEN size the trade to fit. Never move a stop further away to \"give it room\"."
+            },
+            {
+              "type": "choice",
+              "q": "Where should the stop-loss go?",
+              "options": [
+                "Wherever the size fits",
+                "Where the trade idea is proven wrong",
+                "Always 10 pips",
+                "No stop needed"
+              ],
+              "answer": 1,
+              "why": "Stop placement comes from the chart; size comes from the stop.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "order",
+              "prompt": "Put the steps of sizing a trade in order.",
+              "items": [
+                "Find where the idea is proven wrong",
+                "Place the stop just past it",
+                "Work out 1% of the account",
+                "Size the trade so the stop costs that 1%"
+              ],
+              "why": "Stop first, size second."
+            },
+            {
+              "type": "chart",
+              "kind": "calc-size"
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Position size formula",
+                  "Lots = (account × risk%) ÷ (stop pips × pip value per lot)"
+                ],
+                [
+                  "Typical risk per trade",
+                  "1–2% of the account."
+                ],
+                [
+                  "Order of planning",
+                  "Stop from the chart first, then size to fit the risk."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fx-10",
+          "title": "Reward-to-risk, the stop-loss exercise, and your trading plan",
+          "minutes": 10,
+          "explain": [
+            "Reward-to-risk (R:R) compares what you aim to make with what you risk. Risk 20 pips to make 40 pips is 2:1. With 2:1 you can be right only 40% of the time and still make money over many trades.",
+            "Win rate and R:R work together: a strategy that wins 70% of the time but risks 3 to make 1 can lose money overall.",
+            "Placing a stop-loss: for a buy, put it just below the most recent swing low (where buyers last stepped in). Too tight and normal wiggles stop you out; too wide and your position has to be tiny. Try it in the exercise.",
+            "Write a simple trading plan: which markets, which timeframe, exact entry rule, stop rule, target rule, risk per trade, and a daily loss limit. Then test it on past charts and on a practice (demo) account before ever using real money."
+          ],
+          "video": "risk reward ratio and where to place stop loss",
+          "yt": {
+            "id": "fuFlkAnvSXI",
+            "title": "The Ugly Truth About Risk To Reward Ratio",
+            "channel": "Rayner Teo"
+          },
+          "read": "https://www.babypips.com/learn/forex/reward-to-risk-ratio-and-expectancy",
+          "exercise": "stop",
+          "quiz": [
+            {
+              "q": "Risk 30 pips to make 90 pips. R:R?",
+              "options": [
+                "1:3",
+                "3:1",
+                "1:1",
+                "30:90"
+              ],
+              "answer": 1,
+              "why": "Reward 90 ÷ risk 30 = 3, written 3:1."
+            },
+            {
+              "q": "With 2:1 R:R, roughly what win rate breaks even?",
+              "options": [
+                "About 33%",
+                "50%",
+                "66%",
+                "90%"
+              ],
+              "answer": 0,
+              "why": "Win 1 × 2R = lose 2 × 1R; so 1 win in 3 trades breaks even."
+            },
+            {
+              "q": "For a buy, the stop-loss usually goes…",
+              "options": [
+                "Just above the recent swing high",
+                "Just below the recent swing low",
+                "At the entry price",
+                "Nowhere"
+              ],
+              "answer": 1,
+              "why": "Below the last swing low, where the idea would be proven wrong."
+            }
+          ],
+          "cards": [
+            {
+              "front": "R:R of 2:1",
+              "back": "Aim to make twice what you risk."
+            },
+            {
+              "front": "Break-even win rate at 2:1",
+              "back": "About 33%."
+            },
+            {
+              "front": "A trading plan covers…",
+              "back": "Markets, timeframe, entry, stop, target, risk per trade, daily loss limit."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "Plan A wins 70% but risks $3 to make $1. Plan B wins 40% but risks $1 to make $2. Over 100 trades, which makes money?",
+              "options": [
+                "Plan B",
+                "Plan A",
+                "Both",
+                "Neither"
+              ],
+              "answer": 0,
+              "why": "A: 70×$1 − 30×$3 = −$20. B: 40×$2 − 60×$1 = +$20."
+            },
+            {
+              "type": "concept",
+              "emoji": "⚖️",
+              "text": "Reward-to-risk (R:R) compares what you aim to make with what you risk.",
+              "example": "Risk 20 pips to make 40 pips → 2:1."
+            },
+            {
+              "type": "choice",
+              "q": "Risk 30 pips to make 90 pips. R:R?",
+              "options": [
+                "1:3",
+                "3:1",
+                "1:1",
+                "30:90"
+              ],
+              "answer": 1,
+              "why": "Reward 90 ÷ risk 30 = 3, written 3:1.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "📊",
+              "text": "Win rate and R:R work together. At 2:1 you only need to win about a third of trades to break even; at 1:3 you need to win 75%."
+            },
+            {
+              "type": "calc",
+              "q": "Over 10 trades you risk $100 each to make $200. You win 4 and lose 6. What is your total?",
+              "answer": 200,
+              "unit": "$",
+              "why": "4 × $200 − 6 × $100 = $800 − $600 = +$200.",
+              "hint": "Add up the wins, then take away the losses."
+            },
+            {
+              "type": "choice",
+              "q": "With 2:1 R:R, roughly what win rate breaks even?",
+              "options": [
+                "About 33%",
+                "50%",
+                "66%",
+                "90%"
+              ],
+              "answer": 0,
+              "why": "Win 1 × 2R = lose 2 × 1R; so 1 win in 3 trades breaks even.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🧱",
+              "text": "For a buy, the stop goes just below the most recent swing low. Too tight and normal wiggles stop you out; too wide and your size has to be tiny."
+            },
+            {
+              "type": "chart",
+              "kind": "stop",
+              "sym": "EURUSD=X",
+              "q": "Click where the stop-loss belongs for a buy here."
+            },
+            {
+              "type": "choice",
+              "q": "For a buy, the stop-loss usually goes…",
+              "options": [
+                "Just above the recent swing high",
+                "Just below the recent swing low",
+                "At the entry price",
+                "Nowhere"
+              ],
+              "answer": 1,
+              "why": "Below the last swing low, where the idea would be proven wrong.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "📝",
+              "text": "A trading plan lists: which markets, which timeframe, the entry rule, stop rule, target rule, risk per trade and a daily loss limit. Test it on practice money first."
+            },
+            {
+              "type": "replay",
+              "sym": "EURUSD=X",
+              "tf": "1h",
+              "q": "Your mission: plan a trade on real EUR/USD. Pick a side, a stop and a target, then watch it play out."
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "R:R of 2:1",
+                  "Aim to make twice what you risk."
+                ],
+                [
+                  "Break-even win rate at 2:1",
+                  "About 33%."
+                ],
+                [
+                  "A trading plan covers…",
+                  "Markets, timeframe, entry, stop, target, risk per trade, daily loss limit."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fx-11",
+          "title": "Reading the news: the economic calendar",
+          "minutes": 8,
+          "explain": [
+            "Big economic reports can move prices more in one minute than in a whole quiet day. Traders keep an economic calendar: a list of upcoming reports with the time, the country, how important each one is, what was expected (the forecast) and what came out last time (the previous).",
+            "The reports that move forex and gold the most are from the US: CPI (inflation), NFP (the jobs report, usually the first Friday of the month), Federal Reserve rate decisions and the press conference after them, and GDP. Calendars mark these red or 'high impact'.",
+            "What moves the price is the surprise, not the number itself. If CPI is expected at 3.0% and comes out at 3.4%, the dollar usually jumps and gold usually drops, because higher inflation means interest rates may stay high. If it matches the forecast, often not much happens.",
+            "Around big news, spreads get wider and price can jump straight past your stop-loss (this is called slippage). A simple beginner's rule: check the calendar every morning, don't open a new trade in the 15 minutes before a red event, and decide beforehand what you'll do with trades you already have.",
+            "Headlines work the same way: wars, central-bank speeches and tariff news move prices when they surprise people. Read the news to know when the market will be jumpy, not to guess which way it will go."
+          ],
+          "video": "how to use the economic calendar for trading",
+          "yt": {
+            "id": "zHph5gnsv9A",
+            "title": "How to read an economic calendar",
+            "channel": "FOREX.com"
+          },
+          "read": "https://www.forexfactory.com/calendar",
+          "exercise": "",
+          "quiz": [
+            {
+              "q": "CPI is forecast at 3.0% and comes out at 3.4%. What usually happens to the US dollar right away?",
+              "options": [
+                "It rises",
+                "It falls",
+                "Nothing",
+                "Trading stops"
+              ],
+              "answer": 0,
+              "why": "Hotter inflation than expected means rates may stay high, which tends to lift the dollar and often pushes gold down."
+            },
+            {
+              "q": "On the calendar, a report marked red or 'high impact' means…",
+              "options": [
+                "It's likely to move prices a lot",
+                "The market is closed",
+                "It's bad news",
+                "It only matters for stocks"
+              ],
+              "answer": 0,
+              "why": "Impact is how much the report usually moves the market, not whether the news is good or bad."
+            },
+            {
+              "q": "A red US report comes out in 10 minutes. What's the beginner's rule?",
+              "options": [
+                "Open a big trade to catch the move",
+                "Wait for it before opening a new trade",
+                "Remove your stop-loss so it can't be hit",
+                "Double your position"
+              ],
+              "answer": 1,
+              "why": "Spreads widen and price can jump past stops. Let the number come out first."
+            },
+            {
+              "q": "What actually moves the price when a report comes out?",
+              "options": [
+                "The surprise: actual versus forecast",
+                "Only the previous number",
+                "The time of day",
+                "How long the report is"
+              ],
+              "answer": 0,
+              "why": "Markets have already priced in the forecast. The difference from it is what moves them."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Economic calendar",
+              "back": "A list of upcoming reports with the time, impact, forecast and previous number."
+            },
+            {
+              "front": "NFP",
+              "back": "The US jobs report, usually the first Friday of the month. High impact."
+            },
+            {
+              "front": "CPI hotter than expected",
+              "back": "Usually a stronger dollar and weaker gold."
+            },
+            {
+              "front": "The surprise",
+              "back": "Actual minus forecast. The bigger it is, the bigger the move."
+            },
+            {
+              "front": "Slippage",
+              "back": "Price jumping past your stop in a fast market, common around big news."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "Inflation was forecast at 3.0% and comes out at exactly 3.0%. What usually happens?",
+              "options": [
+                "Not much",
+                "A huge jump",
+                "The market closes",
+                "Gold doubles"
+              ],
+              "answer": 0,
+              "why": "No surprise, little reaction: the price already expected it."
+            },
+            {
+              "type": "concept",
+              "emoji": "📅",
+              "text": "An economic calendar lists upcoming reports with the time, the country, how important each is, the forecast and the previous number."
+            },
+            {
+              "type": "choice",
+              "q": "On the calendar, a report marked red or 'high impact' means…",
+              "options": [
+                "It's likely to move prices a lot",
+                "The market is closed",
+                "It's bad news",
+                "It only matters for stocks"
+              ],
+              "answer": 0,
+              "why": "Impact is how much the report usually moves the market, not whether the news is good or bad.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🇺🇸",
+              "text": "The reports that move forex and gold most are American: CPI (inflation), NFP (jobs, usually the first Friday), Federal Reserve rate decisions and GDP."
+            },
+            {
+              "type": "concept",
+              "emoji": "😲",
+              "text": "What moves the price is the surprise: actual versus forecast.",
+              "example": "CPI forecast 3.0%, actual 3.4% → the dollar usually jumps and gold usually drops."
+            },
+            {
+              "type": "choice",
+              "q": "What actually moves the price when a report comes out?",
+              "options": [
+                "The surprise: actual versus forecast",
+                "Only the previous number",
+                "The time of day",
+                "How long the report is"
+              ],
+              "answer": 0,
+              "why": "Markets have already priced in the forecast. The difference from it is what moves them.",
+              "rec": [
+                "quiz",
+                3
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "CPI is forecast at 3.0% and comes out at 3.4%. What usually happens to the US dollar right away?",
+              "options": [
+                "It rises",
+                "It falls",
+                "Nothing",
+                "Trading stops"
+              ],
+              "answer": 0,
+              "why": "Hotter inflation than expected means rates may stay high, which tends to lift the dollar and often pushes gold down.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "order",
+              "prompt": "US inflation comes out far above forecast. Put the usual chain in order.",
+              "items": [
+                "CPI comes out at 3.4% versus 3.0% expected",
+                "Traders expect interest rates to stay high",
+                "The US dollar rises",
+                "EUR/USD and gold tend to fall"
+              ],
+              "why": "Surprise → rate expectations → dollar → everything priced in dollars."
+            },
+            {
+              "type": "concept",
+              "emoji": "⚠️",
+              "text": "Around big news, spreads widen and price can jump straight past your stop (slippage). Beginner rule: check the calendar each morning and open nothing in the 15 minutes before a red event."
+            },
+            {
+              "type": "choice",
+              "q": "A red US report comes out in 10 minutes. What's the beginner's rule?",
+              "options": [
+                "Open a big trade to catch the move",
+                "Wait for it before opening a new trade",
+                "Remove your stop-loss so it can't be hit",
+                "Double your position"
+              ],
+              "answer": 1,
+              "why": "Spreads widen and price can jump past stops. Let the number come out first.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "📰",
+              "text": "Headlines work the same way: wars, central-bank speeches and tariffs move prices when they surprise people. Read the news to know when the market will be jumpy, not to guess its direction."
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Economic calendar",
+                  "A list of upcoming reports with the time, impact, forecast and previous number."
+                ],
+                [
+                  "NFP",
+                  "The US jobs report, usually the first Friday of the month. High impact."
+                ],
+                [
+                  "CPI hotter than expected",
+                  "Usually a stronger dollar and weaker gold."
+                ],
+                [
+                  "The surprise",
+                  "Actual minus forecast. The bigger it is, the bigger the move."
+                ],
+                [
+                  "Slippage",
+                  "Price jumping past your stop in a fast market, common around big news."
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stocks",
+      "title": "Stocks",
+      "icon": "📈",
+      "blurb": "Owning pieces of companies: how shares, indexes, earnings and valuation work.",
+      "lessons": [
+        {
+          "id": "st-1",
+          "title": "What a stock is and how the stock market works",
+          "minutes": 7,
+          "explain": [
+            "A share (stock) is a small piece of ownership in a company. If a company has 1 million shares and you own 1,000, you own 0.1% of it.",
+            "Shares trade on exchanges like the NYSE and Nasdaq during set hours (US: 9:30 am to 4 pm New York time). The price moves as buyers and sellers react to news, results and expectations about the company's future.",
+            "You make money two ways: the price rising (capital gain) and dividends, which are cash payments some companies share out of their profits.",
+            "Unlike forex, most people buy stocks without leverage. If you buy $1,000 of shares and the price rises 10%, you make $100; the most you can lose is the $1,000."
+          ],
+          "video": "how the stock market works explained simply",
+          "yt": {
+            "id": "p7HKvqRI_Bo",
+            "title": "How does the stock market work?",
+            "channel": "TED-Ed"
+          },
+          "read": "https://www.investopedia.com/terms/s/stock.asp",
+          "exercise": "calc-shares",
+          "quiz": [
+            {
+              "q": "Owning a share means…",
+              "options": [
+                "You lent the company money",
+                "You own a small part of the company",
+                "You work there",
+                "You get a fixed interest rate"
+              ],
+              "answer": 1,
+              "why": "A share is part ownership."
+            },
+            {
+              "q": "A dividend is…",
+              "options": [
+                "A fee you pay",
+                "Cash a company pays shareholders from profits",
+                "A type of order",
+                "A stock split"
+              ],
+              "answer": 1,
+              "why": "Part of the profit paid out to owners."
+            },
+            {
+              "q": "Without leverage, the most you can lose on $1,000 of shares is…",
+              "options": [
+                "$100",
+                "$1,000",
+                "Unlimited",
+                "$10,000"
+              ],
+              "answer": 1,
+              "why": "Your loss is limited to what you put in."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Share",
+              "back": "A small piece of ownership in a company."
+            },
+            {
+              "front": "Two ways to profit from stocks",
+              "back": "Price rising (capital gain) and dividends."
+            },
+            {
+              "front": "US market hours",
+              "back": "9:30 am – 4:00 pm New York time."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "A company has 1,000,000 shares and you own 10,000. How much of the company is yours?",
+              "options": [
+                "1%",
+                "10%",
+                "0.1%",
+                "None, shares are just bets"
+              ],
+              "answer": 0,
+              "why": "10,000 ÷ 1,000,000 = 1%."
+            },
+            {
+              "type": "concept",
+              "emoji": "🏢",
+              "text": "A share (stock) is a small piece of ownership in a company.",
+              "example": "1 million shares, you own 1,000 → you own 0.1%."
+            },
+            {
+              "type": "choice",
+              "q": "Owning a share means…",
+              "options": [
+                "You lent the company money",
+                "You own a small part of the company",
+                "You work there",
+                "You get a fixed interest rate"
+              ],
+              "answer": 1,
+              "why": "A share is part ownership.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "calc",
+              "q": "A company has 200,000 shares. You own 1,000. What percent do you own?",
+              "answer": 0.5,
+              "unit": "%",
+              "why": "1,000 ÷ 200,000 = 0.005 = 0.5%.",
+              "hint": "Your shares ÷ all shares, then × 100.",
+              "tol": 0.001
+            },
+            {
+              "type": "concept",
+              "emoji": "🔔",
+              "text": "Shares trade on exchanges like the NYSE and Nasdaq (US hours 9:30 am–4 pm New York time, about 8:30 pm–3 am in Thailand). Prices move on news, results and expectations."
+            },
+            {
+              "type": "concept",
+              "emoji": "💰",
+              "text": "You make money two ways: the price rising (a capital gain) and dividends, cash some companies pay out of their profits."
+            },
+            {
+              "type": "choice",
+              "q": "A dividend is…",
+              "options": [
+                "A fee you pay",
+                "Cash a company pays shareholders from profits",
+                "A type of order",
+                "A stock split"
+              ],
+              "answer": 1,
+              "why": "Part of the profit paid out to owners.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🔒",
+              "text": "Most people buy shares without leverage, so the most you can lose is what you put in.",
+              "example": "Buy $1,000 of shares, the price rises 10% → +$100."
+            },
+            {
+              "type": "calc",
+              "q": "You buy $2,000 of shares and the price rises 15%. What is your profit?",
+              "answer": 300,
+              "unit": "$",
+              "why": "15% of $2,000 = $300.",
+              "hint": "Percent × the amount you bought."
+            },
+            {
+              "type": "choice",
+              "q": "Without leverage, the most you can lose on $1,000 of shares is…",
+              "options": [
+                "$100",
+                "$1,000",
+                "Unlimited",
+                "$10,000"
+              ],
+              "answer": 1,
+              "why": "Your loss is limited to what you put in.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "chart",
+              "kind": "calc-shares"
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Share",
+                  "A small piece of ownership in a company."
+                ],
+                [
+                  "Two ways to profit from stocks",
+                  "Price rising (capital gain) and dividends."
+                ],
+                [
+                  "US market hours",
+                  "9:30 am – 4:00 pm New York time."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-2",
+          "title": "Indexes and ETFs",
+          "minutes": 7,
+          "explain": [
+            "An index tracks a group of stocks to show how a whole market is doing. The S&P 500 follows 500 large US companies; the Nasdaq 100 is tech-heavy; the Dow follows 30 big names.",
+            "An ETF (exchange-traded fund) lets you buy a whole basket in one trade. SPY, for example, tracks the S&P 500. Buying it is like owning a tiny slice of all 500 companies.",
+            "Indexes spread your risk: one company can collapse, but 500 rarely do together. That's why many long-term investors simply buy index ETFs regularly.",
+            "Traders also watch indexes as the 'mood' of the market: when the S&P 500 is falling hard, most individual stocks fall with it."
+          ],
+          "video": "what is an index fund and ETF explained",
+          "yt": {
+            "id": "Jds2CU0_N_k",
+            "title": "Index Funds vs ETFs vs Mutual Funds",
+            "channel": "Humphrey Yang"
+          },
+          "read": "https://www.investopedia.com/terms/e/etf.asp",
+          "exercise": "trend",
+          "quiz": [
+            {
+              "q": "The S&P 500 tracks…",
+              "options": [
+                "500 large US companies",
+                "The 500 cheapest stocks",
+                "Global currencies",
+                "Gold"
+              ],
+              "answer": 0,
+              "why": "It's an index of 500 big US companies."
+            },
+            {
+              "q": "Why do ETFs reduce risk?",
+              "options": [
+                "They can't go down",
+                "They spread money over many companies",
+                "They're guaranteed",
+                "They use leverage"
+              ],
+              "answer": 1,
+              "why": "Diversification: one bad company hurts less."
+            },
+            {
+              "q": "SPY is…",
+              "options": [
+                "A currency",
+                "An ETF that tracks the S&P 500",
+                "A crypto coin",
+                "A type of order"
+              ],
+              "answer": 1,
+              "why": "It's one of the most traded ETFs."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Index",
+              "back": "A measure of a group of stocks, e.g. the S&P 500."
+            },
+            {
+              "front": "ETF",
+              "back": "A fund you buy like a share that holds a basket of assets."
+            },
+            {
+              "front": "Diversification",
+              "back": "Spreading money so one failure doesn't sink you."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "Which is less likely to lose everything: one company, or 500 companies?",
+              "options": [
+                "500 companies",
+                "One company",
+                "They are the same",
+                "Neither can lose"
+              ],
+              "answer": 0,
+              "why": "One company can collapse; 500 together very rarely do."
+            },
+            {
+              "type": "concept",
+              "emoji": "📊",
+              "text": "An index tracks a group of stocks to show how a market is doing. The S&P 500 follows 500 large US companies; the Nasdaq 100 is tech-heavy; the Dow follows 30 big names."
+            },
+            {
+              "type": "choice",
+              "q": "The S&P 500 tracks…",
+              "options": [
+                "500 large US companies",
+                "The 500 cheapest stocks",
+                "Global currencies",
+                "Gold"
+              ],
+              "answer": 0,
+              "why": "It's an index of 500 big US companies.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🧺",
+              "text": "An ETF lets you buy a whole basket in one trade. SPY tracks the S&P 500: buying it is like owning a tiny slice of all 500."
+            },
+            {
+              "type": "choice",
+              "q": "SPY is…",
+              "options": [
+                "A currency",
+                "An ETF that tracks the S&P 500",
+                "A crypto coin",
+                "A type of order"
+              ],
+              "answer": 1,
+              "why": "It's one of the most traded ETFs.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🛡️",
+              "text": "Indexes spread your risk, which is why many long-term investors simply buy index ETFs regularly."
+            },
+            {
+              "type": "choice",
+              "q": "Why do ETFs reduce risk?",
+              "options": [
+                "They can't go down",
+                "They spread money over many companies",
+                "They're guaranteed",
+                "They use leverage"
+              ],
+              "answer": 1,
+              "why": "Diversification: one bad company hurts less.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🌡️",
+              "text": "Traders also watch indexes as the market's mood: when the S&P 500 falls hard, most single stocks fall with it."
+            },
+            {
+              "type": "chart",
+              "kind": "trend",
+              "sym": "SPY",
+              "q": "Which way is the S&P 500 (SPY) trending?"
+            },
+            {
+              "type": "predict",
+              "sym": "SPY",
+              "tf": "1d",
+              "q": "Real S&P 500 ETF on daily candles. Where does it go over the next 20 days?"
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Index",
+                  "A measure of a group of stocks, e.g. the S&P 500."
+                ],
+                [
+                  "ETF",
+                  "A fund you buy like a share that holds a basket of assets."
+                ],
+                [
+                  "Diversification",
+                  "Spreading money so one failure doesn't sink you."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-3",
+          "title": "Earnings, P/E and what moves a stock",
+          "minutes": 9,
+          "explain": [
+            "Every quarter, companies report earnings: revenue (sales), profit, and what they expect next. Prices often jump or drop sharply on earnings day, because the market compares results with what analysts expected.",
+            "EPS (earnings per share) = profit ÷ number of shares. The P/E ratio = share price ÷ EPS. A P/E of 25 means investors pay $25 for every $1 of yearly profit.",
+            "A high P/E usually means the market expects fast growth; a low P/E can mean the company is cheap or that people expect trouble. Compare P/E with similar companies, not across all industries.",
+            "Other big movers: interest-rate decisions, economic data like inflation, and news about products, lawsuits or leadership."
+          ],
+          "video": "P/E ratio and earnings explained for beginners",
+          "yt": {
+            "id": "J33ObDTsiOU",
+            "title": "P/E Ratio Basics",
+            "channel": "Charles Schwab"
+          },
+          "read": "https://www.investopedia.com/terms/p/price-earningsratio.asp",
+          "exercise": "calc-shares",
+          "quiz": [
+            {
+              "q": "Price $100, EPS $4. P/E?",
+              "options": [
+                "4",
+                "25",
+                "400",
+                "0.04"
+              ],
+              "answer": 1,
+              "why": "100 ÷ 4 = 25."
+            },
+            {
+              "q": "A stock beats earnings but falls. Most likely why?",
+              "options": [
+                "Earnings don't matter",
+                "The outlook disappointed or expectations were even higher",
+                "The exchange made an error",
+                "Dividends were paid"
+              ],
+              "answer": 1,
+              "why": "Markets react to results versus expectations and to guidance."
+            },
+            {
+              "q": "A high P/E usually signals…",
+              "options": [
+                "Expected fast growth",
+                "Bankruptcy",
+                "No profits ever",
+                "A dividend"
+              ],
+              "answer": 0,
+              "why": "Investors pay up for expected growth."
+            }
+          ],
+          "cards": [
+            {
+              "front": "EPS",
+              "back": "Profit ÷ number of shares."
+            },
+            {
+              "front": "P/E ratio",
+              "back": "Price ÷ EPS: dollars paid per $1 of yearly profit."
+            },
+            {
+              "front": "Earnings day move",
+              "back": "Driven by results vs expectations, and the outlook."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "A company earns $10 million in a year and has 5 million shares. How much profit is that per share?",
+              "options": [
+                "$2",
+                "$5",
+                "$0.50",
+                "$50"
+              ],
+              "answer": 0,
+              "why": "$10m ÷ 5m shares = $2 per share."
+            },
+            {
+              "type": "concept",
+              "emoji": "📣",
+              "text": "Every quarter companies report earnings: sales, profit and what they expect next. Prices often jump or drop on the day, because the market compares results with what analysts expected."
+            },
+            {
+              "type": "concept",
+              "emoji": "🧮",
+              "text": "EPS (earnings per share) = profit ÷ shares. The P/E ratio = share price ÷ EPS: how many dollars investors pay for $1 of yearly profit."
+            },
+            {
+              "type": "calc",
+              "q": "A company makes $50 million profit and has 10 million shares. What is its EPS?",
+              "answer": 5,
+              "unit": "$",
+              "why": "$50m ÷ 10m = $5 per share.",
+              "hint": "Profit ÷ number of shares."
+            },
+            {
+              "type": "calc",
+              "q": "The share price is $100 and EPS is $4. What is the P/E ratio?",
+              "answer": 25,
+              "why": "$100 ÷ $4 = 25.",
+              "hint": "Price ÷ EPS.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🔍",
+              "text": "A high P/E usually means the market expects fast growth; a low P/E can mean cheap, or trouble expected. Compare with similar companies, not across all industries."
+            },
+            {
+              "type": "choice",
+              "q": "A high P/E usually signals…",
+              "options": [
+                "Expected fast growth",
+                "Bankruptcy",
+                "No profits ever",
+                "A dividend"
+              ],
+              "answer": 0,
+              "why": "Investors pay up for expected growth.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "A stock beats earnings but falls. Most likely why?",
+              "options": [
+                "Earnings don't matter",
+                "The outlook disappointed or expectations were even higher",
+                "The exchange made an error",
+                "Dividends were paid"
+              ],
+              "answer": 1,
+              "why": "Markets react to results versus expectations and to guidance.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "order",
+              "prompt": "Put earnings day in order.",
+              "items": [
+                "Analysts publish what they expect",
+                "The company reports its results",
+                "The market compares results with expectations",
+                "The price jumps or drops"
+              ],
+              "why": "It is results versus expectations that moves the price."
+            },
+            {
+              "type": "chart",
+              "kind": "calc-shares"
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "EPS",
+                  "Profit ÷ number of shares."
+                ],
+                [
+                  "P/E ratio",
+                  "Price ÷ EPS: dollars paid per $1 of yearly profit."
+                ],
+                [
+                  "Earnings day move",
+                  "Driven by results vs expectations, and the outlook."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-4",
+          "title": "Buying, short selling and market hours",
+          "minutes": 7,
+          "explain": [
+            "Going long means buying shares hoping they rise. Short selling means borrowing shares, selling them now and buying them back later, hoping to buy back cheaper.",
+            "Shorting is riskier: a stock can only fall to zero, but it can rise without limit, so a short's possible loss has no ceiling. Always use a stop-loss when shorting.",
+            "Prices can 'gap' between sessions: news overnight can make a stock open far from yesterday's close, jumping straight past your stop-loss.",
+            "Practice tip: in the Practice tab you can sell a stock without owning it, which acts as a short."
+          ],
+          "video": "short selling stocks explained simply",
+          "yt": {
+            "id": "CAs_aX95tVQ",
+            "title": "How Short Selling Works",
+            "channel": "The Plain Bagel"
+          },
+          "read": "https://www.investopedia.com/terms/s/shortselling.asp",
+          "exercise": "stop",
+          "quiz": [
+            {
+              "q": "Short selling profits when the price…",
+              "options": [
+                "Rises",
+                "Falls",
+                "Stays flat",
+                "Gaps up"
+              ],
+              "answer": 1,
+              "why": "You sell high first and buy back lower."
+            },
+            {
+              "q": "Why can shorting lose more than you put in?",
+              "options": [
+                "It can't",
+                "Prices can rise without limit",
+                "Fees",
+                "Dividends only"
+              ],
+              "answer": 1,
+              "why": "There's no ceiling on how high a price can go."
+            },
+            {
+              "q": "A 'gap' is when…",
+              "options": [
+                "The spread widens",
+                "Price opens far from the previous close",
+                "The exchange closes early",
+                "Volume is zero"
+              ],
+              "answer": 1,
+              "why": "Overnight news can move the opening price."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Long",
+              "back": "Buy, profit if price rises."
+            },
+            {
+              "front": "Short",
+              "back": "Sell borrowed shares, profit if price falls; unlimited risk."
+            },
+            {
+              "front": "Gap risk",
+              "back": "Price can open past your stop-loss after news."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "You think a stock will fall. Can you make money from that?",
+              "options": [
+                "Yes, by short selling",
+                "No, only rises pay",
+                "Only with gold",
+                "Only on weekends"
+              ],
+              "answer": 0,
+              "why": "Shorting profits when the price falls."
+            },
+            {
+              "type": "concept",
+              "emoji": "↕️",
+              "text": "Going long means buying shares hoping they rise. Short selling means borrowing shares, selling them now and buying them back later, hopefully cheaper."
+            },
+            {
+              "type": "choice",
+              "q": "Short selling profits when the price…",
+              "options": [
+                "Rises",
+                "Falls",
+                "Stays flat",
+                "Gaps up"
+              ],
+              "answer": 1,
+              "why": "You sell high first and buy back lower.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "calc",
+              "q": "You short 100 shares at $50 and buy them back at $42. What is your profit?",
+              "answer": 800,
+              "unit": "$",
+              "why": "($50 − $42) × 100 = $800.",
+              "hint": "Sell price minus buy-back price, times the shares."
+            },
+            {
+              "type": "concept",
+              "emoji": "♾️",
+              "text": "Shorting is riskier: a stock can only fall to zero, but it can rise without limit. Always use a stop-loss when shorting."
+            },
+            {
+              "type": "choice",
+              "q": "Why can shorting lose more than you put in?",
+              "options": [
+                "It can't",
+                "Prices can rise without limit",
+                "Fees",
+                "Dividends only"
+              ],
+              "answer": 1,
+              "why": "There's no ceiling on how high a price can go.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🕳️",
+              "text": "Prices can gap between sessions: overnight news can make a stock open far from yesterday's close, jumping straight past your stop."
+            },
+            {
+              "type": "choice",
+              "q": "A 'gap' is when…",
+              "options": [
+                "The spread widens",
+                "Price opens far from the previous close",
+                "The exchange closes early",
+                "Volume is zero"
+              ],
+              "answer": 1,
+              "why": "Overnight news can move the opening price.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "chart",
+              "kind": "stop",
+              "sym": "AAPL",
+              "q": "Where would the stop go for a buy on this Apple chart?"
+            },
+            {
+              "type": "replay",
+              "sym": "SPY",
+              "tf": "1d",
+              "q": "Your mission: plan a trade on the real S&P 500 ETF (daily candles), then watch it play out."
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Long",
+                  "Buy, profit if price rises."
+                ],
+                [
+                  "Short",
+                  "Sell borrowed shares, profit if price falls; unlimited risk."
+                ],
+                [
+                  "Gap risk",
+                  "Price can open past your stop-loss after news."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-5",
+          "title": "Investing vs trading, and diversification",
+          "minutes": 7,
+          "explain": [
+            "Investing means holding good assets for years and letting the business grow. Trading means taking shorter positions (minutes to weeks) based on price moves. Both are valid; they need different rules.",
+            "Most people who day-trade lose money, mainly from overtrading, poor risk control and emotion. Long-term index investing has historically been the more reliable path for most people.",
+            "Diversify across companies, sectors and even asset types (stocks, bonds, gold) so one bad event doesn't sink everything.",
+            "Use a practice (demo) account to try short-term trading safely, and keep track of results honestly before deciding if trading suits you."
+          ],
+          "video": "investing vs trading difference explained",
+          "yt": {
+            "id": "Ize8BrZnQDY",
+            "title": "The Difference Between Trading and Investing",
+            "channel": "Patrick Boyle"
+          },
+          "read": "https://www.investopedia.com/terms/d/diversification.asp",
+          "exercise": "trend",
+          "quiz": [
+            {
+              "q": "Trading usually means holding positions for…",
+              "options": [
+                "Decades",
+                "Minutes to weeks",
+                "Exactly one year",
+                "Forever"
+              ],
+              "answer": 1,
+              "why": "Shorter-term positions based on price moves."
+            },
+            {
+              "q": "Diversifying means…",
+              "options": [
+                "Putting all money in one hot stock",
+                "Spreading money across different assets",
+                "Using more leverage",
+                "Trading more often"
+              ],
+              "answer": 1,
+              "why": "Spread so no single loss dominates."
+            },
+            {
+              "q": "Biggest reasons day traders lose:",
+              "options": [
+                "Bad internet",
+                "Overtrading, poor risk control and emotion",
+                "Too much research",
+                "Low fees"
+              ],
+              "answer": 1,
+              "why": "Discipline problems more than lack of tips."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Investing",
+              "back": "Holding quality assets for years."
+            },
+            {
+              "front": "Trading",
+              "back": "Shorter-term positions based on price moves."
+            },
+            {
+              "front": "Diversification",
+              "back": "Across companies, sectors and asset types."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "Most people who day-trade…",
+              "options": [
+                "Lose money",
+                "Get rich quickly",
+                "Break exactly even",
+                "Never lose a trade"
+              ],
+              "answer": 0,
+              "why": "Studies keep finding that most day traders lose money."
+            },
+            {
+              "type": "concept",
+              "emoji": "⏳",
+              "text": "Investing means holding good assets for years. Trading means shorter positions, minutes to weeks, based on price moves. Both are valid; they need different rules."
+            },
+            {
+              "type": "choice",
+              "q": "Trading usually means holding positions for…",
+              "options": [
+                "Decades",
+                "Minutes to weeks",
+                "Exactly one year",
+                "Forever"
+              ],
+              "answer": 1,
+              "why": "Shorter-term positions based on price moves.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "😬",
+              "text": "Most day traders lose, mainly from overtrading, poor risk control and emotion. Long-term index investing has historically been the more reliable path for most people."
+            },
+            {
+              "type": "choice",
+              "q": "Biggest reasons day traders lose:",
+              "options": [
+                "Bad internet",
+                "Overtrading, poor risk control and emotion",
+                "Too much research",
+                "Low fees"
+              ],
+              "answer": 1,
+              "why": "Discipline problems more than lack of tips.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🧺",
+              "text": "Diversify across companies, sectors and asset types (stocks, bonds, gold) so one bad event does not sink everything."
+            },
+            {
+              "type": "choice",
+              "q": "Diversifying means…",
+              "options": [
+                "Putting all money in one hot stock",
+                "Spreading money across different assets",
+                "Using more leverage",
+                "Trading more often"
+              ],
+              "answer": 1,
+              "why": "Spread so no single loss dominates.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "Which of these is the most diversified?",
+              "options": [
+                "An S&P 500 ETF plus some bonds and gold",
+                "All your money in one tech stock",
+                "Three different tech stocks",
+                "One coin"
+              ],
+              "answer": 0,
+              "why": "Different asset types and hundreds of companies spread the risk most."
+            },
+            {
+              "type": "concept",
+              "emoji": "🧪",
+              "text": "Try short-term trading on practice money first and keep an honest record before deciding whether trading suits you."
+            },
+            {
+              "type": "predict",
+              "sym": "NVDA",
+              "tf": "1d",
+              "q": "Real Nvidia daily candles. Where does it go over the next 20 days?"
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Investing",
+                  "Holding quality assets for years."
+                ],
+                [
+                  "Trading",
+                  "Shorter-term positions based on price moves."
+                ],
+                [
+                  "Diversification",
+                  "Across companies, sectors and asset types."
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crypto",
+      "title": "Crypto",
+      "icon": "🪙",
+      "blurb": "Bitcoin, Ethereum and the rest: how they work, how they trade, and how to stay safe.",
+      "lessons": [
+        {
+          "id": "cr-1",
+          "title": "What Bitcoin and crypto are",
+          "minutes": 7,
+          "explain": [
+            "A cryptocurrency is digital money recorded on a blockchain: a shared ledger copied across thousands of computers, so no single bank or government controls it.",
+            "Bitcoin (2009) was the first, with a fixed maximum of 21 million coins. Ethereum added smart contracts: programs that run on the blockchain, which power most other tokens and apps.",
+            "Crypto trades 24/7, including weekends, and is much more volatile than stocks or forex: moves of 5–10% in a day are normal, and 70%+ falls have happened several times.",
+            "Prices are quoted against dollars or stablecoins (tokens designed to stay at $1, like USDT or USDC)."
+          ],
+          "video": "bitcoin and blockchain explained simply",
+          "yt": {
+            "id": "SSo_EIwHSd4",
+            "title": "How does a blockchain work",
+            "channel": "Simply Explained"
+          },
+          "read": "https://www.investopedia.com/terms/b/bitcoin.asp",
+          "exercise": "calc-crypto",
+          "quiz": [
+            {
+              "q": "Bitcoin's maximum supply is…",
+              "options": [
+                "Unlimited",
+                "21 million",
+                "1 billion",
+                "100 million"
+              ],
+              "answer": 1,
+              "why": "It's capped at 21 million coins."
+            },
+            {
+              "q": "A blockchain is…",
+              "options": [
+                "A bank account",
+                "A shared ledger copied across many computers",
+                "A type of chart",
+                "A broker"
+              ],
+              "answer": 1,
+              "why": "That's what makes it hard for one party to control."
+            },
+            {
+              "q": "Crypto markets are open…",
+              "options": [
+                "Weekdays only",
+                "24/7",
+                "Only US hours",
+                "Only weekends"
+              ],
+              "answer": 1,
+              "why": "No closing bell, including weekends."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Blockchain",
+              "back": "A shared, copied ledger of transactions."
+            },
+            {
+              "front": "Stablecoin",
+              "back": "A token designed to stay at $1 (USDT, USDC)."
+            },
+            {
+              "front": "Smart contract",
+              "back": "A program running on a blockchain like Ethereum."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "Who keeps Bitcoin's record of who owns what?",
+              "options": [
+                "Thousands of computers around the world",
+                "One bank",
+                "The US government",
+                "Your phone company"
+              ],
+              "answer": 0,
+              "why": "The ledger is copied across thousands of computers, so no single owner controls it."
+            },
+            {
+              "type": "concept",
+              "emoji": "⛓️",
+              "text": "A cryptocurrency is digital money recorded on a blockchain: a shared ledger copied across thousands of computers."
+            },
+            {
+              "type": "choice",
+              "q": "A blockchain is…",
+              "options": [
+                "A bank account",
+                "A shared ledger copied across many computers",
+                "A type of chart",
+                "A broker"
+              ],
+              "answer": 1,
+              "why": "That's what makes it hard for one party to control.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "₿",
+              "text": "Bitcoin (2009) was the first, with a fixed maximum of 21 million coins. Ethereum added smart contracts, programs that run on the blockchain."
+            },
+            {
+              "type": "choice",
+              "q": "Bitcoin's maximum supply is…",
+              "options": [
+                "Unlimited",
+                "21 million",
+                "1 billion",
+                "100 million"
+              ],
+              "answer": 1,
+              "why": "It's capped at 21 million coins.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🎢",
+              "text": "Crypto trades 24/7, weekends too, and swings far more than stocks or forex: 5–10% days are normal and 70%+ falls have happened several times."
+            },
+            {
+              "type": "choice",
+              "q": "Crypto markets are open…",
+              "options": [
+                "Weekdays only",
+                "24/7",
+                "Only US hours",
+                "Only weekends"
+              ],
+              "answer": 1,
+              "why": "No closing bell, including weekends.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "calc",
+              "q": "You buy $500 of Bitcoin and it falls 8% in a day. How much have you lost?",
+              "answer": 40,
+              "unit": "$",
+              "why": "8% of $500 = $40.",
+              "hint": "Percent × what you put in."
+            },
+            {
+              "type": "concept",
+              "emoji": "🪙",
+              "text": "Prices are quoted in dollars or stablecoins: tokens designed to stay at $1, like USDT or USDC."
+            },
+            {
+              "type": "predict",
+              "sym": "BTC-USD",
+              "tf": "1h",
+              "q": "Real Bitcoin on 1-hour candles. Where does it go over the next 20 candles?"
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Blockchain",
+                  "A shared, copied ledger of transactions."
+                ],
+                [
+                  "Stablecoin",
+                  "A token designed to stay at $1 (USDT, USDC)."
+                ],
+                [
+                  "Smart contract",
+                  "A program running on a blockchain like Ethereum."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cr-2",
+          "title": "Exchanges, wallets and keeping crypto safe",
+          "minutes": 8,
+          "explain": [
+            "You buy crypto on an exchange. Coins left on an exchange are held by that company; if it fails or is hacked, you can lose them, which has happened many times.",
+            "A wallet holds the keys that control your coins. A hardware wallet keeps keys offline. Your seed phrase (12–24 words) IS your money: anyone who sees it can take everything.",
+            "Never type your seed phrase into a website or share it with 'support'. Real support never asks for it. Scams (fake giveaways, 'double your coins', impersonators) are extremely common.",
+            "Crypto transfers can't be reversed. Always check the address and network before sending."
+          ],
+          "video": "crypto wallet seed phrase security explained",
+          "yt": {
+            "id": "kf28zqP_F2s",
+            "title": "Hot vs Cold Crypto Wallets",
+            "channel": "Coingecko"
+          },
+          "read": "https://www.investopedia.com/terms/b/bitcoin-wallet.asp",
+          "exercise": "",
+          "quiz": [
+            {
+              "q": "Someone from 'support' asks for your seed phrase. You…",
+              "options": [
+                "Give it",
+                "Refuse: it's a scam",
+                "Give half",
+                "Email it"
+              ],
+              "answer": 1,
+              "why": "Real support never asks. The phrase gives full control of your coins."
+            },
+            {
+              "q": "Coins kept on an exchange are…",
+              "options": [
+                "Always insured",
+                "Held by that company",
+                "On your hardware wallet",
+                "Impossible to lose"
+              ],
+              "answer": 1,
+              "why": "You depend on the exchange staying safe and solvent."
+            },
+            {
+              "q": "A crypto transfer sent to the wrong address can usually be…",
+              "options": [
+                "Reversed by the bank",
+                "Not reversed",
+                "Cancelled within 24 h",
+                "Refunded by miners"
+              ],
+              "answer": 1,
+              "why": "Blockchain transfers are final."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Seed phrase",
+              "back": "12–24 words that ARE your coins. Never share."
+            },
+            {
+              "front": "Hardware wallet",
+              "back": "Keeps keys offline."
+            },
+            {
+              "front": "Crypto transfer reversals",
+              "back": "Not possible: check address and network first."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "Your exchange is hacked and goes bust. The coins you kept on it…",
+              "options": [
+                "May be lost",
+                "Are always safe",
+                "Come back automatically",
+                "Double"
+              ],
+              "answer": 0,
+              "why": "Coins on an exchange are held by that company. It has happened many times."
+            },
+            {
+              "type": "concept",
+              "emoji": "🏦",
+              "text": "You buy crypto on an exchange. Coins left there are held by that company; if it fails or is hacked, you can lose them."
+            },
+            {
+              "type": "choice",
+              "q": "Coins kept on an exchange are…",
+              "options": [
+                "Always insured",
+                "Held by that company",
+                "On your hardware wallet",
+                "Impossible to lose"
+              ],
+              "answer": 1,
+              "why": "You depend on the exchange staying safe and solvent.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🔑",
+              "text": "A wallet holds the keys that control your coins. Your seed phrase (12–24 words) IS your money: anyone who sees it can take everything."
+            },
+            {
+              "type": "choice",
+              "q": "Someone from 'support' asks for your seed phrase. You…",
+              "options": [
+                "Give it",
+                "Refuse: it's a scam",
+                "Give half",
+                "Email it"
+              ],
+              "answer": 1,
+              "why": "Real support never asks. The phrase gives full control of your coins.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🎣",
+              "text": "Never type your seed phrase into a website or give it to 'support'. Fake giveaways, 'double your coins' offers and impersonators are everywhere."
+            },
+            {
+              "type": "choice",
+              "q": "Which message is a scam?",
+              "options": [
+                "'Send 0.1 BTC and we'll send back 0.2 BTC!'",
+                "Your exchange shows your balance after you log in",
+                "A hardware wallet asks you to confirm on its own screen",
+                "A price chart moves"
+              ],
+              "answer": 0,
+              "why": "Nobody doubles your coins. 'Send to receive more' is always a scam."
+            },
+            {
+              "type": "concept",
+              "emoji": "↩️",
+              "text": "Crypto transfers cannot be reversed. Check the address and the network before sending."
+            },
+            {
+              "type": "choice",
+              "q": "A crypto transfer sent to the wrong address can usually be…",
+              "options": [
+                "Reversed by the bank",
+                "Not reversed",
+                "Cancelled within 24 h",
+                "Refunded by miners"
+              ],
+              "answer": 1,
+              "why": "Blockchain transfers are final.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "order",
+              "prompt": "Put the steps of sending crypto safely in order.",
+              "items": [
+                "Copy the address from the real source",
+                "Check the first and last characters match",
+                "Check it is the right network",
+                "Send a small test amount",
+                "Send the rest"
+              ],
+              "why": "A small test first costs a little fee and can save everything."
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Seed phrase",
+                  "12–24 words that ARE your coins. Never share."
+                ],
+                [
+                  "Hardware wallet",
+                  "Keeps keys offline."
+                ],
+                [
+                  "Crypto transfer reversals",
+                  "Not possible: check address and network first."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cr-3",
+          "title": "Volatility, market cap and the crypto cycle",
+          "minutes": 8,
+          "explain": [
+            "Market cap = price × coins in circulation. It shows a coin's total value: a $1 coin with 100 billion coins is 'bigger' than a $1,000 coin with 1 million coins.",
+            "Small coins (low market cap) can move 50% in a day either way and can go to zero. Bitcoin and Ethereum are the largest and usually the least wild.",
+            "Bitcoin has a 'halving' about every four years, cutting new supply in half; historically big bull and bear cycles have followed, though past patterns don't guarantee anything.",
+            "Because of volatility, size crypto positions smaller and use wider stops than in forex. A 2% stop that's normal on EUR/USD gets hit by ordinary noise on a small coin."
+          ],
+          "video": "crypto market cap and volatility explained",
+          "yt": {
+            "id": "KkE3kweQKgE",
+            "title": "Why is Market Cap Important in Crypto?",
+            "channel": "Coingecko"
+          },
+          "read": "https://www.investopedia.com/terms/m/marketcapitalization.asp",
+          "exercise": "trend",
+          "quiz": [
+            {
+              "q": "Market cap =",
+              "options": [
+                "Price × coins in circulation",
+                "Price ÷ volume",
+                "Coins mined per day",
+                "Exchange fees"
+              ],
+              "answer": 0,
+              "why": "Total value of all coins in circulation."
+            },
+            {
+              "q": "Small coins are usually…",
+              "options": [
+                "Less volatile",
+                "More volatile",
+                "Guaranteed to rise",
+                "Stablecoins"
+              ],
+              "answer": 1,
+              "why": "Fewer buyers and sellers means bigger swings."
+            },
+            {
+              "q": "Compared with EUR/USD, crypto stop-losses usually need to be…",
+              "options": [
+                "Tighter",
+                "Wider (with smaller size)",
+                "Removed",
+                "The same"
+              ],
+              "answer": 1,
+              "why": "Bigger normal swings need more room, so size down."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Market cap",
+              "back": "Price × circulating supply."
+            },
+            {
+              "front": "Halving",
+              "back": "Bitcoin's new supply halves about every 4 years."
+            },
+            {
+              "front": "Volatile asset rule",
+              "back": "Wider stop, smaller position."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "Coin A: $1 each, 100 billion coins. Coin B: $1,000 each, 1 million coins. Which is worth more in total?",
+              "options": [
+                "Coin A",
+                "Coin B",
+                "The same",
+                "Can't tell"
+              ],
+              "answer": 0,
+              "why": "A: $100 billion. B: $1 billion. The price per coin alone means little."
+            },
+            {
+              "type": "concept",
+              "emoji": "🏔️",
+              "text": "Market cap = price × coins in circulation: the total value of a coin."
+            },
+            {
+              "type": "choice",
+              "q": "Market cap =",
+              "options": [
+                "Price × coins in circulation",
+                "Price ÷ volume",
+                "Coins mined per day",
+                "Exchange fees"
+              ],
+              "answer": 0,
+              "why": "Total value of all coins in circulation.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "calc",
+              "q": "A coin costs $2 and there are 500 million in circulation. What is its market cap, in millions of dollars?",
+              "answer": 1000,
+              "unit": "$ million",
+              "why": "$2 × 500 million = $1,000 million ($1 billion).",
+              "hint": "Price × coins."
+            },
+            {
+              "type": "concept",
+              "emoji": "🌊",
+              "text": "Small coins (low market cap) can move 50% in a day either way and can go to zero. Bitcoin and Ethereum are the largest and usually the least wild."
+            },
+            {
+              "type": "choice",
+              "q": "Small coins are usually…",
+              "options": [
+                "Less volatile",
+                "More volatile",
+                "Guaranteed to rise",
+                "Stablecoins"
+              ],
+              "answer": 1,
+              "why": "Fewer buyers and sellers means bigger swings.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "✂️",
+              "text": "Bitcoin has a 'halving' about every four years that cuts new supply in half. Big cycles have followed before, but past patterns guarantee nothing."
+            },
+            {
+              "type": "concept",
+              "emoji": "📏",
+              "text": "Because crypto swings so much, use smaller sizes and wider stops than in forex: a stop that is normal on EUR/USD gets hit by ordinary noise on a small coin."
+            },
+            {
+              "type": "choice",
+              "q": "Compared with EUR/USD, crypto stop-losses usually need to be…",
+              "options": [
+                "Tighter",
+                "Wider (with smaller size)",
+                "Removed",
+                "The same"
+              ],
+              "answer": 1,
+              "why": "Bigger normal swings need more room, so size down.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "predict",
+              "sym": "SOL-USD",
+              "tf": "1h",
+              "q": "Real Solana on 1-hour candles. Where does it go over the next 20 candles?"
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Market cap",
+                  "Price × circulating supply."
+                ],
+                [
+                  "Halving",
+                  "Bitcoin's new supply halves about every 4 years."
+                ],
+                [
+                  "Volatile asset rule",
+                  "Wider stop, smaller position."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cr-4",
+          "title": "Trading crypto: spot, futures and funding",
+          "minutes": 8,
+          "explain": [
+            "Spot trading means buying the actual coin. Futures and perpetual contracts let you bet on the price with leverage, long or short, without owning the coin.",
+            "Perpetual futures charge or pay 'funding' every few hours to keep their price near spot. When most traders are long, longs pay shorts.",
+            "Leverage in crypto is extremely dangerous: at 20x, a 5% move against you wipes out the position (liquidation). Big crypto drops often come with waves of liquidations.",
+            "Beginners should stick to spot (no leverage) and practice futures-style ideas only with paper money."
+          ],
+          "video": "crypto spot vs futures leverage liquidation explained",
+          "yt": {
+            "id": "5vW7hX6k5ho",
+            "title": "What Are Crypto Derivatives? (Perpetual, Futures)",
+            "channel": "Coingecko"
+          },
+          "read": "https://www.investopedia.com/terms/f/futurescontract.asp",
+          "exercise": "calc-leverage",
+          "quiz": [
+            {
+              "q": "At 20x leverage, roughly what move against you liquidates the position?",
+              "options": [
+                "50%",
+                "20%",
+                "5%",
+                "1%"
+              ],
+              "answer": 2,
+              "why": "1 ÷ 20 = 5%."
+            },
+            {
+              "q": "Spot means…",
+              "options": [
+                "Buying the actual coin",
+                "Betting with leverage",
+                "A stablecoin",
+                "A futures fee"
+              ],
+              "answer": 0,
+              "why": "You own the asset."
+            },
+            {
+              "q": "Funding on perpetual futures…",
+              "options": [
+                "Is a one-time fee",
+                "Is paid between longs and shorts regularly",
+                "Goes to miners",
+                "Doesn't exist"
+              ],
+              "answer": 1,
+              "why": "It keeps the contract price close to spot."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Liquidation",
+              "back": "Forced close when losses eat the margin."
+            },
+            {
+              "front": "Perpetual future",
+              "back": "A leveraged contract with no expiry, kept near spot by funding."
+            },
+            {
+              "front": "Beginner crypto rule",
+              "back": "Spot only; practice leverage on paper."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "At 20x leverage the coin falls 5%. Your position…",
+              "options": [
+                "Is wiped out",
+                "Loses 5%",
+                "Loses 1%",
+                "Is fine"
+              ],
+              "answer": 0,
+              "why": "5% × 20 = 100% of your margin: liquidated."
+            },
+            {
+              "type": "concept",
+              "emoji": "🪙",
+              "text": "Spot means buying the actual coin. Futures and perpetual contracts let you bet on the price with leverage, long or short, without owning it."
+            },
+            {
+              "type": "choice",
+              "q": "Spot means…",
+              "options": [
+                "Buying the actual coin",
+                "Betting with leverage",
+                "A stablecoin",
+                "A futures fee"
+              ],
+              "answer": 0,
+              "why": "You own the asset.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🔁",
+              "text": "Perpetual futures charge or pay 'funding' every few hours to stay near the spot price. When most traders are long, longs pay shorts."
+            },
+            {
+              "type": "choice",
+              "q": "Funding on perpetual futures…",
+              "options": [
+                "Is a one-time fee",
+                "Is paid between longs and shorts regularly",
+                "Goes to miners",
+                "Doesn't exist"
+              ],
+              "answer": 1,
+              "why": "It keeps the contract price close to spot.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "💣",
+              "text": "Leverage in crypto is extremely dangerous. At 20x, a 5% move against you wipes the position out (liquidation). Big drops often come with waves of liquidations."
+            },
+            {
+              "type": "calc",
+              "q": "At 10x leverage, roughly what % move against you wipes out the position?",
+              "answer": 10,
+              "unit": "%",
+              "why": "100% ÷ 10 = 10%.",
+              "hint": "100% ÷ the leverage."
+            },
+            {
+              "type": "choice",
+              "q": "At 20x leverage, roughly what move against you liquidates the position?",
+              "options": [
+                "50%",
+                "20%",
+                "5%",
+                "1%"
+              ],
+              "answer": 2,
+              "why": "1 ÷ 20 = 5%.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🧯",
+              "text": "Beginners should stick to spot (no leverage) and try futures-style ideas only with practice money."
+            },
+            {
+              "type": "chart",
+              "kind": "calc-leverage"
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Liquidation",
+                  "Forced close when losses eat the margin."
+                ],
+                [
+                  "Perpetual future",
+                  "A leveraged contract with no expiry, kept near spot by funding."
+                ],
+                [
+                  "Beginner crypto rule",
+                  "Spot only; practice leverage on paper."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cr-5",
+          "title": "Reading crypto charts and news",
+          "minutes": 7,
+          "explain": [
+            "The same chart skills work in crypto: trends, support and resistance, moving averages and RSI. Bitcoin usually leads: when it drops hard, most other coins drop more.",
+            "Watch the weekend: thinner trading can produce sudden spikes, and big moves often start on Sunday evenings or around US market opens.",
+            "News moves crypto a lot: regulation, ETF approvals, exchange collapses, hacks and big company announcements. Rumours spread fast on social media; check reliable sources before acting.",
+            "Practice: open BTC-USD in the Practice tab, find support on the 4-hour chart, and plan a trade with a stop and target before placing it."
+          ],
+          "video": "how to read bitcoin charts for beginners",
+          "yt": {
+            "id": "evAJW38orgM",
+            "title": "Technical Analysis For Beginners: Candlestick Trading Guide",
+            "channel": "Coin Bureau"
+          },
+          "read": "https://www.investopedia.com/articles/investing/082914/basics-buying-and-investing-bitcoin.asp",
+          "exercise": "support",
+          "quiz": [
+            {
+              "q": "When Bitcoin falls hard, most other coins usually…",
+              "options": [
+                "Rise",
+                "Fall, often more",
+                "Stay flat",
+                "Stop trading"
+              ],
+              "answer": 1,
+              "why": "Bitcoin leads the crypto market."
+            },
+            {
+              "q": "Before acting on crypto news you see on social media…",
+              "options": [
+                "Act immediately",
+                "Check reliable sources",
+                "Use max leverage",
+                "Share your seed phrase"
+              ],
+              "answer": 1,
+              "why": "Fake news and pump-and-dumps are common."
+            },
+            {
+              "q": "Do support and resistance work on crypto charts?",
+              "options": [
+                "No, only forex",
+                "Yes, same idea",
+                "Only on weekends",
+                "Only for stablecoins"
+              ],
+              "answer": 1,
+              "why": "They reflect where buyers and sellers acted before, in any market."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Crypto leader",
+              "back": "Bitcoin: other coins tend to follow it."
+            },
+            {
+              "front": "Weekend effect",
+              "back": "Thinner trading, sudden spikes possible."
+            },
+            {
+              "front": "News check",
+              "back": "Verify before acting; rumours spread fast."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "Bitcoin drops 10% in an hour. Smaller coins usually…",
+              "options": [
+                "Drop even more",
+                "Rise",
+                "Don't move",
+                "Stop trading"
+              ],
+              "answer": 0,
+              "why": "Bitcoin leads; smaller coins usually follow, harder."
+            },
+            {
+              "type": "concept",
+              "emoji": "📐",
+              "text": "The same chart skills work in crypto: trends, support and resistance, moving averages and RSI. Bitcoin usually leads the rest."
+            },
+            {
+              "type": "choice",
+              "q": "Do support and resistance work on crypto charts?",
+              "options": [
+                "No, only forex",
+                "Yes, same idea",
+                "Only on weekends",
+                "Only for stablecoins"
+              ],
+              "answer": 1,
+              "why": "They reflect where buyers and sellers acted before, in any market.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "When Bitcoin falls hard, most other coins usually…",
+              "options": [
+                "Rise",
+                "Fall, often more",
+                "Stay flat",
+                "Stop trading"
+              ],
+              "answer": 1,
+              "why": "Bitcoin leads the crypto market.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "chart",
+              "kind": "support",
+              "sym": "BTC-USD",
+              "q": "Find support on this real Bitcoin chart."
+            },
+            {
+              "type": "concept",
+              "emoji": "🌙",
+              "text": "Watch weekends: thinner trading can bring sudden spikes, and big moves often start on Sunday evenings or around the US market open."
+            },
+            {
+              "type": "concept",
+              "emoji": "📰",
+              "text": "News moves crypto a lot: regulation, ETF approvals, exchange collapses and hacks. Rumours spread fast; check reliable sources before acting."
+            },
+            {
+              "type": "choice",
+              "q": "Before acting on crypto news you see on social media…",
+              "options": [
+                "Act immediately",
+                "Check reliable sources",
+                "Use max leverage",
+                "Share your seed phrase"
+              ],
+              "answer": 1,
+              "why": "Fake news and pump-and-dumps are common.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "replay",
+              "sym": "BTC-USD",
+              "tf": "1h",
+              "q": "Your mission: plan a trade on real Bitcoin. Pick a side, a stop and a target, then watch it play out."
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Crypto leader",
+                  "Bitcoin: other coins tend to follow it."
+                ],
+                [
+                  "Weekend effect",
+                  "Thinner trading, sudden spikes possible."
+                ],
+                [
+                  "News check",
+                  "Verify before acting; rumours spread fast."
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "title": "Gold & commodities",
+      "icon": "🥇",
+      "blurb": "Gold, silver and what drives them: dollars, interest rates and fear.",
+      "lessons": [
+        {
+          "id": "au-1",
+          "title": "Why people trade gold",
+          "minutes": 7,
+          "explain": [
+            "Gold has been a store of value for thousands of years. Investors buy it as protection against inflation, currency weakness and crises; it's called a 'safe haven'.",
+            "Gold is priced in US dollars per troy ounce. XAU/USD and gold futures (GC on the chart here) both track it. Silver (XAG, SI) moves similarly but more wildly.",
+            "Gold pays no interest or dividends. So when interest rates are high, holding gold 'costs' you the interest you could earn elsewhere, which tends to weigh on it.",
+            "Gold moves much more than EUR/USD in dollar terms: $20–40 a day is normal, so stops and sizes must account for that."
+          ],
+          "video": "why trade gold xauusd explained beginners",
+          "yt": {
+            "id": "qOpzs7IP51U",
+            "title": "The Volatility of the Gold Market, Explained",
+            "channel": "The Wall Street Journal"
+          },
+          "read": "https://www.investopedia.com/articles/active-trading/031915/what-moves-gold-prices.asp",
+          "exercise": "calc-rr",
+          "quiz": [
+            {
+              "q": "Gold is called a 'safe haven' because…",
+              "options": [
+                "It never falls",
+                "Investors buy it in crises and inflation",
+                "It pays interest",
+                "It's a currency pair"
+              ],
+              "answer": 1,
+              "why": "Demand for gold tends to rise when people are worried."
+            },
+            {
+              "q": "Gold is quoted in…",
+              "options": [
+                "Euros per gram",
+                "US dollars per troy ounce",
+                "Bitcoin",
+                "Shares"
+              ],
+              "answer": 1,
+              "why": "XAU/USD: dollars per troy ounce."
+            },
+            {
+              "q": "High interest rates usually…",
+              "options": [
+                "Help gold",
+                "Weigh on gold",
+                "Don't matter",
+                "Close the market"
+              ],
+              "answer": 1,
+              "why": "Gold pays no interest, so it competes with interest-paying assets."
+            }
+          ],
+          "cards": [
+            {
+              "front": "XAU/USD",
+              "back": "Gold price in dollars per troy ounce."
+            },
+            {
+              "front": "Safe haven",
+              "back": "An asset people buy when markets are scared."
+            },
+            {
+              "front": "Gold vs interest rates",
+              "back": "Higher real rates usually weigh on gold."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "Stock markets crash and people panic. What usually happens to gold?",
+              "options": [
+                "It tends to rise",
+                "It falls with stocks",
+                "It stops trading",
+                "Nothing at all"
+              ],
+              "answer": 0,
+              "why": "Fear tends to push money into gold. (In the first days of a crash it can dip too, when people sell everything for cash.)"
+            },
+            {
+              "type": "concept",
+              "emoji": "🛡️",
+              "text": "Gold has been a store of value for thousands of years. People buy it to protect themselves against inflation, a weak currency and crises. That's why it's called a 'safe haven'."
+            },
+            {
+              "type": "concept",
+              "emoji": "💵",
+              "text": "Gold is priced in US dollars per troy ounce (about 31.1 grams). On charts it shows as XAU/USD; the futures contract is GC.",
+              "example": "XAU/USD at 2,400.00 means one ounce costs $2,400."
+            },
+            {
+              "type": "choice",
+              "q": "XAU/USD is at 2,400.00. What does that mean?",
+              "options": [
+                "One ounce of gold costs $2,400",
+                "One gram of gold costs $2,400",
+                "$1 buys 2,400 ounces",
+                "Gold is up 2,400 points today"
+              ],
+              "answer": 0,
+              "why": "Gold is quoted in US dollars per troy ounce.",
+              "hint": "Gold is priced per troy ounce."
+            },
+            {
+              "type": "concept",
+              "emoji": "🏦",
+              "text": "Gold pays no interest. When interest rates are high, holding gold means giving up the interest you could earn elsewhere, and that tends to weigh on its price."
+            },
+            {
+              "type": "choice",
+              "q": "Interest rates rise sharply. What is the usual effect on gold?",
+              "options": [
+                "It helps gold",
+                "It weighs on gold",
+                "It doesn't matter",
+                "The market closes"
+              ],
+              "answer": 1,
+              "why": "Gold pays nothing, so it has to compete with things that now pay more interest.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "📏",
+              "text": "Gold moves a lot in dollars: a $20–40 day is normal, far more than most currency pairs. Your stop and your trade size have to allow for that."
+            },
+            {
+              "type": "calc",
+              "q": "You hold 5 ounces of gold and it rises $30. What is your profit?",
+              "answer": 150,
+              "unit": "$",
+              "tol": 0.01,
+              "why": "5 oz × $30 = $150.",
+              "hint": "Profit = ounces × how far the price moved."
+            },
+            {
+              "type": "predict",
+              "sym": "GC=F",
+              "tf": "1h",
+              "q": "This is real gold on 1-hour candles. Where does it go over the next 20 candles?"
+            },
+            {
+              "type": "chart",
+              "kind": "calc-rr"
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "XAU/USD",
+                  "Gold price in dollars per troy ounce."
+                ],
+                [
+                  "Safe haven",
+                  "An asset people buy when markets are scared."
+                ],
+                [
+                  "Gold vs interest rates",
+                  "Higher real rates usually weigh on gold."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "au-2",
+          "title": "The dollar, real rates and gold",
+          "minutes": 8,
+          "explain": [
+            "Because gold is priced in dollars, a stronger dollar makes gold more expensive for everyone else, so gold often falls when the dollar rises, and vice versa.",
+            "Real interest rate = interest rate minus inflation. When real rates fall (or go negative), gold usually shines; when they rise, gold usually struggles.",
+            "Key events for gold: US inflation (CPI), jobs reports (NFP), and Federal Reserve rate decisions. Gold can move $30–60 in minutes around them.",
+            "Central banks buying gold, wars and financial stress can override these patterns: in a real panic, gold can rise even with a strong dollar."
+          ],
+          "video": "gold price and US dollar real interest rates explained",
+          "yt": {
+            "id": "hPu-qHJgw4o",
+            "title": "The factors driving gold prices",
+            "channel": "Bloomberg Television"
+          },
+          "read": "https://www.investopedia.com/articles/investing/100915/does-gold-protect-against-inflation.asp",
+          "exercise": "trend",
+          "quiz": [
+            {
+              "q": "The dollar strengthens sharply. Gold usually…",
+              "options": [
+                "Rises",
+                "Falls",
+                "Doesn't change",
+                "Stops trading"
+              ],
+              "answer": 1,
+              "why": "Gold priced in dollars gets pricier for other buyers."
+            },
+            {
+              "q": "Real interest rate =",
+              "options": [
+                "Rate + inflation",
+                "Rate − inflation",
+                "Inflation ÷ rate",
+                "Gold ÷ silver"
+              ],
+              "answer": 1,
+              "why": "What you earn after inflation."
+            },
+            {
+              "q": "Which event often moves gold a lot?",
+              "options": [
+                "US CPI inflation data",
+                "A football match",
+                "Bitcoin's weekend volume",
+                "Earnings of a small company"
+              ],
+              "answer": 0,
+              "why": "Inflation data shifts rate expectations."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Gold vs dollar",
+              "back": "Usually move in opposite directions."
+            },
+            {
+              "front": "Real rate",
+              "back": "Interest rate minus inflation."
+            },
+            {
+              "front": "Big gold news days",
+              "back": "CPI, NFP jobs report, Fed decisions."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "The US dollar suddenly gets much stronger. What does gold usually do?",
+              "options": [
+                "Rises",
+                "Falls",
+                "Doesn't change",
+                "Stops trading"
+              ],
+              "answer": 1,
+              "why": "Gold is priced in dollars, so a stronger dollar makes it more expensive for everyone else."
+            },
+            {
+              "type": "concept",
+              "emoji": "💪",
+              "text": "Gold is priced in dollars. When the dollar strengthens, gold costs more in other currencies, so it often falls. When the dollar weakens, gold often rises."
+            },
+            {
+              "type": "choice",
+              "q": "The dollar weakens across the board. Gold most likely…",
+              "options": [
+                "Rises",
+                "Falls",
+                "Stays exactly the same",
+                "Is suspended"
+              ],
+              "answer": 0,
+              "why": "A cheaper dollar makes gold cheaper for buyers using other currencies, so demand tends to rise.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🧮",
+              "text": "The real interest rate is the interest rate minus inflation: what your money really earns after prices go up.",
+              "example": "Rates 5% and inflation 3% → real rate +2%. Rates 2% and inflation 4% → real rate −2%."
+            },
+            {
+              "type": "calc",
+              "q": "Interest rates are 4.5% and inflation is 3%. What is the real interest rate?",
+              "answer": 1.5,
+              "unit": "%",
+              "tol": 0.01,
+              "why": "4.5% − 3% = 1.5%.",
+              "hint": "Real rate = interest rate − inflation."
+            },
+            {
+              "type": "concept",
+              "emoji": "📉",
+              "text": "When real rates fall, especially below zero, gold usually does well: cash and bonds then earn less than inflation. When real rates rise, gold usually struggles."
+            },
+            {
+              "type": "choice",
+              "q": "Which of these is usually best for gold?",
+              "options": [
+                "Real rates falling below zero",
+                "Real rates rising fast",
+                "A much stronger dollar",
+                "High interest and low inflation"
+              ],
+              "answer": 0,
+              "why": "Negative real rates mean cash loses value, so holding gold costs nothing extra.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "📅",
+              "text": "Big news days move gold: US inflation (CPI), the US jobs report (NFP) and the Federal Reserve's rate decisions. Gold can jump $30–60 in minutes around them."
+            },
+            {
+              "type": "order",
+              "prompt": "US inflation comes out much higher than expected. Put the usual chain of events in order.",
+              "items": [
+                "Inflation comes out hotter than expected",
+                "Traders expect the Fed to keep rates higher",
+                "The dollar and real rates rise",
+                "Gold tends to fall"
+              ],
+              "why": "That's the usual chain. In a real scare, gold can still rise as a safe haven."
+            },
+            {
+              "type": "concept",
+              "emoji": "⚠️",
+              "text": "Fear can override all of this. In wars, financial panics, or when central banks buy lots of gold, it can rise even while the dollar is strong."
+            },
+            {
+              "type": "chart",
+              "kind": "trend",
+              "sym": "GC=F"
+            },
+            {
+              "type": "predict",
+              "sym": "GC=F",
+              "tf": "4h",
+              "q": "Real gold on 4-hour candles. Where does it go over the next 20 candles?"
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Gold vs dollar",
+                  "Usually move in opposite directions."
+                ],
+                [
+                  "Real rate",
+                  "Interest rate minus inflation."
+                ],
+                [
+                  "Big gold news days",
+                  "CPI, NFP jobs report, Fed decisions."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "au-3",
+          "title": "Trading gold: size, stops and sessions",
+          "minutes": 8,
+          "explain": [
+            "Some accounts trade gold in ounces. There, a $10 move with 10 ounces is $100. Standard gold 'lots' at brokers are often 100 ounces, so one lot × $10 move = $1,000.",
+            "Because gold's normal hourly range is big, place stops beyond the recent swing low/high plus some room, then shrink the size so your dollar risk stays at 1–2%.",
+            "Gold is most active in the London (from about 3 pm in Thailand) and New York sessions (about 8:30 pm Thailand time). The Asian session is usually calmer.",
+            "Try the reward-to-risk exercise, then plan a gold trade in Practice: entry, stop, target, size, and a note on why."
+          ],
+          "video": "how to trade gold position size stop loss",
+          "yt": {
+            "id": "gVQKAPtqdCo",
+            "title": "How to Calculate Lot Size for Gold (XAUUSD)",
+            "channel": "Market Makers University"
+          },
+          "read": "https://www.investopedia.com/articles/active-trading/031915/what-moves-gold-prices.asp",
+          "exercise": "calc-rr",
+          "quiz": [
+            {
+              "q": "Gold moves $15 and you hold 20 ounces. P/L?",
+              "options": [
+                "$15",
+                "$35",
+                "$300",
+                "$3,000"
+              ],
+              "answer": 2,
+              "why": "20 × $15 = $300."
+            },
+            {
+              "q": "Gold's busiest sessions are…",
+              "options": [
+                "Asian only",
+                "London and New York",
+                "Weekends",
+                "Sunday night only"
+              ],
+              "answer": 1,
+              "why": "Most volume comes during London and New York hours."
+            },
+            {
+              "q": "Gold needs a wider stop. To keep risk at 1%, you…",
+              "options": [
+                "Trade bigger",
+                "Trade smaller",
+                "Skip the stop",
+                "Double leverage"
+              ],
+              "answer": 1,
+              "why": "Wider stop × smaller size = same dollar risk."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Gold P/L",
+              "back": "Ounces × dollar move."
+            },
+            {
+              "front": "Wider stop rule",
+              "back": "Shrink size so dollar risk stays the same."
+            },
+            {
+              "front": "Gold's active hours",
+              "back": "London and New York sessions."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "Gold swings more than EUR/USD, so it needs a wider stop. To keep the same dollar risk, you…",
+              "options": [
+                "Trade bigger",
+                "Trade smaller",
+                "Skip the stop",
+                "Use more leverage"
+              ],
+              "answer": 1,
+              "why": "A wider stop with a smaller size loses the same number of dollars if it is hit."
+            },
+            {
+              "type": "concept",
+              "emoji": "⚖️",
+              "text": "Gold profit or loss = ounces × the dollar move.",
+              "example": "10 oz and gold moves $10 → $100. A standard lot is often 100 oz, so 1 lot × $10 = $1,000."
+            },
+            {
+              "type": "calc",
+              "q": "Gold moves $15 and you hold 20 ounces. What is your profit or loss?",
+              "answer": 300,
+              "unit": "$",
+              "tol": 0.01,
+              "why": "20 oz × $15 = $300.",
+              "hint": "Ounces × the dollar move.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🧱",
+              "text": "Put your stop where the trade idea is proven wrong: just past the recent swing low (for a buy) or swing high (for a sell), plus a little room for normal wiggles."
+            },
+            {
+              "type": "chart",
+              "kind": "stop",
+              "sym": "GC=F"
+            },
+            {
+              "type": "concept",
+              "emoji": "🎯",
+              "text": "Then pick the size so that, if the stop is hit, you lose only 1–2% of the account. A wider stop simply means fewer ounces.",
+              "example": "Account $10,000, risk 1% = $100. Stop $8 away → $100 ÷ $8 = 12.5 oz."
+            },
+            {
+              "type": "calc",
+              "q": "Your account is $5,000 and you risk 1%. Your stop is $10 away. How many ounces can you trade?",
+              "answer": 5,
+              "unit": "oz",
+              "tol": 0.01,
+              "why": "1% of $5,000 = $50. $50 ÷ $10 = 5 oz.",
+              "hint": "First work out 1% of the account in dollars, then divide by the stop distance."
+            },
+            {
+              "type": "order",
+              "prompt": "Put the steps of planning a gold trade in order.",
+              "items": [
+                "Pick the direction, with the trend",
+                "Find the recent swing low or high",
+                "Put the stop just past it",
+                "Size the trade so the stop costs 1%",
+                "Place the order with its stop and target"
+              ],
+              "why": "Direction, then where you are wrong, then the size that follows from it."
+            },
+            {
+              "type": "concept",
+              "emoji": "🕒",
+              "text": "Gold is busiest in the London session (from about 3 pm Thai time) and the New York session (from about 8:30 pm Thai time). The Asian session is usually calmer."
+            },
+            {
+              "type": "choice",
+              "q": "When are gold's biggest moves most likely?",
+              "options": [
+                "The Asian session",
+                "The London and New York sessions",
+                "Weekends",
+                "Sunday night only"
+              ],
+              "answer": 1,
+              "why": "Most of the volume trades during London and New York hours.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "replay",
+              "sym": "GC=F",
+              "tf": "1h",
+              "q": "Your mission: plan a gold trade on this real chart. Pick a side, a stop and a target, then watch it play out."
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Gold P/L",
+                  "Ounces × dollar move."
+                ],
+                [
+                  "Wider stop rule",
+                  "Shrink size so dollar risk stays the same."
+                ],
+                [
+                  "Gold's active hours",
+                  "London and New York sessions."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "au-4",
+          "title": "Silver, oil and other commodities",
+          "minutes": 7,
+          "explain": [
+            "Silver often follows gold but moves harder (higher volatility) and is also used in industry, so the economy matters more for it.",
+            "Oil (WTI, Brent) is driven by supply and demand: OPEC decisions, inventories, wars and the economy. It can gap and spike on headlines.",
+            "The gold/silver ratio (gold price ÷ silver price) shows how many ounces of silver one ounce of gold buys; traders watch it for extremes.",
+            "Commodities are a good diversifier next to stocks and currencies, but each has its own drivers: learn them before trading."
+          ],
+          "video": "silver and oil trading explained for beginners",
+          "yt": {
+            "id": "EtqVmE2U4Xo",
+            "title": "How Commodity Markets Work",
+            "channel": "The Wall Street Journal"
+          },
+          "read": "https://www.investopedia.com/terms/c/commodity.asp",
+          "exercise": "support",
+          "quiz": [
+            {
+              "q": "Compared with gold, silver is usually…",
+              "options": [
+                "Calmer",
+                "More volatile",
+                "Not traded",
+                "A currency"
+              ],
+              "answer": 1,
+              "why": "Smaller market and industrial demand make it swing more."
+            },
+            {
+              "q": "The gold/silver ratio is…",
+              "options": [
+                "Gold price ÷ silver price",
+                "Silver ÷ oil",
+                "Gold × silver",
+                "A spread"
+              ],
+              "answer": 0,
+              "why": "Ounces of silver one ounce of gold buys."
+            },
+            {
+              "q": "Oil prices are moved mostly by…",
+              "options": [
+                "Supply and demand news like OPEC decisions",
+                "Bitcoin",
+                "Stock splits",
+                "Pip values"
+              ],
+              "answer": 0,
+              "why": "Production, inventories and demand drive oil."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Silver vs gold",
+              "back": "Follows gold but swings more; industrial demand matters."
+            },
+            {
+              "front": "Gold/silver ratio",
+              "back": "Gold price ÷ silver price."
+            },
+            {
+              "front": "Oil drivers",
+              "back": "OPEC, inventories, wars, economic demand."
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "Compared with gold, silver usually moves…",
+              "options": [
+                "About the same",
+                "More wildly",
+                "Much less",
+                "The opposite way"
+              ],
+              "answer": 1,
+              "why": "Silver is a smaller market and is also used in industry, so it swings harder."
+            },
+            {
+              "type": "concept",
+              "emoji": "🥈",
+              "text": "Silver often follows gold but swings harder. It's also used in industry (electronics, solar panels), so how the economy is doing matters more for it."
+            },
+            {
+              "type": "concept",
+              "emoji": "➗",
+              "text": "The gold/silver ratio is the gold price ÷ the silver price: how many ounces of silver one ounce of gold buys. Traders watch it for extremes."
+            },
+            {
+              "type": "calc",
+              "q": "Gold is $2,400 and silver is $30. What is the gold/silver ratio?",
+              "answer": 80,
+              "tol": 0.01,
+              "why": "2,400 ÷ 30 = 80: one ounce of gold buys 80 ounces of silver.",
+              "hint": "Divide the gold price by the silver price."
+            },
+            {
+              "type": "concept",
+              "emoji": "🛢️",
+              "text": "Oil (WTI and Brent) moves on supply and demand: OPEC+ output decisions, weekly stock reports, wars and how strong the economy is. It can jump on a single headline."
+            },
+            {
+              "type": "choice",
+              "q": "Oil prices are moved mostly by…",
+              "options": [
+                "Supply and demand news, like OPEC+ decisions",
+                "Bitcoin",
+                "Stock splits",
+                "Pip values"
+              ],
+              "answer": 0,
+              "why": "Production, stockpiles and demand drive oil.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "predict",
+              "sym": "SI=F",
+              "tf": "1h",
+              "q": "Real silver on 1-hour candles. Where does it go over the next 20 candles?"
+            },
+            {
+              "type": "chart",
+              "kind": "support",
+              "sym": "SI=F"
+            },
+            {
+              "type": "concept",
+              "emoji": "🧺",
+              "text": "Commodities add variety next to stocks and currencies, but each has its own drivers. Learn what moves one before you trade it."
+            },
+            {
+              "type": "choice",
+              "q": "Gold rises 1% today while silver rises 3%. That is…",
+              "options": [
+                "Normal: silver swings harder",
+                "Impossible",
+                "A sign gold is broken",
+                "Only possible on weekends"
+              ],
+              "answer": 0,
+              "why": "Bigger moves in the same direction are typical for silver.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Silver vs gold",
+                  "Follows gold but swings more; industrial demand matters."
+                ],
+                [
+                  "Gold/silver ratio",
+                  "Gold price ÷ silver price."
+                ],
+                [
+                  "Oil drivers",
+                  "OPEC, inventories, wars, economic demand."
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

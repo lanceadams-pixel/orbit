@@ -1,0 +1,2060 @@
+{
+  "id": "science",
+  "title": "Science",
+  "icon": "🔬",
+  "blurb": "Physics, chemistry and biology you can play with.",
+  "units": [
+    {
+      "id": "phys",
+      "title": "Physics",
+      "icon": "🚀",
+      "blurb": "Motion, gravity, energy.",
+      "lessons": [
+        {
+          "id": "sc-p1",
+          "title": "Speed, velocity and acceleration",
+          "minutes": 6,
+          "explain": [
+            "Speed is distance ÷ time. Drive 120 km in 2 hours and your average speed is 60 km/h.",
+            "Velocity is speed with a direction (60 km/h north). Acceleration is how fast velocity changes: (final speed − start speed) ÷ time.",
+            "A car going from 0 to 27 m/s (about 100 km/h) in 9 seconds accelerates at 27 ÷ 9 = 3 m/s²: it gains 3 m/s every second."
+          ],
+          "video": "speed velocity acceleration explained physics",
+          "read": "https://en.wikipedia.org/wiki/Acceleration",
+          "practice": [
+            {
+              "q": "A runner covers 400 m in 50 s. Average speed in m/s?",
+              "answer": 8,
+              "tol": 0.01,
+              "unit": "m/s",
+              "why": "400 ÷ 50 = 8 m/s."
+            },
+            {
+              "q": "A bike goes from 2 m/s to 10 m/s in 4 s. Acceleration?",
+              "answer": 2,
+              "tol": 0.01,
+              "unit": "m/s²",
+              "why": "(10 − 2) ÷ 4 = 2 m/s²."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does velocity have that speed doesn't?",
+              "options": [
+                "A direction",
+                "A time",
+                "A mass",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Velocity is speed in a given direction."
+            },
+            {
+              "q": "Acceleration is measured in…",
+              "options": [
+                "m/s",
+                "m/s²",
+                "km",
+                "N"
+              ],
+              "answer": 1,
+              "why": "Metres per second, per second."
+            },
+            {
+              "q": "Braking (slowing down) is…",
+              "options": [
+                "no acceleration",
+                "negative acceleration",
+                "constant speed",
+                "zero velocity"
+              ],
+              "answer": 1,
+              "why": "Slowing down is acceleration in the opposite direction."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Speed",
+              "back": "Distance ÷ time"
+            },
+            {
+              "front": "Acceleration",
+              "back": "Change in velocity ÷ time"
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "Two cars both go 60 km/h, one north and one south. Do they have the same velocity?",
+              "options": [
+                "No: velocity includes direction",
+                "Yes",
+                "Only if they are the same car",
+                "Velocity is just another word for speed"
+              ],
+              "answer": 0,
+              "why": "Same speed, different direction → different velocity."
+            },
+            {
+              "type": "concept",
+              "emoji": "🏃",
+              "text": "Speed = distance ÷ time.",
+              "example": "120 km in 2 hours → 60 km/h."
+            },
+            {
+              "type": "calc",
+              "q": "A runner covers 400 m in 50 s. Average speed in m/s?",
+              "answer": 8,
+              "tol": 0.01,
+              "unit": "m/s",
+              "why": "400 ÷ 50 = 8 m/s.",
+              "hint": "Distance ÷ time.",
+              "rec": [
+                "exercise",
+                0
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🧭",
+              "text": "Velocity is speed with a direction (60 km/h north)."
+            },
+            {
+              "type": "choice",
+              "q": "What does velocity have that speed doesn't?",
+              "options": [
+                "A direction",
+                "A time",
+                "A mass",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Velocity is speed in a given direction.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🚀",
+              "text": "Acceleration is how fast velocity changes: (final speed − start speed) ÷ time, in m/s².",
+              "example": "0 → 27 m/s in 9 s → 3 m/s²."
+            },
+            {
+              "type": "choice",
+              "q": "Acceleration is measured in…",
+              "options": [
+                "m/s",
+                "m/s²",
+                "km",
+                "N"
+              ],
+              "answer": 1,
+              "why": "Metres per second, per second.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "calc",
+              "q": "A bike goes from 2 m/s to 10 m/s in 4 s. Acceleration?",
+              "answer": 2,
+              "tol": 0.01,
+              "unit": "m/s²",
+              "why": "(10 − 2) ÷ 4 = 2 m/s².",
+              "hint": "(Final − start) ÷ time.",
+              "rec": [
+                "exercise",
+                1
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "Braking (slowing down) is…",
+              "options": [
+                "no acceleration",
+                "negative acceleration",
+                "constant speed",
+                "zero velocity"
+              ],
+              "answer": 1,
+              "why": "Slowing down is acceleration in the opposite direction.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "calc",
+              "q": "A train slows from 30 m/s to 10 m/s in 5 s. What is its acceleration? (Use a minus sign for slowing.)",
+              "answer": -4,
+              "unit": "m/s²",
+              "why": "(10 − 30) ÷ 5 = −4 m/s².",
+              "hint": "(Final − start) ÷ time; the answer is negative."
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Speed",
+                  "Distance ÷ time"
+                ],
+                [
+                  "Acceleration",
+                  "Change in velocity ÷ time"
+                ],
+                [
+                  "Velocity",
+                  "Speed with a direction"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sc-p2",
+          "title": "Projectiles: why 45° goes furthest",
+          "minutes": 8,
+          "explain": [
+            "Anything thrown or launched (a ball, water from a hose) follows a curve called a parabola. It moves sideways at a steady speed while gravity pulls it down at 9.8 m/s².",
+            "Launch angle matters. Too low and it hits the ground quickly; too high and it goes up but not far. Without air, 45° gives the longest range.",
+            "Range on flat ground = speed² × sin(2 × angle) ÷ 9.8. At 20 m/s and 45°: 400 × 1 ÷ 9.8 ≈ 41 m. Notice 30° and 60° land in the same place!"
+          ],
+          "video": "projectile motion explained range angle",
+          "read": "https://en.wikipedia.org/wiki/Projectile_motion",
+          "sim": {
+            "kind": "projectile",
+            "task": "Land the ball on the target 30 m away (within 0.5 m).",
+            "target": 30,
+            "tol": 0.5,
+            "inputs": [
+              {
+                "id": "v",
+                "label": "Launch speed",
+                "unit": "m/s",
+                "min": 5,
+                "max": 30,
+                "step": 0.5,
+                "value": 15
+              },
+              {
+                "id": "a",
+                "label": "Angle",
+                "unit": "°",
+                "min": 5,
+                "max": 85,
+                "step": 1,
+                "value": 30
+              }
+            ],
+            "out": {
+              "label": "Range",
+              "unit": "m",
+              "digits": 1
+            }
+          },
+          "quiz": [
+            {
+              "q": "Without air resistance, which angle throws furthest?",
+              "options": [
+                "15°",
+                "30°",
+                "45°",
+                "75°"
+              ],
+              "answer": 2,
+              "why": "45° balances height and sideways speed."
+            },
+            {
+              "q": "Which two angles give the same range?",
+              "options": [
+                "20° and 40°",
+                "30° and 60°",
+                "10° and 45°",
+                "45° and 90°"
+              ],
+              "answer": 1,
+              "why": "Angles that add up to 90° land in the same spot."
+            },
+            {
+              "q": "While flying, the ball's sideways speed…",
+              "options": [
+                "stays the same (no air)",
+                "keeps increasing",
+                "drops to zero at the top",
+                "doubles"
+              ],
+              "answer": 0,
+              "why": "Gravity only acts downward."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Projectile path shape",
+              "back": "Parabola"
+            },
+            {
+              "front": "Best angle (no air)",
+              "back": "45°"
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "To throw a ball as far as possible (ignoring air), what angle should you aim?",
+              "options": [
+                "45°",
+                "10°",
+                "80°",
+                "90° straight up"
+              ],
+              "answer": 0,
+              "why": "45° balances going up and going forward."
+            },
+            {
+              "type": "concept",
+              "emoji": "🏀",
+              "text": "Anything thrown follows a curve called a parabola: it moves sideways at a steady speed while gravity pulls it down at 9.8 m/s²."
+            },
+            {
+              "type": "choice",
+              "q": "While flying, the ball's sideways speed…",
+              "options": [
+                "stays the same (no air)",
+                "keeps increasing",
+                "drops to zero at the top",
+                "doubles"
+              ],
+              "answer": 0,
+              "why": "Gravity only acts downward.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "📐",
+              "text": "Too low and it lands quickly; too high and it goes up but not far. Without air, 45° goes furthest."
+            },
+            {
+              "type": "choice",
+              "q": "Without air resistance, which angle throws furthest?",
+              "options": [
+                "15°",
+                "30°",
+                "45°",
+                "75°"
+              ],
+              "answer": 2,
+              "why": "45° balances height and sideways speed.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "sim",
+              "sim": {
+                "kind": "projectile",
+                "task": "Land the ball on the target 30 m away (within 0.5 m).",
+                "target": 30,
+                "tol": 0.5,
+                "inputs": [
+                  {
+                    "id": "v",
+                    "label": "Launch speed",
+                    "unit": "m/s",
+                    "min": 5,
+                    "max": 30,
+                    "step": 0.5,
+                    "value": 15
+                  },
+                  {
+                    "id": "a",
+                    "label": "Angle",
+                    "unit": "°",
+                    "min": 5,
+                    "max": 85,
+                    "step": 1,
+                    "value": 30
+                  }
+                ],
+                "out": {
+                  "label": "Range",
+                  "unit": "m",
+                  "digits": 1
+                }
+              }
+            },
+            {
+              "type": "concept",
+              "emoji": "🧮",
+              "text": "Range on flat ground = speed² × sin(2 × angle) ÷ 9.8.",
+              "example": "20 m/s at 45°: 400 × 1 ÷ 9.8 ≈ 41 m."
+            },
+            {
+              "type": "calc",
+              "q": "A ball is launched at 14 m/s at 45°. About how far does it go? (sin 90° = 1, g = 9.8)",
+              "answer": 20,
+              "unit": "m",
+              "why": "14² = 196. 196 × 1 ÷ 9.8 = 20 m.",
+              "hint": "Speed squared ÷ 9.8 at 45°.",
+              "tol": 0.3
+            },
+            {
+              "type": "concept",
+              "emoji": "🪞",
+              "text": "Angles that add up to 90° land in the same place: 30° and 60°, or 20° and 70°."
+            },
+            {
+              "type": "choice",
+              "q": "Which two angles give the same range?",
+              "options": [
+                "20° and 40°",
+                "30° and 60°",
+                "10° and 45°",
+                "45° and 90°"
+              ],
+              "answer": 1,
+              "why": "Angles that add up to 90° land in the same spot.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Projectile path shape",
+                  "Parabola"
+                ],
+                [
+                  "Best angle (no air)",
+                  "45°"
+                ],
+                [
+                  "30° and 60°",
+                  "Land in the same place"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sc-p3",
+          "title": "Mass, weight and gravity",
+          "minutes": 6,
+          "explain": [
+            "Mass is how much stuff something is made of (kg). It's the same everywhere. Weight is the force of gravity on that mass, in newtons: weight = mass × g.",
+            "On Earth g ≈ 9.8 N/kg, so a 70 kg person weighs about 686 N. On the Moon g is 1.6, so the same person weighs only 112 N, though their mass is still 70 kg.",
+            "Bathroom scales really measure force and then divide by Earth's g to show kilograms. On Mars they'd say you lost almost two-thirds of your 'weight'."
+          ],
+          "video": "mass vs weight gravity on different planets",
+          "read": "https://en.wikipedia.org/wiki/Mass_versus_weight",
+          "sim": {
+            "kind": "gravity",
+            "task": "Find the planet where an 80 kg astronaut weighs about 296 N.",
+            "target": 296,
+            "tol": 5,
+            "inputs": [
+              {
+                "id": "m",
+                "label": "Mass",
+                "unit": "kg",
+                "min": 10,
+                "max": 150,
+                "step": 1,
+                "value": 80
+              },
+              {
+                "id": "p",
+                "label": "Planet",
+                "choices": [
+                  [
+                    "Earth",
+                    9.8
+                  ],
+                  [
+                    "Moon",
+                    1.62
+                  ],
+                  [
+                    "Mars",
+                    3.71
+                  ],
+                  [
+                    "Jupiter",
+                    24.79
+                  ],
+                  [
+                    "Venus",
+                    8.87
+                  ]
+                ],
+                "value": 0
+              }
+            ],
+            "out": {
+              "label": "Weight",
+              "unit": "N",
+              "digits": 0
+            }
+          },
+          "practice": [
+            {
+              "q": "A 50 kg rover weighs how many newtons on Mars (g = 3.7)?",
+              "answer": 185,
+              "tol": 0.5,
+              "unit": "N",
+              "why": "50 × 3.7 = 185 N."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "On the Moon your mass…",
+              "options": [
+                "is smaller",
+                "is the same",
+                "is bigger",
+                "is zero"
+              ],
+              "answer": 1,
+              "why": "Mass doesn't change; weight does."
+            },
+            {
+              "q": "Weight is measured in…",
+              "options": [
+                "kilograms",
+                "newtons",
+                "metres",
+                "joules"
+              ],
+              "answer": 1,
+              "why": "Weight is a force."
+            },
+            {
+              "q": "Where would you weigh the most?",
+              "options": [
+                "Moon",
+                "Mars",
+                "Earth",
+                "Jupiter"
+              ],
+              "answer": 3,
+              "why": "Jupiter's gravity is about 2.5× Earth's."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Weight",
+              "back": "Mass × g (newtons)"
+            },
+            {
+              "front": "g on Earth",
+              "back": "≈ 9.8 N/kg"
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "An astronaut flies to the Moon. What changes?",
+              "options": [
+                "Their weight",
+                "Their mass",
+                "Both",
+                "Neither"
+              ],
+              "answer": 0,
+              "why": "Mass (how much stuff) stays the same; the pull of gravity is weaker."
+            },
+            {
+              "type": "concept",
+              "emoji": "🪨",
+              "text": "Mass is how much stuff something is made of (kg), the same everywhere. Weight is the force of gravity on it, in newtons: weight = mass × g."
+            },
+            {
+              "type": "choice",
+              "q": "On the Moon your mass…",
+              "options": [
+                "is smaller",
+                "is the same",
+                "is bigger",
+                "is zero"
+              ],
+              "answer": 1,
+              "why": "Mass doesn't change; weight does.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "Weight is measured in…",
+              "options": [
+                "kilograms",
+                "newtons",
+                "metres",
+                "joules"
+              ],
+              "answer": 1,
+              "why": "Weight is a force.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🌍",
+              "text": "On Earth g ≈ 9.8 N/kg, on the Moon 1.6.",
+              "example": "70 kg person: 686 N on Earth, 112 N on the Moon. Still 70 kg."
+            },
+            {
+              "type": "calc",
+              "q": "What does a 60 kg person weigh on Earth (g = 9.8)?",
+              "answer": 588,
+              "unit": "N",
+              "why": "60 × 9.8 = 588 N.",
+              "hint": "Weight = mass × g."
+            },
+            {
+              "type": "calc",
+              "q": "A 50 kg rover weighs how many newtons on Mars (g = 3.7)?",
+              "answer": 185,
+              "tol": 0.5,
+              "unit": "N",
+              "why": "50 × 3.7 = 185 N.",
+              "hint": "Weight = mass × g for Mars.",
+              "rec": [
+                "exercise",
+                0
+              ]
+            },
+            {
+              "type": "sim",
+              "sim": {
+                "kind": "gravity",
+                "task": "Find the planet where an 80 kg astronaut weighs about 296 N.",
+                "target": 296,
+                "tol": 5,
+                "inputs": [
+                  {
+                    "id": "m",
+                    "label": "Mass",
+                    "unit": "kg",
+                    "min": 10,
+                    "max": 150,
+                    "step": 1,
+                    "value": 80
+                  },
+                  {
+                    "id": "p",
+                    "label": "Planet",
+                    "choices": [
+                      [
+                        "Earth",
+                        9.8
+                      ],
+                      [
+                        "Moon",
+                        1.62
+                      ],
+                      [
+                        "Mars",
+                        3.71
+                      ],
+                      [
+                        "Jupiter",
+                        24.79
+                      ],
+                      [
+                        "Venus",
+                        8.87
+                      ]
+                    ],
+                    "value": 0
+                  }
+                ],
+                "out": {
+                  "label": "Weight",
+                  "unit": "N",
+                  "digits": 0
+                }
+              }
+            },
+            {
+              "type": "concept",
+              "emoji": "⚖️",
+              "text": "Bathroom scales really measure force, then divide by Earth's g to show kilograms. On Mars they would show you lighter, though your mass hasn't changed."
+            },
+            {
+              "type": "choice",
+              "q": "Where would you weigh the most?",
+              "options": [
+                "Moon",
+                "Mars",
+                "Earth",
+                "Jupiter"
+              ],
+              "answer": 3,
+              "why": "Jupiter's gravity is about 2.5× Earth's.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Weight",
+                  "Mass × g (newtons)"
+                ],
+                [
+                  "g on Earth",
+                  "≈ 9.8 N/kg"
+                ],
+                [
+                  "Mass",
+                  "How much stuff, the same everywhere"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sc-p4",
+          "title": "Energy: stored and moving",
+          "minutes": 7,
+          "explain": [
+            "Energy is never made or destroyed, only changed from one kind to another. Lift a ball and it gains stored (potential) energy: mass × g × height.",
+            "Drop it and that turns into movement (kinetic) energy: ½ × mass × speed². Ignoring air, the speed at the bottom is √(2 × g × height), whatever the mass.",
+            "That's why a feather and a hammer fall together on the Moon (no air), and why roller coasters can't climb higher than where they started."
+          ],
+          "video": "potential and kinetic energy explained",
+          "read": "https://en.wikipedia.org/wiki/Conservation_of_energy",
+          "sim": {
+            "kind": "freefall",
+            "task": "From what height must a ball fall to hit the ground at 14 m/s (within 0.1 m/s)?",
+            "target": 14,
+            "tol": 0.1,
+            "inputs": [
+              {
+                "id": "h",
+                "label": "Drop height",
+                "unit": "m",
+                "min": 0.5,
+                "max": 30,
+                "step": 0.5,
+                "value": 5
+              }
+            ],
+            "out": {
+              "label": "Speed at the bottom",
+              "unit": "m/s",
+              "digits": 2
+            }
+          },
+          "practice": [
+            {
+              "q": "How much potential energy does a 2 kg book gain when lifted 1.5 m (g = 9.8)?",
+              "answer": 29.4,
+              "tol": 0.05,
+              "unit": "J",
+              "why": "2 × 9.8 × 1.5 = 29.4 J."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Energy can be…",
+              "options": [
+                "created",
+                "destroyed",
+                "changed from one form to another",
+                "lost forever"
+              ],
+              "answer": 2,
+              "why": "Conservation of energy."
+            },
+            {
+              "q": "Kinetic energy depends on…",
+              "options": [
+                "height only",
+                "mass and speed",
+                "colour",
+                "temperature only"
+              ],
+              "answer": 1,
+              "why": "½ m v²."
+            },
+            {
+              "q": "With no air, a heavy and a light ball dropped together…",
+              "options": [
+                "heavy lands first",
+                "light lands first",
+                "land together",
+                "never land"
+              ],
+              "answer": 2,
+              "why": "Falling speed doesn't depend on mass."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Potential energy",
+              "back": "m × g × h"
+            },
+            {
+              "front": "Kinetic energy",
+              "back": "½ × m × v²"
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "A heavy ball and a light ball are dropped together, with no air. Which lands first?",
+              "options": [
+                "They land together",
+                "The heavy one",
+                "The light one",
+                "Neither falls"
+              ],
+              "answer": 0,
+              "why": "Without air every object falls at the same rate."
+            },
+            {
+              "type": "concept",
+              "emoji": "♻️",
+              "text": "Energy is never made or destroyed, only changed from one kind to another."
+            },
+            {
+              "type": "choice",
+              "q": "Energy can be…",
+              "options": [
+                "created",
+                "destroyed",
+                "changed from one form to another",
+                "lost forever"
+              ],
+              "answer": 2,
+              "why": "Conservation of energy.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "⛰️",
+              "text": "Lift something and it gains stored (potential) energy: mass × g × height."
+            },
+            {
+              "type": "calc",
+              "q": "How much potential energy does a 2 kg book gain when lifted 1.5 m (g = 9.8)?",
+              "answer": 29.4,
+              "tol": 0.05,
+              "unit": "J",
+              "why": "2 × 9.8 × 1.5 = 29.4 J.",
+              "hint": "m × g × h.",
+              "rec": [
+                "exercise",
+                0
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🎢",
+              "text": "Drop it and that becomes movement (kinetic) energy: ½ × mass × speed². Without air, the speed at the bottom is √(2 × g × height), whatever the mass."
+            },
+            {
+              "type": "choice",
+              "q": "Kinetic energy depends on…",
+              "options": [
+                "height only",
+                "mass and speed",
+                "colour",
+                "temperature only"
+              ],
+              "answer": 1,
+              "why": "½ m v².",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "calc",
+              "q": "A 2 kg ball moves at 3 m/s. What is its kinetic energy?",
+              "answer": 9,
+              "unit": "J",
+              "why": "½ × 2 × 3² = 9 J.",
+              "hint": "½ × mass × speed squared."
+            },
+            {
+              "type": "sim",
+              "sim": {
+                "kind": "freefall",
+                "task": "From what height must a ball fall to hit the ground at 14 m/s (within 0.1 m/s)?",
+                "target": 14,
+                "tol": 0.1,
+                "inputs": [
+                  {
+                    "id": "h",
+                    "label": "Drop height",
+                    "unit": "m",
+                    "min": 0.5,
+                    "max": 30,
+                    "step": 0.5,
+                    "value": 5
+                  }
+                ],
+                "out": {
+                  "label": "Speed at the bottom",
+                  "unit": "m/s",
+                  "digits": 2
+                }
+              }
+            },
+            {
+              "type": "choice",
+              "q": "With no air, a heavy and a light ball dropped together…",
+              "options": [
+                "heavy lands first",
+                "light lands first",
+                "land together",
+                "never land"
+              ],
+              "answer": 2,
+              "why": "Falling speed doesn't depend on mass.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Potential energy",
+                  "m × g × h"
+                ],
+                [
+                  "Kinetic energy",
+                  "½ × m × v²"
+                ],
+                [
+                  "Energy",
+                  "Never made or destroyed, only changed"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem",
+      "title": "Chemistry",
+      "icon": "🧪",
+      "blurb": "Atoms, acids, density.",
+      "lessons": [
+        {
+          "id": "sc-c1",
+          "title": "Atoms and the periodic table",
+          "minutes": 7,
+          "explain": [
+            "Everything is made of atoms. Each atom has a tiny nucleus of protons (+) and neutrons, with electrons (−) around it.",
+            "The number of protons decides the element: 1 is hydrogen, 6 is carbon, 8 is oxygen, 79 is gold. The periodic table lists the elements in that order.",
+            "Columns (groups) share behaviour: the far-right column (helium, neon) hardly reacts at all, while the far-left (sodium, potassium) reacts wildly with water."
+          ],
+          "video": "atoms and the periodic table explained",
+          "read": "https://en.wikipedia.org/wiki/Periodic_table",
+          "quiz": [
+            {
+              "q": "What decides which element an atom is?",
+              "options": [
+                "Number of neutrons",
+                "Number of protons",
+                "Its size",
+                "Its colour"
+              ],
+              "answer": 1,
+              "why": "The proton count (atomic number) defines the element."
+            },
+            {
+              "q": "Which element has 6 protons?",
+              "options": [
+                "Oxygen",
+                "Carbon",
+                "Gold",
+                "Neon"
+              ],
+              "answer": 1,
+              "why": "Carbon is atomic number 6."
+            },
+            {
+              "q": "Noble gases like neon are…",
+              "options": [
+                "very reactive",
+                "barely reactive",
+                "metals",
+                "liquids"
+              ],
+              "answer": 1,
+              "why": "Their outer electron shells are full."
+            },
+            {
+              "q": "Electrons have which charge?",
+              "options": [
+                "Positive",
+                "Negative",
+                "None",
+                "It changes"
+              ],
+              "answer": 1,
+              "why": "Electrons are negative; protons positive."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Atomic number",
+              "back": "Number of protons"
+            },
+            {
+              "front": "Particles in an atom",
+              "back": "Protons, neutrons, electrons"
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "What makes a gold atom different from a carbon atom?",
+              "options": [
+                "The number of protons",
+                "Its colour",
+                "Its size alone",
+                "How hot it is"
+              ],
+              "answer": 0,
+              "why": "Carbon has 6 protons, gold has 79. The proton count is the element."
+            },
+            {
+              "type": "concept",
+              "emoji": "⚛️",
+              "text": "Everything is made of atoms: a tiny nucleus of protons (+) and neutrons, with electrons (−) around it."
+            },
+            {
+              "type": "match",
+              "prompt": "Match each particle to its charge.",
+              "pairs": [
+                [
+                  "Proton",
+                  "Positive (+)"
+                ],
+                [
+                  "Electron",
+                  "Negative (−)"
+                ],
+                [
+                  "Neutron",
+                  "No charge"
+                ]
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "Electrons have which charge?",
+              "options": [
+                "Positive",
+                "Negative",
+                "None",
+                "It changes"
+              ],
+              "answer": 1,
+              "why": "Electrons are negative; protons positive.",
+              "rec": [
+                "quiz",
+                3
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🔢",
+              "text": "The number of protons decides the element: 1 hydrogen, 6 carbon, 8 oxygen, 79 gold. The periodic table lists them in that order."
+            },
+            {
+              "type": "choice",
+              "q": "What decides which element an atom is?",
+              "options": [
+                "Number of neutrons",
+                "Number of protons",
+                "Its size",
+                "Its colour"
+              ],
+              "answer": 1,
+              "why": "The proton count (atomic number) defines the element.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "Which element has 6 protons?",
+              "options": [
+                "Oxygen",
+                "Carbon",
+                "Gold",
+                "Neon"
+              ],
+              "answer": 1,
+              "why": "Carbon is atomic number 6.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "match",
+              "prompt": "Match the element to its number of protons.",
+              "pairs": [
+                [
+                  "Hydrogen",
+                  "1"
+                ],
+                [
+                  "Carbon",
+                  "6"
+                ],
+                [
+                  "Oxygen",
+                  "8"
+                ],
+                [
+                  "Gold",
+                  "79"
+                ]
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🧪",
+              "text": "Columns (groups) share behaviour: the far right (helium, neon) hardly reacts; the far left (sodium, potassium) reacts wildly with water."
+            },
+            {
+              "type": "choice",
+              "q": "Noble gases like neon are…",
+              "options": [
+                "very reactive",
+                "barely reactive",
+                "metals",
+                "liquids"
+              ],
+              "answer": 1,
+              "why": "Their outer electron shells are full.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Atomic number",
+                  "Number of protons"
+                ],
+                [
+                  "Particles in an atom",
+                  "Protons, neutrons, electrons"
+                ],
+                [
+                  "Noble gases",
+                  "Barely react at all"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sc-c2",
+          "title": "Acids, bases and pH",
+          "minutes": 7,
+          "explain": [
+            "pH measures how acidic or alkaline (basic) something is, from 0 to 14. Below 7 is acid (lemon juice ≈ 2), 7 is neutral (pure water), above 7 is alkaline (soap ≈ 10).",
+            "Each step is ten times stronger: pH 3 is ten times more acidic than pH 4 and a hundred times more than pH 5.",
+            "Mixing an acid and a base neutralises them, making water and a salt. That's how antacid tablets calm an acidic stomach."
+          ],
+          "video": "acids bases and ph scale explained",
+          "read": "https://en.wikipedia.org/wiki/PH",
+          "sim": {
+            "kind": "ph",
+            "task": "Neutralise the acid: get the beaker to pH 7 (within 0.2).",
+            "target": 7,
+            "tol": 0.2,
+            "inputs": [
+              {
+                "id": "acid",
+                "label": "Acid drops",
+                "unit": "",
+                "min": 0,
+                "max": 40,
+                "step": 1,
+                "value": 20
+              },
+              {
+                "id": "base",
+                "label": "Base drops",
+                "unit": "",
+                "min": 0,
+                "max": 40,
+                "step": 1,
+                "value": 5
+              }
+            ],
+            "out": {
+              "label": "pH",
+              "unit": "",
+              "digits": 1
+            }
+          },
+          "quiz": [
+            {
+              "q": "A pH of 2 is…",
+              "options": [
+                "strongly acidic",
+                "neutral",
+                "slightly alkaline",
+                "strongly alkaline"
+              ],
+              "answer": 0,
+              "why": "Low pH = acid."
+            },
+            {
+              "q": "How much more acidic is pH 3 than pH 5?",
+              "options": [
+                "2 times",
+                "10 times",
+                "100 times",
+                "1,000 times"
+              ],
+              "answer": 2,
+              "why": "Each step is ×10, two steps is ×100."
+            },
+            {
+              "q": "Acid + base gives…",
+              "options": [
+                "more acid",
+                "water and a salt",
+                "a gas only",
+                "nothing"
+              ],
+              "answer": 1,
+              "why": "Neutralisation."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Neutral pH",
+              "back": "7"
+            },
+            {
+              "front": "pH scale step",
+              "back": "Each step is ×10"
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "Lemon juice, pure water and soap. Which is the most acidic?",
+              "options": [
+                "Lemon juice",
+                "Pure water",
+                "Soap",
+                "All the same"
+              ],
+              "answer": 0,
+              "why": "Lemon juice is about pH 2; water is 7; soap is about 10."
+            },
+            {
+              "type": "concept",
+              "emoji": "🍋",
+              "text": "pH runs from 0 to 14. Below 7 is acid (lemon ≈ 2), 7 is neutral (pure water), above 7 is alkaline (soap ≈ 10)."
+            },
+            {
+              "type": "choice",
+              "q": "A pH of 2 is…",
+              "options": [
+                "strongly acidic",
+                "neutral",
+                "slightly alkaline",
+                "strongly alkaline"
+              ],
+              "answer": 0,
+              "why": "Low pH = acid.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "order",
+              "prompt": "Put these from most acidic to most alkaline.",
+              "items": [
+                "Lemon juice (pH 2)",
+                "Coffee (pH 5)",
+                "Pure water (pH 7)",
+                "Soap (pH 10)"
+              ],
+              "why": "Lower pH = more acidic."
+            },
+            {
+              "type": "concept",
+              "emoji": "🔟",
+              "text": "Each pH step is ten times stronger: pH 3 is 10× more acidic than pH 4 and 100× more than pH 5."
+            },
+            {
+              "type": "choice",
+              "q": "How much more acidic is pH 3 than pH 5?",
+              "options": [
+                "2 times",
+                "10 times",
+                "100 times",
+                "1,000 times"
+              ],
+              "answer": 2,
+              "why": "Each step is ×10, two steps is ×100.",
+              "rec": [
+                "quiz",
+                1
+              ],
+              "hint": "Two steps: 10 × 10."
+            },
+            {
+              "type": "calc",
+              "q": "How many times more acidic is pH 2 than pH 5?",
+              "answer": 1000,
+              "unit": "×",
+              "why": "Three steps: 10 × 10 × 10 = 1,000.",
+              "hint": "Count the steps, then multiply 10 by itself that many times."
+            },
+            {
+              "type": "concept",
+              "emoji": "🤝",
+              "text": "An acid plus a base neutralise each other, making water and a salt. That is how antacid tablets calm an acidic stomach."
+            },
+            {
+              "type": "choice",
+              "q": "Acid + base gives…",
+              "options": [
+                "more acid",
+                "water and a salt",
+                "a gas only",
+                "nothing"
+              ],
+              "answer": 1,
+              "why": "Neutralisation.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "sim",
+              "sim": {
+                "kind": "ph",
+                "task": "Neutralise the acid: get the beaker to pH 7 (within 0.2).",
+                "target": 7,
+                "tol": 0.2,
+                "inputs": [
+                  {
+                    "id": "acid",
+                    "label": "Acid drops",
+                    "unit": "",
+                    "min": 0,
+                    "max": 40,
+                    "step": 1,
+                    "value": 20
+                  },
+                  {
+                    "id": "base",
+                    "label": "Base drops",
+                    "unit": "",
+                    "min": 0,
+                    "max": 40,
+                    "step": 1,
+                    "value": 5
+                  }
+                ],
+                "out": {
+                  "label": "pH",
+                  "unit": "",
+                  "digits": 1
+                }
+              }
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Neutral pH",
+                  "7"
+                ],
+                [
+                  "pH scale step",
+                  "Each step is ×10"
+                ],
+                [
+                  "Acid + base",
+                  "Water and a salt"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sc-c3",
+          "title": "Density: why things float",
+          "minutes": 6,
+          "explain": [
+            "Density = mass ÷ volume. Water's density is 1 g/cm³ (1,000 kg/m³).",
+            "Anything less dense than water floats; anything denser sinks. Wood (~0.6 g/cm³) floats, steel (~7.8) sinks.",
+            "But a steel ship floats! Its hull is full of air, so the ship's overall density (total mass ÷ total volume) is less than water's."
+          ],
+          "video": "density and why things float explained",
+          "read": "https://en.wikipedia.org/wiki/Density",
+          "sim": {
+            "kind": "density",
+            "task": "Make the 600 g block just float: density between 0.9 and 1.0 g/cm³.",
+            "target": 0.95,
+            "tol": 0.05,
+            "inputs": [
+              {
+                "id": "vol",
+                "label": "Volume",
+                "unit": "cm³",
+                "min": 100,
+                "max": 1500,
+                "step": 10,
+                "value": 300
+              }
+            ],
+            "fixed": {
+              "mass": 600
+            },
+            "out": {
+              "label": "Density",
+              "unit": "g/cm³",
+              "digits": 2
+            }
+          },
+          "practice": [
+            {
+              "q": "A 500 g object has a volume of 250 cm³. Its density in g/cm³?",
+              "answer": 2,
+              "tol": 0.01,
+              "unit": "g/cm³",
+              "why": "500 ÷ 250 = 2 g/cm³: it sinks."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "An object with density 0.7 g/cm³ in water will…",
+              "options": [
+                "sink",
+                "float",
+                "dissolve",
+                "explode"
+              ],
+              "answer": 1,
+              "why": "Less dense than water (1.0)."
+            },
+            {
+              "q": "Density is…",
+              "options": [
+                "mass × volume",
+                "mass ÷ volume",
+                "volume ÷ mass",
+                "weight × g"
+              ],
+              "answer": 1,
+              "why": "ρ = m / V."
+            },
+            {
+              "q": "A steel ship floats because…",
+              "options": [
+                "steel is light",
+                "its overall density is less than water",
+                "water pushes harder at sea",
+                "it's painted"
+              ],
+              "answer": 1,
+              "why": "The air inside lowers its average density."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Density",
+              "back": "Mass ÷ volume"
+            },
+            {
+              "front": "Water's density",
+              "back": "1 g/cm³"
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "A huge steel ship floats, but a small steel nail sinks. Why?",
+              "options": [
+                "The ship is full of air, so overall it is less dense than water",
+                "Ships are made of lighter steel",
+                "Sea water is magic",
+                "Nails are heavier than ships"
+              ],
+              "answer": 0,
+              "why": "It is the ship’s overall density that counts."
+            },
+            {
+              "type": "concept",
+              "emoji": "📦",
+              "text": "Density = mass ÷ volume. Water is 1 g/cm³."
+            },
+            {
+              "type": "choice",
+              "q": "Density is…",
+              "options": [
+                "mass × volume",
+                "mass ÷ volume",
+                "volume ÷ mass",
+                "weight × g"
+              ],
+              "answer": 1,
+              "why": "ρ = m / V.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "calc",
+              "q": "A 500 g object has a volume of 250 cm³. Its density in g/cm³?",
+              "answer": 2,
+              "tol": 0.01,
+              "unit": "g/cm³",
+              "why": "500 ÷ 250 = 2 g/cm³: it sinks.",
+              "hint": "Mass ÷ volume.",
+              "rec": [
+                "exercise",
+                0
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🪵",
+              "text": "Less dense than water floats; denser sinks. Wood (~0.6 g/cm³) floats, steel (~7.8) sinks."
+            },
+            {
+              "type": "choice",
+              "q": "An object with density 0.7 g/cm³ in water will…",
+              "options": [
+                "sink",
+                "float",
+                "dissolve",
+                "explode"
+              ],
+              "answer": 1,
+              "why": "Less dense than water (1.0).",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "calc",
+              "q": "A 300 g block has a volume of 400 cm³. What is its density in g/cm³?",
+              "answer": 0.75,
+              "unit": "g/cm³",
+              "why": "300 ÷ 400 = 0.75 g/cm³, so it floats.",
+              "hint": "Mass ÷ volume.",
+              "tol": 0.01
+            },
+            {
+              "type": "sim",
+              "sim": {
+                "kind": "density",
+                "task": "Make the 600 g block just float: density between 0.9 and 1.0 g/cm³.",
+                "target": 0.95,
+                "tol": 0.05,
+                "inputs": [
+                  {
+                    "id": "vol",
+                    "label": "Volume",
+                    "unit": "cm³",
+                    "min": 100,
+                    "max": 1500,
+                    "step": 10,
+                    "value": 300
+                  }
+                ],
+                "fixed": {
+                  "mass": 600
+                },
+                "out": {
+                  "label": "Density",
+                  "unit": "g/cm³",
+                  "digits": 2
+                }
+              }
+            },
+            {
+              "type": "concept",
+              "emoji": "🚢",
+              "text": "A steel ship floats because its hull is full of air: its total mass ÷ total volume is less than water's."
+            },
+            {
+              "type": "choice",
+              "q": "A steel ship floats because…",
+              "options": [
+                "steel is light",
+                "its overall density is less than water",
+                "water pushes harder at sea",
+                "it's painted"
+              ],
+              "answer": 1,
+              "why": "The air inside lowers its average density.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Density",
+                  "Mass ÷ volume"
+                ],
+                [
+                  "Water's density",
+                  "1 g/cm³"
+                ],
+                [
+                  "Steel ship",
+                  "Floats because its hull is full of air"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio",
+      "title": "Biology",
+      "icon": "🧬",
+      "blurb": "Cells and DNA.",
+      "lessons": [
+        {
+          "id": "sc-b1",
+          "title": "Cells: the building blocks of life",
+          "minutes": 6,
+          "explain": [
+            "Every living thing is made of cells. You have about 37 trillion of them; a bacterium is just one.",
+            "Animal cells have a nucleus (holding DNA, the instructions), mitochondria (turning food into energy) and a membrane around the outside.",
+            "Plant cells also have a stiff cell wall and chloroplasts, which use sunlight to make sugar. That's photosynthesis, and why plants are green."
+          ],
+          "video": "animal and plant cells explained",
+          "read": "https://en.wikipedia.org/wiki/Cell_(biology)",
+          "quiz": [
+            {
+              "q": "Which part makes energy from food?",
+              "options": [
+                "Nucleus",
+                "Mitochondria",
+                "Cell wall",
+                "Chloroplast"
+              ],
+              "answer": 1,
+              "why": "Mitochondria are the cell's power stations."
+            },
+            {
+              "q": "What do plant cells have that animal cells don't?",
+              "options": [
+                "A nucleus",
+                "A membrane",
+                "Chloroplasts and a cell wall",
+                "Mitochondria"
+              ],
+              "answer": 2,
+              "why": "Plants need them for photosynthesis and structure."
+            },
+            {
+              "q": "Where is DNA kept in an animal cell?",
+              "options": [
+                "Nucleus",
+                "Membrane",
+                "Cell wall",
+                "Outside the cell"
+              ],
+              "answer": 0,
+              "why": "In the nucleus."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Mitochondria",
+              "back": "Turn food into energy"
+            },
+            {
+              "front": "Chloroplast",
+              "back": "Photosynthesis (sunlight → sugar)"
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "About how many cells make up your body?",
+              "options": [
+                "About 37 trillion",
+                "About 37 thousand",
+                "About 37 million",
+                "Just one"
+              ],
+              "answer": 0,
+              "why": "Roughly 37 trillion. A bacterium is a single cell."
+            },
+            {
+              "type": "concept",
+              "emoji": "🧫",
+              "text": "Every living thing is made of cells. You have about 37 trillion; a bacterium is just one."
+            },
+            {
+              "type": "concept",
+              "emoji": "🏭",
+              "text": "Animal cells have a nucleus (holding the DNA instructions), mitochondria (turning food into energy) and a membrane around the outside."
+            },
+            {
+              "type": "choice",
+              "q": "Where is DNA kept in an animal cell?",
+              "options": [
+                "Nucleus",
+                "Membrane",
+                "Cell wall",
+                "Outside the cell"
+              ],
+              "answer": 0,
+              "why": "In the nucleus.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "Which part makes energy from food?",
+              "options": [
+                "Nucleus",
+                "Mitochondria",
+                "Cell wall",
+                "Chloroplast"
+              ],
+              "answer": 1,
+              "why": "Mitochondria are the cell's power stations.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "match",
+              "prompt": "Match each part of a cell to its job.",
+              "pairs": [
+                [
+                  "Nucleus",
+                  "Holds the DNA instructions"
+                ],
+                [
+                  "Mitochondria",
+                  "Turn food into energy"
+                ],
+                [
+                  "Membrane",
+                  "Controls what goes in and out"
+                ],
+                [
+                  "Chloroplast",
+                  "Uses sunlight to make sugar"
+                ]
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🌿",
+              "text": "Plant cells also have a stiff cell wall and chloroplasts, which use sunlight to make sugar (photosynthesis). That is why plants are green."
+            },
+            {
+              "type": "choice",
+              "q": "What do plant cells have that animal cells don't?",
+              "options": [
+                "A nucleus",
+                "A membrane",
+                "Chloroplasts and a cell wall",
+                "Mitochondria"
+              ],
+              "answer": 2,
+              "why": "Plants need them for photosynthesis and structure.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "A cell has a cell wall and chloroplasts. It most likely comes from…",
+              "options": [
+                "A leaf",
+                "Your skin",
+                "A bacterium",
+                "A muscle"
+              ],
+              "answer": 0,
+              "why": "Chloroplasts and a cell wall mean a plant cell."
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Mitochondria",
+                  "Turn food into energy"
+                ],
+                [
+                  "Chloroplast",
+                  "Photosynthesis (sunlight → sugar)"
+                ],
+                [
+                  "Cell wall",
+                  "Stiff outer layer of a plant cell"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sc-b2",
+          "title": "DNA and genes",
+          "minutes": 7,
+          "explain": [
+            "DNA is a long twisted ladder (a double helix). Its rungs are pairs of four 'letters': A, T, C and G. A always pairs with T, and C with G.",
+            "A gene is a stretch of DNA with the instructions to build one protein, like the one that makes eye colour or digests milk.",
+            "Because A–T and C–G always pair, one side of the ladder tells you the other. That's how cells copy their DNA before dividing."
+          ],
+          "video": "dna and genes explained simply",
+          "read": "https://en.wikipedia.org/wiki/DNA",
+          "sim": {
+            "kind": "dna",
+            "task": "Build the matching strand for the DNA shown.",
+            "target": 1,
+            "tol": 0
+          },
+          "quiz": [
+            {
+              "q": "A pairs with…",
+              "options": [
+                "C",
+                "G",
+                "T",
+                "A"
+              ],
+              "answer": 2,
+              "why": "A–T and C–G."
+            },
+            {
+              "q": "What is a gene?",
+              "options": [
+                "A whole chromosome",
+                "A section of DNA that codes for a protein",
+                "A type of cell",
+                "A sugar"
+              ],
+              "answer": 1,
+              "why": "Genes are instructions for proteins."
+            },
+            {
+              "q": "DNA's shape is called a…",
+              "options": [
+                "single strand",
+                "double helix",
+                "triangle",
+                "spiral staircase of sugar only"
+              ],
+              "answer": 1,
+              "why": "Two strands twisted together."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Base pairs",
+              "back": "A–T, C–G"
+            },
+            {
+              "front": "Gene",
+              "back": "DNA instructions for one protein"
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "DNA uses four letters: A, T, C and G. One side reads A-C-G. What does the other side read?",
+              "options": [
+                "T-G-C",
+                "A-C-G",
+                "G-C-A",
+                "C-A-T"
+              ],
+              "answer": 0,
+              "why": "A pairs with T, C with G, G with C."
+            },
+            {
+              "type": "concept",
+              "emoji": "🧬",
+              "text": "DNA is a long twisted ladder, a double helix. Its rungs are pairs of four letters: A always pairs with T, and C with G."
+            },
+            {
+              "type": "choice",
+              "q": "A pairs with…",
+              "options": [
+                "C",
+                "G",
+                "T",
+                "A"
+              ],
+              "answer": 2,
+              "why": "A–T and C–G.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "DNA's shape is called a…",
+              "options": [
+                "single strand",
+                "double helix",
+                "triangle",
+                "spiral staircase of sugar only"
+              ],
+              "answer": 1,
+              "why": "Two strands twisted together.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "match",
+              "prompt": "Match each DNA letter to its partner.",
+              "pairs": [
+                [
+                  "A",
+                  "T"
+                ],
+                [
+                  "T",
+                  "A"
+                ],
+                [
+                  "C",
+                  "G"
+                ],
+                [
+                  "G",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "📜",
+              "text": "A gene is a stretch of DNA with the instructions to build one protein, like the one that sets eye colour or digests milk."
+            },
+            {
+              "type": "choice",
+              "q": "What is a gene?",
+              "options": [
+                "A whole chromosome",
+                "A section of DNA that codes for a protein",
+                "A type of cell",
+                "A sugar"
+              ],
+              "answer": 1,
+              "why": "Genes are instructions for proteins.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "📠",
+              "text": "Because A–T and C–G always pair, one side tells you the other. That is how cells copy their DNA before dividing."
+            },
+            {
+              "type": "sim",
+              "sim": {
+                "kind": "dna",
+                "task": "Build the matching strand for the DNA shown.",
+                "target": 1,
+                "tol": 0
+              }
+            },
+            {
+              "type": "choice",
+              "q": "One side of DNA reads T-T-A-G-C. What is the matching side?",
+              "options": [
+                "A-A-T-C-G",
+                "T-T-A-G-C",
+                "G-G-C-T-A",
+                "A-A-T-G-C"
+              ],
+              "answer": 0,
+              "why": "T→A, T→A, A→T, G→C, C→G."
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Base pairs",
+                  "A–T, C–G"
+                ],
+                [
+                  "Gene",
+                  "DNA instructions for one protein"
+                ],
+                [
+                  "Double helix",
+                  "DNA's twisted-ladder shape"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

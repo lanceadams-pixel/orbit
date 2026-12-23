@@ -1,0 +1,2049 @@
+{
+  "id": "engineering",
+  "title": "Engineering",
+  "icon": "⚙️",
+  "blurb": "How electricity and machines really work. Move the sliders and see.",
+  "units": [
+    {
+      "id": "elec",
+      "title": "Electricity",
+      "icon": "⚡",
+      "blurb": "Voltage, current, resistance, power.",
+      "lessons": [
+        {
+          "id": "en-e1",
+          "title": "Voltage, current and resistance",
+          "minutes": 8,
+          "explain": [
+            "Think of a circuit like water in a pipe. Voltage (volts, V) is the push, like water pressure. Current (amps, A) is how much flows each second. Resistance (ohms, Ω) is how narrow the pipe is.",
+            "Ohm's law ties them together: current = voltage ÷ resistance, or I = V / R. Double the push and twice as much current flows. Double the resistance and only half flows.",
+            "Example: a 9 V battery across a 300 Ω resistor gives I = 9 / 300 = 0.03 A (30 milliamps). Swap in a 150 Ω resistor and it's 0.06 A."
+          ],
+          "video": "ohm's law explained simply voltage current resistance",
+          "read": "https://en.wikipedia.org/wiki/Ohm%27s_law",
+          "sim": {
+            "kind": "ohm",
+            "task": "Make exactly 0.5 A flow through the bulb.",
+            "target": 0.5,
+            "tol": 0.01,
+            "inputs": [
+              {
+                "id": "V",
+                "label": "Voltage",
+                "unit": "V",
+                "min": 0,
+                "max": 24,
+                "step": 0.5,
+                "value": 6
+              },
+              {
+                "id": "R",
+                "label": "Resistance",
+                "unit": "Ω",
+                "min": 2,
+                "max": 100,
+                "step": 1,
+                "value": 30
+              }
+            ],
+            "out": {
+              "label": "Current",
+              "unit": "A",
+              "digits": 3
+            }
+          },
+          "practice": [
+            {
+              "q": "A 12 V car battery runs a lamp with 4 Ω resistance. How many amps flow?",
+              "answer": 3,
+              "tol": 0.01,
+              "unit": "A",
+              "why": "I = V / R = 12 / 4 = 3 A."
+            },
+            {
+              "q": "2 A flows through a 6 Ω heater. What voltage is across it?",
+              "answer": 12,
+              "tol": 0.01,
+              "unit": "V",
+              "why": "V = I × R = 2 × 6 = 12 V."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does voltage measure?",
+              "options": [
+                "The push that drives current",
+                "How much charge flows each second",
+                "How hard the wire resists",
+                "The power used"
+              ],
+              "answer": 0,
+              "why": "Voltage is the 'pressure' that pushes charge around a circuit."
+            },
+            {
+              "q": "If resistance doubles and voltage stays the same, the current…",
+              "options": [
+                "doubles",
+                "halves",
+                "stays the same",
+                "drops to zero"
+              ],
+              "answer": 1,
+              "why": "I = V / R: a bigger R means a smaller I."
+            },
+            {
+              "q": "Which unit is resistance measured in?",
+              "options": [
+                "Amps",
+                "Watts",
+                "Ohms",
+                "Volts"
+              ],
+              "answer": 2,
+              "why": "Resistance is in ohms (Ω)."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Ohm's law",
+              "back": "I = V / R (current = voltage ÷ resistance)"
+            },
+            {
+              "front": "Unit of current",
+              "back": "Ampere (A)"
+            },
+            {
+              "front": "Voltage is like…",
+              "back": "Water pressure pushing through a pipe"
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "What does voltage measure?",
+              "options": [
+                "The push that drives current",
+                "How much charge flows each second",
+                "How hard the wire resists",
+                "The power used"
+              ],
+              "answer": 0,
+              "why": "Voltage is the push, like water pressure in a pipe."
+            },
+            {
+              "type": "concept",
+              "emoji": "💧",
+              "text": "Think of a circuit as water in a pipe. Voltage (V) is the push, like pressure. Current (A) is how much flows each second. Resistance (Ω) is how narrow the pipe is."
+            },
+            {
+              "type": "match",
+              "prompt": "Match each electrical idea to its water-pipe version.",
+              "pairs": [
+                [
+                  "Voltage",
+                  "Water pressure (the push)"
+                ],
+                [
+                  "Current",
+                  "How much water flows each second"
+                ],
+                [
+                  "Resistance",
+                  "How narrow the pipe is"
+                ]
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "➗",
+              "text": "Ohm's law ties them together: current = voltage ÷ resistance, I = V / R.",
+              "example": "9 V across 300 Ω → 9 ÷ 300 = 0.03 A (30 mA)."
+            },
+            {
+              "type": "calc",
+              "q": "A 12 V car battery runs a lamp with 4 Ω resistance. How many amps flow?",
+              "answer": 3,
+              "tol": 0.01,
+              "unit": "A",
+              "why": "I = V / R = 12 / 4 = 3 A.",
+              "hint": "Current = voltage ÷ resistance.",
+              "rec": [
+                "exercise",
+                0
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "If resistance doubles and voltage stays the same, the current…",
+              "options": [
+                "doubles",
+                "halves",
+                "stays the same",
+                "drops to zero"
+              ],
+              "answer": 1,
+              "why": "I = V / R: a bigger R means a smaller I.",
+              "rec": [
+                "quiz",
+                1
+              ],
+              "hint": "Resistance is on the bottom of I = V / R."
+            },
+            {
+              "type": "sim",
+              "sim": {
+                "kind": "ohm",
+                "task": "Make exactly 0.5 A flow through the bulb.",
+                "target": 0.5,
+                "tol": 0.01,
+                "inputs": [
+                  {
+                    "id": "V",
+                    "label": "Voltage",
+                    "unit": "V",
+                    "min": 0,
+                    "max": 24,
+                    "step": 0.5,
+                    "value": 6
+                  },
+                  {
+                    "id": "R",
+                    "label": "Resistance",
+                    "unit": "Ω",
+                    "min": 2,
+                    "max": 100,
+                    "step": 1,
+                    "value": 30
+                  }
+                ],
+                "out": {
+                  "label": "Current",
+                  "unit": "A",
+                  "digits": 3
+                }
+              }
+            },
+            {
+              "type": "concept",
+              "emoji": "🔄",
+              "text": "Flip Ohm's law to find the voltage: V = I × R.",
+              "example": "0.5 A through 20 Ω → 0.5 × 20 = 10 V."
+            },
+            {
+              "type": "calc",
+              "q": "2 A flows through a 6 Ω heater. What voltage is across it?",
+              "answer": 12,
+              "tol": 0.01,
+              "unit": "V",
+              "why": "V = I × R = 2 × 6 = 12 V.",
+              "hint": "Voltage = current × resistance.",
+              "rec": [
+                "exercise",
+                1
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "Which unit is resistance measured in?",
+              "options": [
+                "Amps",
+                "Watts",
+                "Ohms",
+                "Volts"
+              ],
+              "answer": 2,
+              "why": "Resistance is in ohms (Ω).",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Ohm's law",
+                  "I = V / R (current = voltage ÷ resistance)"
+                ],
+                [
+                  "Unit of current",
+                  "Ampere (A)"
+                ],
+                [
+                  "Voltage is like…",
+                  "Water pressure pushing through a pipe"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en-e2",
+          "title": "Series and parallel circuits",
+          "minutes": 8,
+          "explain": [
+            "In series, parts are in one line, so the same current goes through each. Their resistances add: 10 Ω + 20 Ω = 30 Ω. Old fairy lights were wired like this: one bulb blows and they all go out.",
+            "In parallel, each part has its own path. The total resistance is smaller than the smallest one: 1/Rt = 1/R1 + 1/R2. Two 20 Ω resistors in parallel make 10 Ω. Your house sockets are in parallel, so each device gets the full voltage.",
+            "Rule of thumb: adding things in series makes the total bigger; adding them in parallel makes it smaller."
+          ],
+          "video": "series vs parallel circuits explained",
+          "read": "https://en.wikipedia.org/wiki/Series_and_parallel_circuits",
+          "sim": {
+            "kind": "series",
+            "task": "Get a total resistance of exactly 12 Ω.",
+            "target": 12,
+            "tol": 0.1,
+            "inputs": [
+              {
+                "id": "R1",
+                "label": "Resistor 1",
+                "unit": "Ω",
+                "min": 1,
+                "max": 60,
+                "step": 1,
+                "value": 10
+              },
+              {
+                "id": "R2",
+                "label": "Resistor 2",
+                "unit": "Ω",
+                "min": 1,
+                "max": 60,
+                "step": 1,
+                "value": 10
+              },
+              {
+                "id": "par",
+                "label": "Wiring",
+                "toggle": [
+                  "Series",
+                  "Parallel"
+                ],
+                "value": 0
+              }
+            ],
+            "out": {
+              "label": "Total resistance",
+              "unit": "Ω",
+              "digits": 2
+            }
+          },
+          "practice": [
+            {
+              "q": "A 30 Ω and a 60 Ω resistor are in parallel. What's the total?",
+              "answer": 20,
+              "tol": 0.05,
+              "unit": "Ω",
+              "why": "1/Rt = 1/30 + 1/60 = 3/60, so Rt = 20 Ω."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Two 10 Ω resistors in series make…",
+              "options": [
+                "5 Ω",
+                "10 Ω",
+                "20 Ω",
+                "100 Ω"
+              ],
+              "answer": 2,
+              "why": "In series they add: 10 + 10 = 20 Ω."
+            },
+            {
+              "q": "Why are house sockets wired in parallel?",
+              "options": [
+                "It's cheaper",
+                "Each device gets the full voltage and works on its own",
+                "It uses less power",
+                "So they all switch off together"
+              ],
+              "answer": 1,
+              "why": "Parallel branches each get the supply voltage and don't depend on each other."
+            },
+            {
+              "q": "Adding another resistor in parallel makes the total resistance…",
+              "options": [
+                "bigger",
+                "smaller",
+                "the same",
+                "zero"
+              ],
+              "answer": 1,
+              "why": "Another path for current always lowers the total."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Series total resistance",
+              "back": "R1 + R2 + …"
+            },
+            {
+              "front": "Parallel total resistance",
+              "back": "1/Rt = 1/R1 + 1/R2 + …"
+            },
+            {
+              "front": "Same current through each part",
+              "back": "Series"
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "Old fairy lights: one bulb blows and they ALL go out. Why?",
+              "options": [
+                "They are wired in one line (series)",
+                "The plug is faulty",
+                "They share one fuse",
+                "Bulbs talk to each other"
+              ],
+              "answer": 0,
+              "why": "In series there is only one path, so one break stops everything."
+            },
+            {
+              "type": "concept",
+              "emoji": "🔗",
+              "text": "In series, parts sit in one line, so the same current goes through each and the resistances add.",
+              "example": "10 Ω + 20 Ω in series = 30 Ω."
+            },
+            {
+              "type": "choice",
+              "q": "Two 10 Ω resistors in series make…",
+              "options": [
+                "5 Ω",
+                "10 Ω",
+                "20 Ω",
+                "100 Ω"
+              ],
+              "answer": 2,
+              "why": "In series they add: 10 + 10 = 20 Ω.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "calc",
+              "q": "A 15 Ω, a 25 Ω and a 10 Ω resistor are in series. What is the total?",
+              "answer": 50,
+              "unit": "Ω",
+              "why": "15 + 25 + 10 = 50 Ω.",
+              "hint": "In series, just add them."
+            },
+            {
+              "type": "concept",
+              "emoji": "🛤️",
+              "text": "In parallel, each part has its own path. The total is smaller than the smallest one: 1/Rt = 1/R1 + 1/R2.",
+              "example": "Two 20 Ω in parallel → 10 Ω."
+            },
+            {
+              "type": "calc",
+              "q": "A 30 Ω and a 60 Ω resistor are in parallel. What's the total?",
+              "answer": 20,
+              "tol": 0.05,
+              "unit": "Ω",
+              "why": "1/Rt = 1/30 + 1/60 = 3/60, so Rt = 20 Ω.",
+              "hint": "1/Rt = 1/30 + 1/60. Or use (R1 × R2) ÷ (R1 + R2).",
+              "rec": [
+                "exercise",
+                0
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "Adding another resistor in parallel makes the total resistance…",
+              "options": [
+                "bigger",
+                "smaller",
+                "the same",
+                "zero"
+              ],
+              "answer": 1,
+              "why": "Another path for current always lowers the total.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🏠",
+              "text": "House sockets are wired in parallel, so every device gets the full voltage and works on its own."
+            },
+            {
+              "type": "choice",
+              "q": "Why are house sockets wired in parallel?",
+              "options": [
+                "It's cheaper",
+                "Each device gets the full voltage and works on its own",
+                "It uses less power",
+                "So they all switch off together"
+              ],
+              "answer": 1,
+              "why": "Parallel branches each get the supply voltage and don't depend on each other.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "sim",
+              "sim": {
+                "kind": "series",
+                "task": "Get a total resistance of exactly 12 Ω.",
+                "target": 12,
+                "tol": 0.1,
+                "inputs": [
+                  {
+                    "id": "R1",
+                    "label": "Resistor 1",
+                    "unit": "Ω",
+                    "min": 1,
+                    "max": 60,
+                    "step": 1,
+                    "value": 10
+                  },
+                  {
+                    "id": "R2",
+                    "label": "Resistor 2",
+                    "unit": "Ω",
+                    "min": 1,
+                    "max": 60,
+                    "step": 1,
+                    "value": 10
+                  },
+                  {
+                    "id": "par",
+                    "label": "Wiring",
+                    "toggle": [
+                      "Series",
+                      "Parallel"
+                    ],
+                    "value": 0
+                  }
+                ],
+                "out": {
+                  "label": "Total resistance",
+                  "unit": "Ω",
+                  "digits": 2
+                }
+              }
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Series total resistance",
+                  "R1 + R2 + …"
+                ],
+                [
+                  "Parallel total resistance",
+                  "1/Rt = 1/R1 + 1/R2 + …"
+                ],
+                [
+                  "Same current through each part",
+                  "Series"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en-e3",
+          "title": "Power and your electricity bill",
+          "minutes": 7,
+          "explain": [
+            "Power is how fast energy is used, in watts (W). For electricity: power = voltage × current, P = V × I. A kettle on 230 V drawing 10 A uses 2,300 W.",
+            "Your bill counts energy in kilowatt-hours (kWh): 1 kWh is 1,000 W running for one hour. A 2 kW heater on for 3 hours uses 6 kWh.",
+            "Cost = kWh × price per kWh. At 30 cents a kWh, those 6 kWh cost $1.80. Small things add up too: a 10 W light left on all year is about 88 kWh."
+          ],
+          "video": "electrical power watts kilowatt hours explained",
+          "read": "https://en.wikipedia.org/wiki/Kilowatt-hour",
+          "sim": {
+            "kind": "power",
+            "task": "Design a 2,000 W kettle for a 230 V socket: set the voltage to 230 and find the current that gives 2,000 W (within 30 W).",
+            "target": 2000,
+            "tol": 30,
+            "inputs": [
+              {
+                "id": "V",
+                "label": "Voltage",
+                "unit": "V",
+                "min": 0,
+                "max": 240,
+                "step": 5,
+                "value": 120
+              },
+              {
+                "id": "I",
+                "label": "Current",
+                "unit": "A",
+                "min": 0,
+                "max": 15,
+                "step": 0.1,
+                "value": 5
+              }
+            ],
+            "out": {
+              "label": "Power",
+              "unit": "W",
+              "digits": 0
+            }
+          },
+          "practice": [
+            {
+              "q": "A 1,500 W heater runs for 4 hours. How many kWh is that?",
+              "answer": 6,
+              "tol": 0.01,
+              "unit": "kWh",
+              "why": "1.5 kW × 4 h = 6 kWh."
+            },
+            {
+              "q": "Electricity costs $0.25 per kWh. What do 6 kWh cost (in dollars)?",
+              "answer": 1.5,
+              "tol": 0.01,
+              "unit": "$",
+              "why": "6 × 0.25 = $1.50."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Electrical power is…",
+              "options": [
+                "V ÷ I",
+                "V × I",
+                "I ÷ R",
+                "V + I"
+              ],
+              "answer": 1,
+              "why": "P = V × I."
+            },
+            {
+              "q": "What does a kilowatt-hour measure?",
+              "options": [
+                "Power",
+                "Energy",
+                "Voltage",
+                "Current"
+              ],
+              "answer": 1,
+              "why": "kWh is energy: power × time."
+            },
+            {
+              "q": "A 100 W TV on for 10 hours uses…",
+              "options": [
+                "0.1 kWh",
+                "1 kWh",
+                "10 kWh",
+                "1,000 kWh"
+              ],
+              "answer": 1,
+              "why": "0.1 kW × 10 h = 1 kWh."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Power formula",
+              "back": "P = V × I (watts)"
+            },
+            {
+              "front": "1 kWh",
+              "back": "1,000 W for one hour"
+            },
+            {
+              "front": "Cost of electricity",
+              "back": "kWh × price per kWh"
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "Which uses more energy: a 2,000 W kettle for 3 minutes, or a 10 W LED bulb left on for 24 hours?",
+              "options": [
+                "The LED bulb",
+                "The kettle",
+                "About the same",
+                "Can't tell"
+              ],
+              "answer": 0,
+              "why": "Kettle: 2,000 W × 0.05 h = 100 Wh. Bulb: 10 W × 24 h = 240 Wh."
+            },
+            {
+              "type": "concept",
+              "emoji": "⚡",
+              "text": "Power is how fast energy is used, in watts: P = V × I.",
+              "example": "230 V × 10 A = 2,300 W."
+            },
+            {
+              "type": "choice",
+              "q": "Electrical power is…",
+              "options": [
+                "V ÷ I",
+                "V × I",
+                "I ÷ R",
+                "V + I"
+              ],
+              "answer": 1,
+              "why": "P = V × I.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "calc",
+              "q": "A hair dryer draws 8 A from a 230 V socket. What is its power?",
+              "answer": 1840,
+              "unit": "W",
+              "why": "230 × 8 = 1,840 W.",
+              "hint": "Power = voltage × current."
+            },
+            {
+              "type": "sim",
+              "sim": {
+                "kind": "power",
+                "task": "Design a 2,000 W kettle for a 230 V socket: set the voltage to 230 and find the current that gives 2,000 W (within 30 W).",
+                "target": 2000,
+                "tol": 30,
+                "inputs": [
+                  {
+                    "id": "V",
+                    "label": "Voltage",
+                    "unit": "V",
+                    "min": 0,
+                    "max": 240,
+                    "step": 5,
+                    "value": 120
+                  },
+                  {
+                    "id": "I",
+                    "label": "Current",
+                    "unit": "A",
+                    "min": 0,
+                    "max": 15,
+                    "step": 0.1,
+                    "value": 5
+                  }
+                ],
+                "out": {
+                  "label": "Power",
+                  "unit": "W",
+                  "digits": 0
+                }
+              }
+            },
+            {
+              "type": "concept",
+              "emoji": "🧾",
+              "text": "Your bill counts energy in kilowatt-hours: 1 kWh is 1,000 W running for one hour.",
+              "example": "A 2 kW heater on for 3 hours uses 6 kWh."
+            },
+            {
+              "type": "choice",
+              "q": "What does a kilowatt-hour measure?",
+              "options": [
+                "Power",
+                "Energy",
+                "Voltage",
+                "Current"
+              ],
+              "answer": 1,
+              "why": "kWh is energy: power × time.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "calc",
+              "q": "A 1,500 W heater runs for 4 hours. How many kWh is that?",
+              "answer": 6,
+              "tol": 0.01,
+              "unit": "kWh",
+              "why": "1.5 kW × 4 h = 6 kWh.",
+              "hint": "kW × hours. 1,500 W is 1.5 kW.",
+              "rec": [
+                "exercise",
+                0
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "💵",
+              "text": "Cost = kWh × price per kWh. Small things add up: a 10 W light left on all year is about 88 kWh."
+            },
+            {
+              "type": "calc",
+              "q": "Electricity costs $0.25 per kWh. What do 6 kWh cost (in dollars)?",
+              "answer": 1.5,
+              "tol": 0.01,
+              "unit": "$",
+              "why": "6 × 0.25 = $1.50.",
+              "hint": "kWh × price per kWh.",
+              "rec": [
+                "exercise",
+                1
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "A 100 W TV on for 10 hours uses…",
+              "options": [
+                "0.1 kWh",
+                "1 kWh",
+                "10 kWh",
+                "1,000 kWh"
+              ],
+              "answer": 1,
+              "why": "0.1 kW × 10 h = 1 kWh.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Power formula",
+                  "P = V × I (watts)"
+                ],
+                [
+                  "1 kWh",
+                  "1,000 W for one hour"
+                ],
+                [
+                  "Cost of electricity",
+                  "kWh × price per kWh"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en-e4",
+          "title": "Batteries: capacity and runtime",
+          "minutes": 6,
+          "explain": [
+            "Battery capacity is often given in milliamp-hours (mAh). A 3,000 mAh battery can give 3,000 mA (3 A) for one hour, or 300 mA for ten hours.",
+            "Runtime ≈ capacity ÷ current draw. A gadget pulling 500 mA from a 3,000 mAh battery runs about 6 hours. Real life is a bit less: batteries lose some to heat and age.",
+            "To compare batteries with different voltages, use watt-hours: Wh = V × Ah. A 3.7 V, 3,000 mAh phone battery holds 3.7 × 3 = 11.1 Wh."
+          ],
+          "video": "mah and watt hours battery capacity explained",
+          "read": "https://en.wikipedia.org/wiki/Ampere-hour",
+          "practice": [
+            {
+              "q": "A 5,000 mAh power bank feeds a device using 250 mA. About how many hours does it last?",
+              "answer": 20,
+              "tol": 0.1,
+              "unit": "h",
+              "why": "5,000 ÷ 250 = 20 hours."
+            },
+            {
+              "q": "How many watt-hours is a 3.7 V, 4,000 mAh battery?",
+              "answer": 14.8,
+              "tol": 0.05,
+              "unit": "Wh",
+              "why": "3.7 V × 4 Ah = 14.8 Wh."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "mAh measures…",
+              "options": [
+                "Voltage",
+                "Charge (capacity)",
+                "Power",
+                "Resistance"
+              ],
+              "answer": 1,
+              "why": "Milliamp-hours is how much charge the battery stores."
+            },
+            {
+              "q": "Which is best for comparing batteries of different voltages?",
+              "options": [
+                "mAh",
+                "Volts",
+                "Watt-hours",
+                "Ohms"
+              ],
+              "answer": 2,
+              "why": "Wh includes voltage, so it's the real energy."
+            },
+            {
+              "q": "A device draws twice the current. Its runtime…",
+              "options": [
+                "doubles",
+                "halves",
+                "stays the same",
+                "quadruples"
+              ],
+              "answer": 1,
+              "why": "Runtime ≈ capacity ÷ current."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Runtime",
+              "back": "≈ capacity (mAh) ÷ current (mA)"
+            },
+            {
+              "front": "Watt-hours",
+              "back": "Volts × amp-hours"
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "A 3,000 mAh battery powers a gadget that draws 300 mA. Roughly how long does it last?",
+              "options": [
+                "About 10 hours",
+                "About 1 hour",
+                "About 100 hours",
+                "3 minutes"
+              ],
+              "answer": 0,
+              "why": "3,000 ÷ 300 = 10 hours."
+            },
+            {
+              "type": "concept",
+              "emoji": "🔋",
+              "text": "Capacity is often given in milliamp-hours (mAh): 3,000 mAh can give 3,000 mA for one hour, or 300 mA for ten hours."
+            },
+            {
+              "type": "choice",
+              "q": "mAh measures…",
+              "options": [
+                "Voltage",
+                "Charge (capacity)",
+                "Power",
+                "Resistance"
+              ],
+              "answer": 1,
+              "why": "Milliamp-hours is how much charge the battery stores.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "⏱️",
+              "text": "Runtime ≈ capacity ÷ current draw. Real life is a bit less: some is lost to heat and age."
+            },
+            {
+              "type": "calc",
+              "q": "A 5,000 mAh power bank feeds a device using 250 mA. About how many hours does it last?",
+              "answer": 20,
+              "tol": 0.1,
+              "unit": "h",
+              "why": "5,000 ÷ 250 = 20 hours.",
+              "hint": "Capacity (mAh) ÷ current (mA).",
+              "rec": [
+                "exercise",
+                0
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "A device draws twice the current. Its runtime…",
+              "options": [
+                "doubles",
+                "halves",
+                "stays the same",
+                "quadruples"
+              ],
+              "answer": 1,
+              "why": "Runtime ≈ capacity ÷ current.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "⚖️",
+              "text": "To compare batteries with different voltages, use watt-hours: Wh = V × Ah.",
+              "example": "3.7 V × 3 Ah (3,000 mAh) = 11.1 Wh."
+            },
+            {
+              "type": "choice",
+              "q": "Which is best for comparing batteries of different voltages?",
+              "options": [
+                "mAh",
+                "Volts",
+                "Watt-hours",
+                "Ohms"
+              ],
+              "answer": 2,
+              "why": "Wh includes voltage, so it's the real energy.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "calc",
+              "q": "How many watt-hours is a 3.7 V, 4,000 mAh battery?",
+              "answer": 14.8,
+              "tol": 0.05,
+              "unit": "Wh",
+              "why": "3.7 V × 4 Ah = 14.8 Wh.",
+              "hint": "Change mAh to Ah (÷ 1,000), then multiply by the volts.",
+              "rec": [
+                "exercise",
+                1
+              ]
+            },
+            {
+              "type": "order",
+              "prompt": "Work out how long a 20,000 mAh power bank runs a 2,000 mA device. Put the steps in order.",
+              "items": [
+                "Note the capacity: 20,000 mAh",
+                "Note the draw: 2,000 mA",
+                "Divide: 20,000 ÷ 2,000",
+                "About 10 hours, a little less in real life"
+              ],
+              "why": "Capacity ÷ draw, then allow for losses."
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Runtime",
+                  "≈ capacity (mAh) ÷ current (mA)"
+                ],
+                [
+                  "Watt-hours",
+                  "Volts × amp-hours"
+                ],
+                [
+                  "mAh",
+                  "Battery capacity (how much charge it holds)"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mech",
+      "title": "Machines & forces",
+      "icon": "🔩",
+      "blurb": "Forces, levers, gears, efficiency.",
+      "lessons": [
+        {
+          "id": "en-m1",
+          "title": "Forces and Newton's second law",
+          "minutes": 7,
+          "explain": [
+            "A force is a push or pull, measured in newtons (N). Newton's second law says force = mass × acceleration, F = m × a.",
+            "So the same push makes a light thing speed up faster than a heavy one. Pushing a 1,000 kg car with 500 N (ignoring friction) speeds it up by 0.5 metres per second, every second.",
+            "Engineers flip it around: to make a 2 kg drone part accelerate at 3 m/s², the motor must give at least 6 N, plus whatever it needs to beat gravity and air."
+          ],
+          "video": "newton's second law f=ma explained",
+          "read": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion",
+          "sim": {
+            "kind": "fma",
+            "task": "Give the 20 kg cart an acceleration of exactly 2.5 m/s².",
+            "target": 2.5,
+            "tol": 0.02,
+            "inputs": [
+              {
+                "id": "F",
+                "label": "Force",
+                "unit": "N",
+                "min": 0,
+                "max": 120,
+                "step": 1,
+                "value": 20
+              },
+              {
+                "id": "m",
+                "label": "Mass",
+                "unit": "kg",
+                "min": 1,
+                "max": 50,
+                "step": 1,
+                "value": 20
+              }
+            ],
+            "out": {
+              "label": "Acceleration",
+              "unit": "m/s²",
+              "digits": 2
+            }
+          },
+          "practice": [
+            {
+              "q": "What force accelerates a 1,200 kg car at 2 m/s²?",
+              "answer": 2400,
+              "tol": 1,
+              "unit": "N",
+              "why": "F = 1,200 × 2 = 2,400 N."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "F = m × a. If the mass doubles and the force stays the same, the acceleration…",
+              "options": [
+                "doubles",
+                "halves",
+                "stays the same",
+                "is zero"
+              ],
+              "answer": 1,
+              "why": "a = F / m."
+            },
+            {
+              "q": "Force is measured in…",
+              "options": [
+                "Joules",
+                "Watts",
+                "Newtons",
+                "Kilograms"
+              ],
+              "answer": 2,
+              "why": "Newtons (N)."
+            },
+            {
+              "q": "Which needs the most force to speed up equally?",
+              "options": [
+                "A bicycle",
+                "A car",
+                "A truck",
+                "A football"
+              ],
+              "answer": 2,
+              "why": "More mass needs more force for the same acceleration."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Newton's 2nd law",
+              "back": "F = m × a"
+            },
+            {
+              "front": "1 newton",
+              "back": "Force to accelerate 1 kg at 1 m/s²"
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "You push an empty shopping trolley and a full one with the same force. Which speeds up faster?",
+              "options": [
+                "The empty one",
+                "The full one",
+                "The same",
+                "Neither moves"
+              ],
+              "answer": 0,
+              "why": "Less mass, same force → more acceleration."
+            },
+            {
+              "type": "concept",
+              "emoji": "🏋️",
+              "text": "A force is a push or pull, in newtons (N). Newton's second law: force = mass × acceleration, F = m × a."
+            },
+            {
+              "type": "choice",
+              "q": "Force is measured in…",
+              "options": [
+                "Joules",
+                "Watts",
+                "Newtons",
+                "Kilograms"
+              ],
+              "answer": 2,
+              "why": "Newtons (N).",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🚗",
+              "text": "The same push speeds a light thing up faster than a heavy one.",
+              "example": "500 N on a 1,000 kg car → a = 500 ÷ 1,000 = 0.5 m/s²."
+            },
+            {
+              "type": "choice",
+              "q": "F = m × a. If the mass doubles and the force stays the same, the acceleration…",
+              "options": [
+                "doubles",
+                "halves",
+                "stays the same",
+                "is zero"
+              ],
+              "answer": 1,
+              "why": "a = F / m.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "calc",
+              "q": "A 4 kg box is pushed with 20 N (no friction). What is its acceleration?",
+              "answer": 5,
+              "unit": "m/s²",
+              "why": "a = F ÷ m = 20 ÷ 4 = 5 m/s².",
+              "hint": "Acceleration = force ÷ mass."
+            },
+            {
+              "type": "sim",
+              "sim": {
+                "kind": "fma",
+                "task": "Give the 20 kg cart an acceleration of exactly 2.5 m/s².",
+                "target": 2.5,
+                "tol": 0.02,
+                "inputs": [
+                  {
+                    "id": "F",
+                    "label": "Force",
+                    "unit": "N",
+                    "min": 0,
+                    "max": 120,
+                    "step": 1,
+                    "value": 20
+                  },
+                  {
+                    "id": "m",
+                    "label": "Mass",
+                    "unit": "kg",
+                    "min": 1,
+                    "max": 50,
+                    "step": 1,
+                    "value": 20
+                  }
+                ],
+                "out": {
+                  "label": "Acceleration",
+                  "unit": "m/s²",
+                  "digits": 2
+                }
+              }
+            },
+            {
+              "type": "concept",
+              "emoji": "🛠️",
+              "text": "Engineers flip it round: to accelerate a 2 kg part at 3 m/s² the motor needs at least 6 N, plus whatever beats gravity and air."
+            },
+            {
+              "type": "calc",
+              "q": "What force accelerates a 1,200 kg car at 2 m/s²?",
+              "answer": 2400,
+              "tol": 1,
+              "unit": "N",
+              "why": "F = 1,200 × 2 = 2,400 N.",
+              "hint": "Force = mass × acceleration.",
+              "rec": [
+                "exercise",
+                0
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "Which needs the most force to speed up equally?",
+              "options": [
+                "A bicycle",
+                "A car",
+                "A truck",
+                "A football"
+              ],
+              "answer": 2,
+              "why": "More mass needs more force for the same acceleration.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Newton's 2nd law",
+                  "F = m × a"
+                ],
+                [
+                  "1 newton",
+                  "Force to accelerate 1 kg at 1 m/s²"
+                ],
+                [
+                  "Acceleration",
+                  "How fast velocity changes, in m/s²"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en-m2",
+          "title": "Levers and moments",
+          "minutes": 7,
+          "explain": [
+            "A lever turns a small force into a big one. The turning effect of a force is its moment: force × distance from the pivot.",
+            "A lever balances when the moments match: effort × effort distance = load × load distance. Push 4 times further from the pivot and you need a quarter of the force.",
+            "That's why a long spanner undoes a tight nut and why a crowbar lifts heavy things. You trade distance for force: your hand moves further, but pushes less."
+          ],
+          "video": "levers and moments physics explained",
+          "read": "https://en.wikipedia.org/wiki/Lever",
+          "sim": {
+            "kind": "lever",
+            "task": "Balance the 300 N rock with a push of 100 N or less.",
+            "target": 0,
+            "tol": 2,
+            "goal": "balance",
+            "inputs": [
+              {
+                "id": "E",
+                "label": "Your push",
+                "unit": "N",
+                "min": 10,
+                "max": 300,
+                "step": 5,
+                "value": 150
+              },
+              {
+                "id": "de",
+                "label": "Your distance from pivot",
+                "unit": "m",
+                "min": 0.2,
+                "max": 3,
+                "step": 0.1,
+                "value": 1
+              },
+              {
+                "id": "dl",
+                "label": "Rock's distance from pivot",
+                "unit": "m",
+                "min": 0.2,
+                "max": 1.5,
+                "step": 0.1,
+                "value": 1
+              }
+            ],
+            "fixed": {
+              "L": 300
+            },
+            "max_effort": 100,
+            "out": {
+              "label": "Turning difference (yours − rock's)",
+              "unit": "N·m",
+              "digits": 1
+            }
+          },
+          "practice": [
+            {
+              "q": "A 600 N load sits 0.5 m from the pivot. How much force 2 m from the pivot balances it?",
+              "answer": 150,
+              "tol": 0.5,
+              "unit": "N",
+              "why": "600 × 0.5 = 300 N·m; 300 ÷ 2 = 150 N."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A moment is…",
+              "options": [
+                "force × distance from the pivot",
+                "mass × speed",
+                "force ÷ area",
+                "work ÷ time"
+              ],
+              "answer": 0,
+              "why": "Moment = force × perpendicular distance from the pivot."
+            },
+            {
+              "q": "To lift a heavy load with less effort, you push…",
+              "options": [
+                "closer to the pivot",
+                "further from the pivot",
+                "on the pivot",
+                "faster"
+              ],
+              "answer": 1,
+              "why": "More distance, less force."
+            },
+            {
+              "q": "Which is a lever?",
+              "options": [
+                "A spanner",
+                "A spring",
+                "A battery",
+                "A pulley rope"
+              ],
+              "answer": 0,
+              "why": "A spanner turns about the nut like a lever."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Moment",
+              "back": "Force × distance from pivot (N·m)"
+            },
+            {
+              "front": "Lever balances when",
+              "back": "Clockwise moments = anticlockwise moments"
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "A nut is stuck. Which spanner makes it easiest?",
+              "options": [
+                "A long one",
+                "A short one",
+                "Both the same",
+                "A heavy one"
+              ],
+              "answer": 0,
+              "why": "A longer handle gives more turning effect for the same push."
+            },
+            {
+              "type": "concept",
+              "emoji": "🔧",
+              "text": "A lever turns a small force into a big one. The turning effect of a force is its moment: force × distance from the pivot."
+            },
+            {
+              "type": "choice",
+              "q": "A moment is…",
+              "options": [
+                "force × distance from the pivot",
+                "mass × speed",
+                "force ÷ area",
+                "work ÷ time"
+              ],
+              "answer": 0,
+              "why": "Moment = force × perpendicular distance from the pivot.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "calc",
+              "q": "You push with 50 N at the end of a 0.4 m spanner. What is the moment, in newton-metres?",
+              "answer": 20,
+              "unit": "N·m",
+              "why": "50 × 0.4 = 20 N·m.",
+              "hint": "Moment = force × distance."
+            },
+            {
+              "type": "concept",
+              "emoji": "⚖️",
+              "text": "A lever balances when the moments match: effort × its distance = load × its distance. Push 4 times further out and you need a quarter of the force."
+            },
+            {
+              "type": "calc",
+              "q": "A 600 N load sits 0.5 m from the pivot. How much force 2 m from the pivot balances it?",
+              "answer": 150,
+              "tol": 0.5,
+              "unit": "N",
+              "why": "600 × 0.5 = 300 N·m; 300 ÷ 2 = 150 N.",
+              "hint": "Load × its distance = effort × its distance.",
+              "rec": [
+                "exercise",
+                0
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "To lift a heavy load with less effort, you push…",
+              "options": [
+                "closer to the pivot",
+                "further from the pivot",
+                "on the pivot",
+                "faster"
+              ],
+              "answer": 1,
+              "why": "More distance, less force.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "sim",
+              "sim": {
+                "kind": "lever",
+                "task": "Balance the 300 N rock with a push of 100 N or less.",
+                "target": 0,
+                "tol": 2,
+                "goal": "balance",
+                "inputs": [
+                  {
+                    "id": "E",
+                    "label": "Your push",
+                    "unit": "N",
+                    "min": 10,
+                    "max": 300,
+                    "step": 5,
+                    "value": 150
+                  },
+                  {
+                    "id": "de",
+                    "label": "Your distance from pivot",
+                    "unit": "m",
+                    "min": 0.2,
+                    "max": 3,
+                    "step": 0.1,
+                    "value": 1
+                  },
+                  {
+                    "id": "dl",
+                    "label": "Rock's distance from pivot",
+                    "unit": "m",
+                    "min": 0.2,
+                    "max": 1.5,
+                    "step": 0.1,
+                    "value": 1
+                  }
+                ],
+                "fixed": {
+                  "L": 300
+                },
+                "max_effort": 100,
+                "out": {
+                  "label": "Turning difference (yours − rock's)",
+                  "unit": "N·m",
+                  "digits": 1
+                }
+              }
+            },
+            {
+              "type": "concept",
+              "emoji": "🪝",
+              "text": "You trade distance for force: your hand moves further but pushes less. That is how crowbars and long spanners work."
+            },
+            {
+              "type": "choice",
+              "q": "Which is a lever?",
+              "options": [
+                "A spanner",
+                "A spring",
+                "A battery",
+                "A pulley rope"
+              ],
+              "answer": 0,
+              "why": "A spanner turns about the nut like a lever.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Moment",
+                  "Force × distance from pivot (N·m)"
+                ],
+                [
+                  "Lever balances when",
+                  "Clockwise moments = anticlockwise moments"
+                ],
+                [
+                  "Pivot",
+                  "The point a lever turns around"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en-m3",
+          "title": "Gears and gear ratios",
+          "minutes": 7,
+          "explain": [
+            "When two gears mesh, their teeth pass at the same rate. A small gear driving a big one makes the big one turn slower, but with more turning force (torque).",
+            "Gear ratio = driven teeth ÷ driver teeth. A 10-tooth gear driving a 40-tooth gear is 4:1: the output turns 4 times slower and 4 times stronger.",
+            "Bikes use this: low gears (small front, big back) make hills easy but slow; high gears do the opposite."
+          ],
+          "video": "gear ratios explained torque speed",
+          "read": "https://en.wikipedia.org/wiki/Gear_train",
+          "sim": {
+            "kind": "gears",
+            "task": "The motor spins at 120 rpm. Make the output gear turn at exactly 30 rpm.",
+            "target": 30,
+            "tol": 0.1,
+            "inputs": [
+              {
+                "id": "a",
+                "label": "Driver gear teeth",
+                "unit": "",
+                "min": 8,
+                "max": 60,
+                "step": 1,
+                "value": 20
+              },
+              {
+                "id": "b",
+                "label": "Driven gear teeth",
+                "unit": "",
+                "min": 8,
+                "max": 60,
+                "step": 1,
+                "value": 20
+              }
+            ],
+            "fixed": {
+              "rpm": 120
+            },
+            "out": {
+              "label": "Output speed",
+              "unit": "rpm",
+              "digits": 1
+            }
+          },
+          "practice": [
+            {
+              "q": "A 12-tooth gear drives a 36-tooth gear. The driver turns at 900 rpm. Output speed?",
+              "answer": 300,
+              "tol": 0.5,
+              "unit": "rpm",
+              "why": "Ratio 36/12 = 3, so 900 ÷ 3 = 300 rpm."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A small gear driving a big gear gives…",
+              "options": [
+                "more speed, less torque",
+                "less speed, more torque",
+                "the same speed",
+                "no change"
+              ],
+              "answer": 1,
+              "why": "Slower but stronger."
+            },
+            {
+              "q": "Gear ratio is…",
+              "options": [
+                "driver teeth ÷ driven teeth",
+                "driven teeth ÷ driver teeth",
+                "teeth × speed",
+                "speed ÷ torque"
+              ],
+              "answer": 1,
+              "why": "Driven ÷ driver."
+            },
+            {
+              "q": "Climbing a steep hill on a bike, you want a…",
+              "options": [
+                "low gear",
+                "high gear",
+                "no gear",
+                "bigger wheel"
+              ],
+              "answer": 0,
+              "why": "Low gears trade speed for force."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Gear ratio",
+              "back": "Driven teeth ÷ driver teeth"
+            },
+            {
+              "front": "Torque",
+              "back": "Turning force"
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "A small gear drives a big gear. The big gear turns…",
+              "options": [
+                "Slower, but with more force",
+                "Faster, with more force",
+                "At the same speed",
+                "Backwards and faster"
+              ],
+              "answer": 0,
+              "why": "Speed goes down, turning force (torque) goes up."
+            },
+            {
+              "type": "concept",
+              "emoji": "⚙️",
+              "text": "Meshing gears pass teeth at the same rate. A small gear driving a big one makes it turn slower but with more turning force, called torque."
+            },
+            {
+              "type": "choice",
+              "q": "A small gear driving a big gear gives…",
+              "options": [
+                "more speed, less torque",
+                "less speed, more torque",
+                "the same speed",
+                "no change"
+              ],
+              "answer": 1,
+              "why": "Slower but stronger.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🔢",
+              "text": "Gear ratio = driven teeth ÷ driver teeth.",
+              "example": "10-tooth driver, 40-tooth driven → 4:1: four times slower, four times stronger."
+            },
+            {
+              "type": "choice",
+              "q": "Gear ratio is…",
+              "options": [
+                "driver teeth ÷ driven teeth",
+                "driven teeth ÷ driver teeth",
+                "teeth × speed",
+                "speed ÷ torque"
+              ],
+              "answer": 1,
+              "why": "Driven ÷ driver.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "calc",
+              "q": "A 15-tooth gear drives a 45-tooth gear. What is the gear ratio (driven ÷ driver)? Answer as one number, like 3 for 3:1.",
+              "answer": 3,
+              "why": "45 ÷ 15 = 3, so 3:1.",
+              "hint": "Driven teeth ÷ driver teeth."
+            },
+            {
+              "type": "calc",
+              "q": "A 12-tooth gear drives a 36-tooth gear. The driver turns at 900 rpm. Output speed?",
+              "answer": 300,
+              "tol": 0.5,
+              "unit": "rpm",
+              "why": "Ratio 36/12 = 3, so 900 ÷ 3 = 300 rpm.",
+              "hint": "Output speed = input speed ÷ gear ratio.",
+              "rec": [
+                "exercise",
+                0
+              ]
+            },
+            {
+              "type": "sim",
+              "sim": {
+                "kind": "gears",
+                "task": "The motor spins at 120 rpm. Make the output gear turn at exactly 30 rpm.",
+                "target": 30,
+                "tol": 0.1,
+                "inputs": [
+                  {
+                    "id": "a",
+                    "label": "Driver gear teeth",
+                    "unit": "",
+                    "min": 8,
+                    "max": 60,
+                    "step": 1,
+                    "value": 20
+                  },
+                  {
+                    "id": "b",
+                    "label": "Driven gear teeth",
+                    "unit": "",
+                    "min": 8,
+                    "max": 60,
+                    "step": 1,
+                    "value": 20
+                  }
+                ],
+                "fixed": {
+                  "rpm": 120
+                },
+                "out": {
+                  "label": "Output speed",
+                  "unit": "rpm",
+                  "digits": 1
+                }
+              }
+            },
+            {
+              "type": "concept",
+              "emoji": "🚲",
+              "text": "Bikes use this: low gears (small front, big back) make hills easy but slow; high gears do the opposite."
+            },
+            {
+              "type": "choice",
+              "q": "Climbing a steep hill on a bike, you want a…",
+              "options": [
+                "low gear",
+                "high gear",
+                "no gear",
+                "bigger wheel"
+              ],
+              "answer": 0,
+              "why": "Low gears trade speed for force.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Gear ratio",
+                  "Driven teeth ÷ driver teeth"
+                ],
+                [
+                  "Torque",
+                  "Turning force"
+                ],
+                [
+                  "Low bike gear",
+                  "Easy up hills, but slow"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en-m4",
+          "title": "Work, power and efficiency",
+          "minutes": 6,
+          "explain": [
+            "Work is force × distance, in joules (J). Lifting a 100 N bag 2 m up does 200 J of work.",
+            "Power is work per second, in watts: a motor that does 200 J in 4 seconds gives 50 W.",
+            "No machine is perfect. Efficiency = useful energy out ÷ energy in × 100%. A motor that turns 800 J of electricity into 600 J of lifting is 75% efficient; the rest became heat and noise."
+          ],
+          "video": "work power efficiency physics explained",
+          "read": "https://en.wikipedia.org/wiki/Mechanical_efficiency",
+          "practice": [
+            {
+              "q": "A crane lifts 5,000 N up 10 m. How much work in joules?",
+              "answer": 50000,
+              "tol": 1,
+              "unit": "J",
+              "why": "5,000 × 10 = 50,000 J."
+            },
+            {
+              "q": "It took 25 seconds. What power in watts?",
+              "answer": 2000,
+              "tol": 1,
+              "unit": "W",
+              "why": "50,000 ÷ 25 = 2,000 W."
+            },
+            {
+              "q": "The motor used 80,000 J of electricity. Efficiency in %?",
+              "answer": 62.5,
+              "tol": 0.1,
+              "unit": "%",
+              "why": "50,000 ÷ 80,000 = 0.625 = 62.5%."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Work is…",
+              "options": [
+                "force × distance",
+                "mass × speed",
+                "power × voltage",
+                "force ÷ time"
+              ],
+              "answer": 0,
+              "why": "W = F × d."
+            },
+            {
+              "q": "Where does the 'lost' energy in a machine usually go?",
+              "options": [
+                "It disappears",
+                "Heat and sound",
+                "Back into the battery",
+                "Into mass"
+              ],
+              "answer": 1,
+              "why": "Energy isn't destroyed; it's wasted as heat, sound and so on."
+            },
+            {
+              "q": "A 90% efficient motor gets 1,000 J in. Useful energy out?",
+              "options": [
+                "90 J",
+                "900 J",
+                "1,000 J",
+                "1,100 J"
+              ],
+              "answer": 1,
+              "why": "0.9 × 1,000 = 900 J."
+            }
+          ],
+          "cards": [
+            {
+              "front": "Work",
+              "back": "Force × distance (joules)"
+            },
+            {
+              "front": "Power",
+              "back": "Work ÷ time (watts)"
+            },
+            {
+              "front": "Efficiency",
+              "back": "Useful out ÷ total in × 100%"
+            }
+          ],
+          "steps": [
+            {
+              "type": "guess",
+              "q": "A motor takes in 1,000 J of electricity. Can it do 1,000 J of useful lifting?",
+              "options": [
+                "No, some is always lost",
+                "Yes, always",
+                "It can do more",
+                "Only at night"
+              ],
+              "answer": 0,
+              "why": "Some energy always turns into heat and sound."
+            },
+            {
+              "type": "concept",
+              "emoji": "💪",
+              "text": "Work = force × distance, in joules (J).",
+              "example": "Lifting a 100 N bag 2 m up = 200 J."
+            },
+            {
+              "type": "choice",
+              "q": "Work is…",
+              "options": [
+                "force × distance",
+                "mass × speed",
+                "power × voltage",
+                "force ÷ time"
+              ],
+              "answer": 0,
+              "why": "W = F × d.",
+              "rec": [
+                "quiz",
+                0
+              ]
+            },
+            {
+              "type": "calc",
+              "q": "A crane lifts 5,000 N up 10 m. How much work in joules?",
+              "answer": 50000,
+              "tol": 1,
+              "unit": "J",
+              "why": "5,000 × 10 = 50,000 J.",
+              "hint": "Work = force × distance.",
+              "rec": [
+                "exercise",
+                0
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "⏲️",
+              "text": "Power is work per second, in watts.",
+              "example": "200 J in 4 seconds = 50 W."
+            },
+            {
+              "type": "calc",
+              "q": "It took 25 seconds. What power in watts?",
+              "answer": 2000,
+              "tol": 1,
+              "unit": "W",
+              "why": "50,000 ÷ 25 = 2,000 W.",
+              "hint": "Power = work ÷ time.",
+              "rec": [
+                "exercise",
+                1
+              ]
+            },
+            {
+              "type": "concept",
+              "emoji": "🔥",
+              "text": "No machine is perfect. Efficiency = useful energy out ÷ energy in × 100%. The rest becomes heat and noise."
+            },
+            {
+              "type": "choice",
+              "q": "Where does the 'lost' energy in a machine usually go?",
+              "options": [
+                "It disappears",
+                "Heat and sound",
+                "Back into the battery",
+                "Into mass"
+              ],
+              "answer": 1,
+              "why": "Energy isn't destroyed; it's wasted as heat, sound and so on.",
+              "rec": [
+                "quiz",
+                1
+              ]
+            },
+            {
+              "type": "choice",
+              "q": "A 90% efficient motor gets 1,000 J in. Useful energy out?",
+              "options": [
+                "90 J",
+                "900 J",
+                "1,000 J",
+                "1,100 J"
+              ],
+              "answer": 1,
+              "why": "0.9 × 1,000 = 900 J.",
+              "rec": [
+                "quiz",
+                2
+              ]
+            },
+            {
+              "type": "calc",
+              "q": "The motor used 80,000 J of electricity. Efficiency in %?",
+              "answer": 62.5,
+              "tol": 0.1,
+              "unit": "%",
+              "why": "50,000 ÷ 80,000 = 0.625 = 62.5%.",
+              "hint": "Useful out ÷ energy in × 100.",
+              "rec": [
+                "exercise",
+                2
+              ]
+            },
+            {
+              "type": "order",
+              "prompt": "A crane lifts a load. Put the energy story in order.",
+              "items": [
+                "Electricity goes into the motor",
+                "The motor turns the winch",
+                "The load rises and gains stored energy",
+                "Some energy escapes as heat and noise"
+              ],
+              "why": "Energy is changed, never destroyed, but not all of it ends up useful."
+            },
+            {
+              "type": "match",
+              "prompt": "Match each term to what it means.",
+              "pairs": [
+                [
+                  "Work",
+                  "Force × distance (joules)"
+                ],
+                [
+                  "Power",
+                  "Work ÷ time (watts)"
+                ],
+                [
+                  "Efficiency",
+                  "Useful out ÷ total in × 100%"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

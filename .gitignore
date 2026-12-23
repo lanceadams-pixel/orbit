@@ -1,0 +1,7 @@
+node_modules/
+dist/
+# Programs that go in the installer (see BUILDING.md); not kept in the source
+bundle/
+*.log
+*.bak*
+.claude/

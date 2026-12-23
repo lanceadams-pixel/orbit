@@ -1,0 +1,90 @@
+{
+  "name": "orbit-launcher",
+  "productName": "Orbit",
+  "version": "0.9.0",
+  "description": "A console-style home for PC games, console games, TV apps and music on Windows",
+  "main": "main.js",
+  "author": "Orbit contributors",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis --publish never"
+  },
+  "dependencies": {
+    "koffi": "^2.9.0",
+    "node-hid": "^3.1.0"
+  },
+  "devDependencies": {
+    "electron": "^39.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "io.github.orbit-launcher",
+    "productName": "Orbit",
+    "directories": {
+      "output": "../dist"
+    },
+    "npmRebuild": false,
+    "files": [
+      "main.js",
+      "preload.js",
+      "server.js",
+      "controller.js",
+      "win32.js",
+      "lib/**",
+      "public/**",
+      "package.json"
+    ],
+    "asarUnpack": [
+      "lib/*.ps1",
+      "node_modules/node-hid/**",
+      "node_modules/koffi/**"
+    ],
+    "extraResources": [
+      {
+        "from": "../bundle/downloads/vc_redist.x64.exe",
+        "to": "redist/vc_redist.x64.exe"
+      },
+      {
+        "from": "../bundle/ludusavi",
+        "to": "ludusavi"
+      },
+      {
+        "from": "../bundle/ds4windows",
+        "to": "ds4windows"
+      },
+      {
+        "from": "../bundle/hidhide/HidHide_1.5.230_x64.exe",
+        "to": "redist/HidHide_x64.exe"
+      },
+      {
+        "from": "../LICENSE",
+        "to": "licenses/Orbit-LICENSE.txt"
+      },
+      {
+        "from": "../THIRD-PARTY.md",
+        "to": "licenses/THIRD-PARTY.md"
+      },
+      {
+        "from": "../licenses",
+        "to": "licenses"
+      }
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Orbit",
+      "runAfterFinish": true,
+      "include": "build/installer.nsh",
+      "artifactName": "Orbit-Setup-${version}.${ext}"
+    }
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,77 @@
+/* Orbit Home, TV style (home2.js). Loaded last. Big pictures, few rows, a strong white outline on the focus. */
+
+/* ---------- Top bar: Orbit, four tabs, then profile / controller / clock ---------- */
+body.h2 header .tabs-wrap { display: none; }
+body.h2 header .status { margin-left: auto; }
+#h2-tabs { display: none; gap: 8px; }
+body.h2.home:not(.gamemode):not(.watch-mode) #h2-tabs { display: flex; }
+#h2-tabs span { font: 600 20px var(--head); padding: 8px 24px; border-radius: 999px; color: var(--muted); cursor: pointer;
+  transition: background .2s, color .2s, box-shadow .2s, transform .2s; }
+#h2-tabs span:hover { color: var(--text); background: #FFF4EA1a; }
+#h2-tabs span.on { background: #FFF4EA24; color: var(--text); }
+#h2-tabs span.focus { background: var(--text); color: var(--ink); box-shadow: 0 0 0 4px #FFF4EA55; transform: scale(1.06); }
+
+/* ---------- The backdrop: the picture shows top right, dark where the words are ---------- */
+body.h2.home #bg::after {
+  background: linear-gradient(90deg, #2A2030f2 0%, #2A2030b0 36%, #2A203000 70%),
+              linear-gradient(0deg, #2A2030 6%, #2A2030cc 40%, #2A203000 72%) !important; opacity: 1 !important; }
+
+/* ---------- The top part ---------- */
+body.h2.home #home-hero { left: 4.5vw !important; right: auto !important; top: 13vh !important; bottom: auto !important;
+  width: min(46vw, 860px) !important; display: block !important; padding: 0 !important; opacity: 1 !important; transform: none !important; }
+body.h2 #home-kicker { font: 600 2.1vh var(--head); letter-spacing: .14em; text-transform: uppercase; color: var(--warm); margin-bottom: 1.2vh; }
+body.h2 #home-title { font: 600 clamp(32px, 6.2vh, 72px)/1.06 var(--head); letter-spacing: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+body.h2 #home-title .h2-logo { display: block; max-height: 13vh; max-width: 30vw; object-fit: contain; object-position: left bottom; filter: drop-shadow(0 6px 20px #000a); }
+body.h2 #home-desc { display: none !important; }
+body.h2 #home-meta { margin-top: 1.6vh; font-size: 2.3vh; gap: 1.4vh; color: var(--muted); }
+body.h2 #home-cta { margin-top: 2.6vh; display: flex; gap: 1.4vh; }
+body.h2 #home-cta .cta { display: inline-flex; align-items: center; gap: 1vh; padding: 1.5vh 4.2vh !important; font-size: 2.6vh !important; cursor: pointer; }
+body.h2 #home-cta .cta.h2-opt { background: #FFF4EA26 !important; color: var(--text) !important; }
+body.h2 #home-cta .cta:hover { box-shadow: 0 0 0 3px #FFF4EA88; }
+
+/* ---------- The rows ---------- */
+body.h2.home #home-rows { left: 4.5vw !important; right: 0; top: 47vh !important; opacity: 1 !important; pointer-events: auto !important; }
+body.h2 .hrow { margin-bottom: 3.4vh; }
+body.h2 .hrow-label { font: 600 2.5vh var(--head) !important; letter-spacing: 0 !important; text-transform: none !important; color: var(--text) !important; margin: 0 0 .4vh 2px; }
+body.h2 .htrack { gap: 2vh; padding: 1.6vh 1vh 1.4vh; align-items: flex-end; }
+body.h2 .hrow:not(.on) { opacity: .5 !important; pointer-events: auto !important; }
+body.h2 .hrow.above { opacity: 0 !important; pointer-events: none !important; }
+body.h2 .hslot { transform-origin: 50% 50%; }
+body.h2.home .hslot.focus { transform: scale(1.07) !important; }
+body.h2 .hslot.focus .hcard { box-shadow: 0 0 0 .55vh var(--focus), 0 2vh 5vh #000c !important; }
+body.h2.h2-ontabs .hslot.focus { transform: none !important; }
+body.h2.h2-ontabs .hslot.focus .hcard { box-shadow: 0 1.2vh 3vh #0008 !important; }
+
+/* Game tiles: wide picture, the console on top, the name along the bottom */
+body.h2 .hcard.h2g { position: relative; width: 30vh; height: 17vh; border-radius: 1.6vh; overflow: hidden; background: var(--card); box-shadow: 0 1.2vh 3vh #0008; }
+.h2g .h2-art { position: absolute; inset: 0; background: center / cover no-repeat; }
+.h2g .h2-art.px { image-rendering: pixelated; }
+.h2g .h2-gen { position: absolute; inset: 0; display: grid; place-items: center; padding: 2vh; text-align: center; font: 600 2.4vh/1.2 var(--head); background: linear-gradient(160deg, var(--card), var(--bg)); }
+.h2g .h2-name { position: absolute; left: 0; right: 0; bottom: 0; padding: 4.5vh 1.6vh 1.2vh; font: 600 2vh/1.2 var(--head); color: #fff;
+  background: linear-gradient(transparent, #000d); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.h2g .h2-badge { position: absolute; top: 1.1vh; left: 1.1vh; font: 700 1.35vh var(--head); letter-spacing: .06em; color: #fff; background: #000a; padding: .3vh .9vh; border-radius: .6vh; }
+.h2g .h2-fav { position: absolute; top: .8vh; right: 1.2vh; color: var(--amber); font-size: 2.6vh; text-shadow: 0 2px 6px #000; }
+body.h2 .hcard.h2all { display: grid; place-content: center; text-align: center; background: #FFF4EA1a; }
+.h2all b { font: 600 2.8vh var(--head); }
+.h2all small { display: block; margin-top: .6vh; color: var(--muted); font-size: 2vh; }
+
+/* Apps: their own coloured faces */
+body.h2.home .hcard.lcard.lwatch { width: 24vh; height: 13.5vh; }
+body.h2 .lwatch .lw-line { font-size: 1.6vh; padding: 2.4vh 1.4vh 1vh; }
+body.h2 #home-rows .lwatch .app-face { padding: 0 1.4vh 4.4vh; }
+body.h2 #home-rows .lwatch .app-icon { left: 1.4vh; top: 1.3vh; width: 18%; }
+body.h2 #home-rows .lwatch .app-face.has-icon .app-name { font-size: 11cqw; }
+body.h2 #home-rows .lwatch .app-face:not(.has-icon) .app-name { font-size: 13cqw; }
+body.h2 #home-rows .lwatch .app-face.big .app-name { font-size: 19cqw; margin-bottom: 0; }
+body.h2.home .hcard.lcard.lall { width: 20vh; height: 13.5vh; }
+body.h2 .lall b { font-size: 2.6vh; }
+
+/* For you: smaller cards with an icon, a name and one live line */
+body.h2.home .hcard.lcard:not(.lwatch):not(.lall) { width: 27vh; height: 14vh; padding: 1.6vh 1.8vh; background: #FFF4EA14; }
+body.h2 .lcard:not(.lwatch) b { font-size: 2.5vh; }
+body.h2 .lcard:not(.lwatch) small { font-size: 1.7vh; }
+body.h2 .lc-ic { left: 1.8vh; top: 1.6vh; width: 4.4vh; height: 4.4vh; font-size: 2.2vh; border-radius: 1.2vh; }
+body.h2 .hcard.x2free { width: 27vh !important; height: 14vh !important; }
+
+/* Button help: always there, on a soft shade so it reads over the rows */
+body.h2.home footer#hints { background: linear-gradient(transparent, #2A2030 55%); }

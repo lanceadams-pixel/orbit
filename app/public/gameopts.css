@@ -1,0 +1,62 @@
+/* ---------- Game options panel (gameopts.js) ---------- */
+#gopt { position: fixed; inset: 0; z-index: 980; display: grid; place-items: center; background: #05070ce0; backdrop-filter: blur(12px); color: var(--text, #fff); }
+#gopt[hidden] { display: none; }
+.go-box { display: grid; grid-template-columns: minmax(240px, 300px) minmax(420px, 600px); gap: 34px; width: min(980px, 92vw); max-height: 88vh;
+  background: var(--card, #1b1730); border-radius: 28px; padding: 30px 32px 22px; box-shadow: 0 40px 100px #000c; }
+.go-box.wide { grid-template-columns: 1fr; width: min(1180px, 94vw); }
+.go-side { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.go-cover { width: 100%; aspect-ratio: 2 / 3; border-radius: 18px; overflow: hidden; background: #ffffff10; display: grid; place-items: center; box-shadow: 0 18px 40px #0008; }
+.go-cover.app { aspect-ratio: 16 / 10; }
+.go-cover img { width: 100%; height: 100%; object-fit: cover; }
+.go-cover.app { display: block; position: relative; overflow: hidden; container-type: inline-size; }
+.go-cover.app .app-face { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 18px; }
+.go-cover span { font: 600 80px var(--head, system-ui); opacity: .4; }
+.go-side h1 { margin: 6px 0 0; font: 500 28px/1.15 var(--head, system-ui); }
+.go-meta { margin: 0; color: var(--muted, #aaa); font-size: 16px; }
+.go-hltb { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 6px; }
+.go-hltb span { background: #ffffff0d; border-radius: 10px; padding: 8px 6px; text-align: center; font-size: 13px; color: var(--muted, #aaa); }
+.go-hltb b { display: block; color: var(--text, #fff); font-size: 18px; }
+.go-hltb small { grid-column: 1 / -1; color: var(--muted, #aaa); font-size: 12px; text-align: right; }
+.go-ach { height: 8px; border-radius: 8px; background: #ffffff14; overflow: hidden; margin-top: 8px; }
+.go-ach i { display: block; height: 100%; background: linear-gradient(90deg, #ffd166, #f4a259); }
+.go-main { display: flex; flex-direction: column; min-height: 0; max-height: calc(88vh - 52px); }
+.go-main h2 { margin: 0 0 16px; font: 500 28px var(--head, system-ui); }
+.go-list { display: flex; flex-direction: column; gap: 4px; overflow-y: auto; scrollbar-width: none; padding: 2px; }
+.go-list .gq-it { padding: 11px 16px; }
+.go-list .gq-it b { font-size: 20px; }
+.go-list .gq-it small { font-size: 14px; max-width: 420px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#gopt .gq-hints, #x2text .gq-hints { display: flex; gap: 24px; justify-content: center; margin-top: 16px; color: var(--muted, #aaa); font-size: 17px; }
+#gopt .gq-hints .g, #x2text .gq-hints .g { margin-right: 8px; vertical-align: -5px; }
+.go-note { color: var(--muted, #aaa); font-size: 17px; }
+#go-input, #x2-input { width: 100%; font: 400 26px var(--body, system-ui); padding: 14px 18px; border-radius: 14px; border: 2px solid var(--focus, #ffd166); background: #0d0a1a; color: #fff; outline: none; }
+.go-covers { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; overflow-y: auto; padding: 4px; scrollbar-width: none; }
+.go-cv { position: relative; aspect-ratio: 2 / 3; border-radius: 14px; overflow: hidden; background: #ffffff0d; cursor: pointer; }
+.go-cv img { width: 100%; height: 100%; object-fit: cover; }
+.go-cv small { position: absolute; left: 0; right: 0; bottom: 0; padding: 18px 8px 6px; font-size: 12px; background: linear-gradient(transparent, #000c); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.go-cv.bad { display: none; }
+.go-cv.focus { box-shadow: 0 0 0 4px var(--focus, #ffd166); transform: scale(1.03); }
+.go-pc { height: 100%; display: grid; place-content: center; text-align: center; gap: 10px; font-size: 40px; padding: 12px; }
+.go-pc b { font-size: 16px; }
+.go-page { overflow-y: auto; scrollbar-width: thin; padding-right: 8px; }
+.go-page h3 { margin: 18px 0 8px; font: 500 20px var(--head, system-ui); }
+.go-a { display: flex; align-items: center; gap: 14px; padding: 10px 12px; border-radius: 12px; }
+.go-a:nth-child(odd) { background: #ffffff08; }
+.go-a img, .go-a i { width: 44px; height: 44px; border-radius: 8px; font-style: normal; display: grid; place-items: center; flex: none; }
+.go-a:not(.done) img { filter: grayscale(1) brightness(.6); }
+.go-a div { flex: 1; min-width: 0; }
+.go-a b { display: block; font-weight: 500; font-size: 18px; }
+.go-a small { display: block; color: var(--muted, #aaa); font-size: 14px; }
+.go-a em { font-style: normal; color: var(--muted, #aaa); font-size: 14px; white-space: nowrap; }
+.go-a.done em { color: #6ee7a8; font-size: 20px; }
+.go-controls { max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; border-radius: 12px; }
+
+/* ---------- extras2.js: typing box, full-screen picture, Free this week cards, long quick-menu lists ---------- */
+#x2text { position: fixed; inset: 0; z-index: 1060; display: grid; place-items: center; background: #05070ce0; backdrop-filter: blur(12px); color: var(--text, #fff); }
+#x2text[hidden], #x2pic[hidden] { display: none; }
+#x2text .go-box { grid-template-columns: 1fr; width: min(760px, 90vw); }
+#x2pic { position: fixed; inset: 0; z-index: 1050; background: #000e; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; color: #ddd; font-size: 18px; }
+#x2pic img { max-width: 94vw; max-height: 86vh; border-radius: 12px; }
+#x2pic .g { vertical-align: -5px; }
+.x2free .hc-app { background: #2a2a2a; }
+.x2free.now .hc-app { background: #0a7d38; color: #fff; }
+.gq-list { max-height: 62vh; overflow-y: auto; scrollbar-width: none; }

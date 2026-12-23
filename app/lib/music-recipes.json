@@ -1,0 +1,103 @@
+{
+  "_about": "How the music room finds and presses things inside each music site. Every action has several ways to work, tried in order; the room checks them each time it opens and remembers the first one that works. A copy of this file in data\\music-recipes.json overrides single actions, so a fix doesn't need a new Orbit. ARG is replaced by the action's value (seconds for seek, 0-100 for volume).",
+  "ytmusic": {
+    "signedIn": "(() => { try { return !!(window.ytcfg && ytcfg.get('LOGGED_IN')); } catch (e) { return false; } })()",
+    "info": [
+      { "name": "player", "run": "(() => { const p = document.querySelector('#movie_player'); if (!p || !p.getVideoData) return null; const d = p.getVideoData(); if (!d || !d.video_id) return null; const m = navigator.mediaSession && navigator.mediaSession.metadata; const art = m && m.artwork && m.artwork.length ? m.artwork[m.artwork.length - 1].src : 'https://i.ytimg.com/vi/' + d.video_id + '/hqdefault.jpg'; const pl = document.querySelector('ytmusic-player'); const tg = document.querySelector('ytmusic-av-toggle'); const st = p.getPlayerState(); const ad = !!((p.classList && p.classList.contains('ad-showing')) || document.querySelector('.ad-showing, .ytp-ad-player-overlay')); return { ad, title: (m && m.title) || d.title, artist: (m && m.artist) || d.author, album: (m && m.album) || '', art, duration: p.getDuration() || 0, position: p.getCurrentTime() || 0, playing: st === 1 || st === 3, volume: p.getVolume(), id: d.video_id, hasVideo: !!(tg && tg.offsetParent), videoOn: !!(pl && pl.getAttribute('video-mode') !== null) }; })()" },
+      { "name": "session", "run": "(() => { const m = navigator.mediaSession && navigator.mediaSession.metadata; if (!m || !m.title) return null; const v = [...document.querySelectorAll('video,audio')].sort((a, b) => (b.duration || 0) - (a.duration || 0))[0]; return { title: m.title, artist: m.artist || '', album: m.album || '', art: m.artwork && m.artwork.length ? m.artwork[m.artwork.length - 1].src : '', duration: v && isFinite(v.duration) ? v.duration : 0, position: v ? v.currentTime : 0, playing: navigator.mediaSession.playbackState === 'playing' || !!(v && !v.paused), volume: v ? Math.round(v.volume * 100) : 100 }; })()" }
+    ],
+    "play": [
+      { "name": "media controls", "check": "!!(window.__orbitMS && __orbitMS.play)", "run": "(__orbitMS.play({ action: 'play' }), true)" },
+      { "name": "player", "check": "!!(document.querySelector('#movie_player') || {}).playVideo", "run": "(document.querySelector('#movie_player').playVideo(), true)" },
+      { "name": "media element", "check": "!!document.querySelector('video,audio')", "run": "(document.querySelector('video,audio').play(), true)" }
+    ],
+    "pause": [
+      { "name": "media controls", "check": "!!(window.__orbitMS && __orbitMS.pause)", "run": "(__orbitMS.pause({ action: 'pause' }), true)" },
+      { "name": "player", "check": "!!(document.querySelector('#movie_player') || {}).pauseVideo", "run": "(document.querySelector('#movie_player').pauseVideo(), true)" },
+      { "name": "media element", "check": "!!document.querySelector('video,audio')", "run": "(document.querySelector('video,audio').pause(), true)" }
+    ],
+    "next": [
+      { "name": "media controls", "check": "!!(window.__orbitMS && __orbitMS.nexttrack)", "run": "(__orbitMS.nexttrack({ action: 'nexttrack' }), true)" },
+      { "name": "button", "check": "!!document.querySelector('ytmusic-player-bar .next-button')", "run": "(document.querySelector('ytmusic-player-bar .next-button').click(), true)" },
+      { "name": "player", "check": "!!(document.querySelector('#movie_player') || {}).nextVideo", "run": "(document.querySelector('#movie_player').nextVideo(), true)" }
+    ],
+    "prev": [
+      { "name": "media controls", "check": "!!(window.__orbitMS && __orbitMS.previoustrack)", "run": "(__orbitMS.previoustrack({ action: 'previoustrack' }), true)" },
+      { "name": "button", "check": "!!document.querySelector('ytmusic-player-bar .previous-button')", "run": "(document.querySelector('ytmusic-player-bar .previous-button').click(), true)" },
+      { "name": "player", "check": "!!(document.querySelector('#movie_player') || {}).previousVideo", "run": "(document.querySelector('#movie_player').previousVideo(), true)" }
+    ],
+    "seek": [
+      { "name": "player", "check": "!!(document.querySelector('#movie_player') || {}).seekTo", "run": "(document.querySelector('#movie_player').seekTo(ARG, true), true)" },
+      { "name": "media controls", "check": "!!(window.__orbitMS && __orbitMS.seekto)", "run": "(__orbitMS.seekto({ action: 'seekto', seekTime: ARG }), true)" },
+      { "name": "media element", "check": "!!document.querySelector('video,audio')", "run": "(document.querySelector('video,audio').currentTime = ARG, true)" }
+    ],
+    "volume": [
+      { "name": "player", "check": "!!(document.querySelector('#movie_player') || {}).setVolume", "run": "(() => { const p = document.querySelector('#movie_player'); p.setVolume(ARG); if (ARG > 0 && p.isMuted()) p.unMute(); const s = document.querySelector('ytmusic-player-bar #volume-slider'); if (s) s.value = ARG; return true; })()" },
+      { "name": "media element", "check": "!!document.querySelector('video,audio')", "run": "(document.querySelector('video,audio').volume = ARG / 100, true)" }
+    ],
+    "videoMode": [
+      { "name": "song/video switch", "check": "!!(document.querySelector('ytmusic-av-toggle') || {}).offsetParent", "run": "(() => { const t = document.querySelector('ytmusic-av-toggle'); const b = [...t.querySelectorAll('button, .video-button, [role=button]')].find(x => /video/i.test(x.textContent || x.className)); (b || t).click(); return true; })()" }
+    ],
+    "songMode": [
+      { "name": "song/video switch", "check": "!!(document.querySelector('ytmusic-av-toggle') || {}).offsetParent", "run": "(() => { const t = document.querySelector('ytmusic-av-toggle'); const b = [...t.querySelectorAll('button, .song-button, [role=button]')].find(x => /song/i.test(x.textContent || x.className)); (b || t).click(); return true; })()" }
+    ]
+  },
+  "apple": {
+    "signedIn": "(() => { try { return !!MusicKit.getInstance().isAuthorized; } catch (e) { return false; } })()",
+    "info": [
+      { "name": "MusicKit", "run": "(() => { try { const k = MusicKit.getInstance(), it = k.nowPlayingItem; if (!it) return null; return { title: it.title, artist: it.artistName || '', album: it.albumName || '', art: it.artwork && it.artwork.url ? it.artwork.url.replace('{w}', '600').replace('{h}', '600') : '', duration: k.currentPlaybackDuration || 0, position: k.currentPlaybackTime || 0, playing: !!k.isPlaying, volume: Math.round((k.volume == null ? 1 : k.volume) * 100) }; } catch (e) { return null; } })()" },
+      { "name": "session", "run": "(() => { const m = navigator.mediaSession && navigator.mediaSession.metadata; if (!m || !m.title) return null; const v = document.querySelector('video,audio'); return { title: m.title, artist: m.artist || '', album: m.album || '', art: m.artwork && m.artwork.length ? m.artwork[m.artwork.length - 1].src : '', duration: v && isFinite(v.duration) ? v.duration : 0, position: v ? v.currentTime : 0, playing: navigator.mediaSession.playbackState === 'playing', volume: 100 }; })()" }
+    ],
+    "play": [
+      { "name": "MusicKit", "check": "(() => { try { return !!MusicKit.getInstance().play; } catch (e) { return false; } })()", "run": "(MusicKit.getInstance().play(), true)" },
+      { "name": "media controls", "check": "!!(window.__orbitMS && __orbitMS.play)", "run": "(__orbitMS.play({ action: 'play' }), true)" }
+    ],
+    "pause": [
+      { "name": "MusicKit", "check": "(() => { try { return !!MusicKit.getInstance().pause; } catch (e) { return false; } })()", "run": "(MusicKit.getInstance().pause(), true)" },
+      { "name": "media controls", "check": "!!(window.__orbitMS && __orbitMS.pause)", "run": "(__orbitMS.pause({ action: 'pause' }), true)" }
+    ],
+    "next": [
+      { "name": "MusicKit", "check": "(() => { try { return !!MusicKit.getInstance().skipToNextItem; } catch (e) { return false; } })()", "run": "(MusicKit.getInstance().skipToNextItem(), true)" },
+      { "name": "media controls", "check": "!!(window.__orbitMS && __orbitMS.nexttrack)", "run": "(__orbitMS.nexttrack({ action: 'nexttrack' }), true)" }
+    ],
+    "prev": [
+      { "name": "MusicKit", "check": "(() => { try { return !!MusicKit.getInstance().skipToPreviousItem; } catch (e) { return false; } })()", "run": "(MusicKit.getInstance().skipToPreviousItem(), true)" },
+      { "name": "media controls", "check": "!!(window.__orbitMS && __orbitMS.previoustrack)", "run": "(__orbitMS.previoustrack({ action: 'previoustrack' }), true)" }
+    ],
+    "seek": [
+      { "name": "MusicKit", "check": "(() => { try { return !!MusicKit.getInstance().seekToTime; } catch (e) { return false; } })()", "run": "(MusicKit.getInstance().seekToTime(ARG), true)" },
+      { "name": "media controls", "check": "!!(window.__orbitMS && __orbitMS.seekto)", "run": "(__orbitMS.seekto({ action: 'seekto', seekTime: ARG }), true)" }
+    ],
+    "volume": [
+      { "name": "MusicKit", "check": "(() => { try { return MusicKit.getInstance().volume != null; } catch (e) { return false; } })()", "run": "(MusicKit.getInstance().volume = ARG / 100, true)" }
+    ]
+  },
+  "spotify": {
+    "signedIn": "!document.querySelector('[data-testid=\"login-button\"]')",
+    "info": [
+      { "name": "session", "run": "(() => { const m = navigator.mediaSession && navigator.mediaSession.metadata; if (!m || !m.title) return null; const t = s => { const e = document.querySelector(s); if (!e) return 0; const p = e.textContent.split(':').map(Number); return p.reduce((a, b) => a * 60 + b, 0); }; const pp = document.querySelector('[data-testid=\"control-button-playpause\"]'); return { title: m.title, artist: m.artist || '', album: m.album || '', art: m.artwork && m.artwork.length ? m.artwork[m.artwork.length - 1].src : '', duration: t('[data-testid=\"playback-duration\"]'), position: t('[data-testid=\"playback-position\"]'), playing: navigator.mediaSession.playbackState === 'playing' || !!(pp && /pause/i.test(pp.getAttribute('aria-label') || '')), volume: 100 }; })()" }
+    ],
+    "play": [
+      { "name": "media controls", "check": "!!(window.__orbitMS && __orbitMS.play)", "run": "(__orbitMS.play({ action: 'play' }), true)" },
+      { "name": "button", "check": "!!document.querySelector('[data-testid=\"control-button-playpause\"]')", "run": "(() => { const b = document.querySelector('[data-testid=\"control-button-playpause\"]'); if (/play/i.test(b.getAttribute('aria-label') || '')) b.click(); return true; })()" }
+    ],
+    "pause": [
+      { "name": "media controls", "check": "!!(window.__orbitMS && __orbitMS.pause)", "run": "(__orbitMS.pause({ action: 'pause' }), true)" },
+      { "name": "button", "check": "!!document.querySelector('[data-testid=\"control-button-playpause\"]')", "run": "(() => { const b = document.querySelector('[data-testid=\"control-button-playpause\"]'); if (/pause/i.test(b.getAttribute('aria-label') || '')) b.click(); return true; })()" }
+    ],
+    "next": [
+      { "name": "media controls", "check": "!!(window.__orbitMS && __orbitMS.nexttrack)", "run": "(__orbitMS.nexttrack({ action: 'nexttrack' }), true)" },
+      { "name": "button", "check": "!!document.querySelector('[data-testid=\"control-button-skip-forward\"]')", "run": "(document.querySelector('[data-testid=\"control-button-skip-forward\"]').click(), true)" }
+    ],
+    "prev": [
+      { "name": "media controls", "check": "!!(window.__orbitMS && __orbitMS.previoustrack)", "run": "(__orbitMS.previoustrack({ action: 'previoustrack' }), true)" },
+      { "name": "button", "check": "!!document.querySelector('[data-testid=\"control-button-skip-back\"]')", "run": "(document.querySelector('[data-testid=\"control-button-skip-back\"]').click(), true)" }
+    ],
+    "seek": [
+      { "name": "media controls", "check": "!!(window.__orbitMS && __orbitMS.seekto)", "run": "(__orbitMS.seekto({ action: 'seekto', seekTime: ARG }), true)" }
+    ],
+    "volume": [
+      { "name": "slider", "check": "!!document.querySelector('[data-testid=\"volume-bar\"] input[type=range]')", "run": "(() => { const i = document.querySelector('[data-testid=\"volume-bar\"] input[type=range]'); const set = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set; set.call(i, (ARG / 100) * (+i.max || 1)); i.dispatchEvent(new Event('input', { bubbles: true })); i.dispatchEvent(new Event('change', { bubbles: true })); return true; })()" }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+/* Settings page, in the music room's Lounge look (sizes in design pixels of a 1280×720 screen) */
+#settings { --u: min(0.078125vw, 0.13889vh); --cream: #FFF4EA; --muted: #D9CCDD; --warm: #F2C9A8; --amber: #E0864E; --violet: #8E6FD8; --ink: #2A1A26;
+  position: fixed; inset: 0; z-index: 245; background: #17111c; color: var(--cream); font-family: Outfit, "Segoe UI", sans-serif; font-size: calc(var(--u) * 16); }
+#settings[hidden] { display: none !important; }
+#settings * { box-sizing: border-box; }
+body.settings-on #ov { z-index: 260; }
+.st-bg { position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(70% 60% at 60% 115%, #8E6FD84d, transparent 70%), radial-gradient(40% 40% at 90% 0%, #E0864E1f, transparent 70%), #17111c; }
+.st-side { position: absolute; left: 0; top: 0; bottom: 0; width: calc(var(--u) * 270); background: #100b13cc; border-right: 1px solid #FFF4EA14;
+  padding: calc(var(--u) * 34) calc(var(--u) * 22); display: flex; flex-direction: column; gap: calc(var(--u) * 6); }
+.st-logo { font-weight: 300; font-size: calc(var(--u) * 30); margin: 0 calc(var(--u) * 6) calc(var(--u) * 22); } .st-logo span { color: var(--amber); }
+.st-cat { display: flex; align-items: center; gap: calc(var(--u) * 12); padding: calc(var(--u) * 11) calc(var(--u) * 18); border-radius: 999px; font-weight: 600; font-size: calc(var(--u) * 18); color: var(--muted); cursor: pointer; }
+.st-cat i { font-style: normal; width: calc(var(--u) * 22); text-align: center; opacity: .85; }
+.st-cat.on { background: #FFF4EA1f; color: var(--cream); }
+.st-cat.focus { background: var(--cream); color: var(--ink); }
+.st-main { position: absolute; left: calc(var(--u) * 270); right: 0; top: 0; bottom: calc(var(--u) * 60); padding: calc(var(--u) * 38) calc(var(--u) * 60) calc(var(--u) * 20); overflow: hidden; }
+.st-main h1 { font-weight: 300; font-size: calc(var(--u) * 44); margin: 0 0 calc(var(--u) * 22); }
+.st-row { display: flex; align-items: center; gap: calc(var(--u) * 24); padding: calc(var(--u) * 14) calc(var(--u) * 22); border-radius: calc(var(--u) * 16); margin-bottom: calc(var(--u) * 6);
+  background: #FFF4EA0a; cursor: pointer; transition: background .15s, box-shadow .15s; }
+.st-row.focus { background: #FFF4EA1a; box-shadow: 0 0 0 calc(var(--u) * 3) var(--cream); }
+.st-row.st-info { cursor: default; }
+.st-l { flex: 1; min-width: 0; }
+.st-l b { display: block; font-weight: 600; font-size: calc(var(--u) * 19); }
+.st-l small { display: block; color: var(--muted); font-size: calc(var(--u) * 14); margin-top: calc(var(--u) * 2); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.st-v { display: flex; align-items: center; gap: calc(var(--u) * 10); flex: none; max-width: 55%; }
+.st-val { min-width: calc(var(--u) * 150); text-align: center; padding: calc(var(--u) * 8) calc(var(--u) * 18); border-radius: 999px; background: #FFF4EA14; font-weight: 600; font-size: calc(var(--u) * 16); }
+.st-row.focus .st-val { background: var(--cream); color: var(--ink); }
+.st-arr { font-size: calc(var(--u) * 26); color: var(--muted); padding: 0 calc(var(--u) * 4); opacity: .4; }
+.st-row.focus .st-arr { opacity: 1; color: var(--amber); }
+.st-go { padding: calc(var(--u) * 8) calc(var(--u) * 18); border-radius: 999px; border: 2px solid #FFF4EA55; font-weight: 600; font-size: calc(var(--u) * 15); }
+.st-row.focus .st-go { background: var(--cream); color: var(--ink); border-color: var(--cream); }
+#settings .st-plain, #settings .st-go, #settings .st-val, #settings .st-arr { flex: none; }
+.st-plain { max-width: calc(var(--u) * 460); color: var(--warm); font-size: calc(var(--u) * 16); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.st-note { color: var(--muted); margin-top: calc(var(--u) * 18); }
+.st-hints { position: absolute; left: calc(var(--u) * 318); bottom: calc(var(--u) * 22); display: flex; gap: calc(var(--u) * 24); font-size: calc(var(--u) * 15); color: var(--muted); }
+.st-hints > span { display: inline-flex; align-items: center; gap: calc(var(--u) * 7); }

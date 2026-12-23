@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Orbit keyboard</title>
+<style>
+  html, body { margin: 0; height: 100%; background: transparent; overflow: hidden; font-family: "Segoe UI", sans-serif; color: #eef1fb; user-select: none; }
+  #kb { box-sizing: border-box; height: 100%; padding: 1.6vw; border-radius: 2.2vw; background: rgba(12, 14, 26, .96); border: 1px solid rgba(255,255,255,.14); display: flex; flex-direction: column; gap: .8vw; }
+  .row { flex: 1; display: flex; gap: .8vw; }
+  .k { flex: 1; display: flex; align-items: center; justify-content: center; border-radius: 1vw; background: rgba(255,255,255,.09); font-size: 2.6vw; cursor: pointer; }
+  .k small { font-size: 1.5vw; opacity: .7; margin-left: .7vw; }
+  .k.on { background: #3b3f66; }
+  .k.sel { background: #ffd166; color: #14121f; font-weight: 600; }
+  #badge { display: none; margin: 4px auto; width: fit-content; padding: 9px 18px; border-radius: 999px; background: rgba(12,14,26,.92); border: 1px solid rgba(255,209,102,.6); font-size: 15px; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="kb"></div>
+<div id="badge">Mouse mode · hold the touchpad button to turn off</div>
+<script>
+(() => {
+  const badge = new URLSearchParams(location.search).has('badge');
+  if (badge) { document.getElementById('kb').remove(); document.getElementById('badge').style.display = 'block'; return; }
+  const PAGES = [
+    ['1234567890', 'qwertyuiop', "asdfghjkl'", 'zxcvbnm,.?'],
+    ['1234567890', '!@#$%^&*()', '-_=+[]{}\\|', ';:"~`<>/,.']
+  ];
+  // bottom row: label, what it does, width, controller button
+  const BOTTOM = [['Shift', 'shift', 1.4, 'L1'], ['?123', 'page', 1.4, 'R1'], ['Space', 'space', 3.4, '△'], ['⌫', 'backspace', 1.4, '□'], ['Enter', 'enter', 1.6, 'R2'], ['Done', 'close', 1.4, '○']];
+  let page = 0, shift = false, row = 1, col = 0, keys = [];
+  const box = document.getElementById('kb');
+  const send = k => { if (window.overlay) window.overlay.send(k); else (window.__sent = window.__sent || []).push(k); };
+
+  function build() {
+    box.innerHTML = ''; keys = [];
+    const rows = PAGES[page].map(r => [...r].map(c => ({ ch: shift && page === 0 ? c.toUpperCase() : c, label: shift && page === 0 ? c.toUpperCase() : c, w: 1 })));
+    rows.push(BOTTOM.map(([label, act, w, btn]) => ({ label: act === 'page' && page ? 'ABC' : label, act, w, btn })));
+    rows.forEach((r, y) => {
+      const line = document.createElement('div'); line.className = 'row'; box.appendChild(line);
+      keys.push(r.map((k, x) => {
+        const el = document.createElement('div'); el.className = 'k' + (k.act === 'shift' && shift ? ' on' : ''); el.style.flex = k.w;
+        el.textContent = k.label;
+        if (k.btn) { const s = document.createElement('small'); s.textContent = k.btn; el.appendChild(s); }
+        el.onmousedown = e => { e.preventDefault(); row = y; col = x; use(k); paint(); };
+        line.appendChild(el);
+        return { ...k, el };
+      }));
+    });
+    paint();
+  }
+  function paint() {
+    col = Math.min(col, keys[row].length - 1);
+    keys.forEach((r, y) => r.forEach((k, x) => k.el.classList.toggle('sel', y === row && x === col)));
+  }
+  function use(k) {
+    if (k.act === 'shift') { shift = !shift; return build(); }
+    if (k.act === 'page') { page = 1 - page; return build(); }
+    if (k.act === 'close') return send({ close: true });
+    if (k.act) return send({ key: k.act });
+    send({ ch: k.ch });
+    if (shift) { shift = false; build(); }
+  }
+  // up / down go to the key nearest on screen, so the wide bottom row feels right
+  function step(dy) {
+    const b = keys[row][col].el.getBoundingClientRect(), mid = b.left + b.width / 2;
+    row = (row + dy + keys.length) % keys.length;
+    let best = 0, d = 1e9;
+    keys[row].forEach((k, i) => { const r = k.el.getBoundingClientRect(), x = Math.abs(r.left + r.width / 2 - mid); if (x < d) { d = x; best = i; } });
+    col = best;
+  }
+  function pad(a) {
+    if (a === 'up') step(-1); else if (a === 'down') step(1);
+    else if (a === 'left') col = (col + keys[row].length - 1) % keys[row].length;
+    else if (a === 'right') col = (col + 1) % keys[row].length;
+    else if (a === 'ok') return use(keys[row][col]), paint();
+    else if (a === 'back') return send({ close: true });
+    else if (a === 'fav') return send({ key: 'backspace' });
+    else if (a === 'quick') return send({ key: 'space' });
+    else if (a === 'r2' || a === 'menu') return send({ key: 'enter' });
+    else if (a === 'tabPrev') return use({ act: 'shift' });
+    else if (a === 'tabNext') return use({ act: 'page' });
+    paint();
+  }
+  if (window.overlay) window.overlay.onPad(pad);
+  window.__pad = pad;
+  build();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Orbit</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="lounge.css">
+  <link rel="stylesheet" href="music-room.css">
+  <link rel="stylesheet" href="settings.css">
+<link rel="stylesheet" href="input.css">
+<link rel="stylesheet" href="gameopts.css">
+<link rel="stylesheet" href="logos.css">
+<link rel="stylesheet" href="next.css">
+</head>
+<body>
+  <div id="bg"><div class="layer"></div><div class="layer"></div></div>
+
+  <header>
+    <div class="brand"><span class="brand-disc"><i></i><i></i></span>Orbit</div>
+    <div class="tabs-wrap">
+      <span class="btn-hint">L1</span>
+      <div id="tabs" class="tabs"></div>
+      <span class="btn-hint">R1</span>
+    </div>
+    <div class="status">
+      <button id="gm-exit" class="gm-exit" hidden><span class="gm-dot"></span><span class="gm-label">Game mode</span><b>Exit game mode</b><span class="gm-key">Options</span></button>
+      <span id="pad" class="pad" title="Controller"></span>
+      <span class="clock-wrap"><span id="clock" class="clock"></span><span id="date" class="date"></span></span>
+    </div>
+  </header>
+
+  <div id="lz-title">All games</div>
+  <div id="filters"></div>
+  <div id="stage"><div id="shelf"></div></div>
+
+  <!-- Home: recently played, TV & video apps, latest videos (like a console's home screen) -->
+  <section id="home">
+    <div id="home-hero">
+      <div id="home-kicker"></div>
+      <div id="home-title"></div>
+      <div id="home-desc"></div>
+      <div id="home-meta"></div>
+      <div id="home-cta"></div>
+    </div>
+    <div id="home-rows"></div>
+  </section>
+
+  <div id="caption">
+    <div id="cap-title"></div>
+    <div id="cap-sub"></div>
+  </div>
+
+  <aside id="info">
+    <div id="info-logo"></div>
+    <div id="info-meta"></div>
+      <p id="info-desc"></p>
+    <div class="info-actions">
+      <button id="btn-play" class="action primary"><span class="g cross"></span>Play</button>
+      <button id="btn-fav" class="action"><span class="g square"></span>Favourite</button>
+      <button id="btn-close" class="action"><span class="g circle"></span>Back</button>
+    </div>
+    <div id="info-note"></div>
+  </aside>
+
+  <div id="empty" hidden>
+    <h2>No games found yet</h2>
+    <p>Install games with Steam or Epic, or put ROMs in a folder listed in <code>config.json</code>, then choose <b>Refresh library</b> from the menu.</p>
+  </div>
+
+  <div id="menu" hidden>
+    <div class="menu-box">
+      <div class="menu-title">Menu</div>
+      <div id="menu-items"></div>
+    </div>
+  </div>
+
+  <div id="playing" hidden>
+    <div class="playing-box">
+      <div class="playing-label" id="playing-label">Now playing</div>
+      <div id="playing-title"></div>
+      <div class="playing-actions">
+        <button id="btn-pl-ok" class="action primary"><span class="g cross"></span><span id="pl-ok-text">Return to game</span></button>
+        <button id="btn-pl-back" class="action"><span class="g circle"></span><span id="pl-back-text">Close game</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast"></div>
+
+  <footer id="hints"></footer>
+
+  <script src="app.js"></script>
+  <script src="orbit.js"></script>
+  <script src="music.js"></script>
+  <script src="people.js"></script>
+  <script src="ui.js"></script>
+  <script src="pages.js"></script>
+  <script src="lounge.js"></script>
+  <script src="settings.js"></script>
+<script src="input.js"></script>
+<script src="play.js"></script>
+<script src="files.js"></script>
+<script src="gameopts.js"></script>
+<script src="extras2.js"></script>
+<script src="gamestores.js"></script>
+<script src="ytmode.js"></script>
+<script src="next.js"></script>
+<script src="next-learn.js"></script>
+</body>
+</html>
